@@ -1,0 +1,2206 @@
+{
+ "schemaVersion": 1,
+ "boards": [
+  {
+   "id": "limesdr-usb-1v4",
+   "title": "LimeSDR-USB 1v4",
+   "refs": [
+    "R1"
+   ],
+   "covers": "Largest PcbDoc, most pour points and stroke glyphs, 15 sheets, project libraries, ASCII PcbDoc/SchDoc export, whole-board STEP",
+   "licence": "none at repo root (all rights reserved; local testing only)",
+   "altium": "Release 16.0 (PcbDoc FileVersionInfo)",
+   "source": {
+    "type": "git",
+    "host": "github",
+    "repo": "myriadrf/LimeSDR-USB",
+    "commit": "c6ea7cea27b90e94625b8e49b71ee2a10a5345bb"
+   },
+   "files": {
+    "design/Libraries/LimeMicroAltiumLib_pcbLib.PcbLib": {
+     "src": "hardware/plug/1v4/Libraries/LimeMicroAltiumLib_pcbLib.PcbLib",
+     "sha256": "c4ae5eb95e0f866cf6562dc25aa475cfd8e8249c574e0997076e28638791fffb"
+    },
+    "design/Libraries/LimeMicroAltiumLib_schLib.SchLib": {
+     "src": "hardware/plug/1v4/Libraries/LimeMicroAltiumLib_schLib.SchLib",
+     "sha256": "ff08de7af72575b6d188d5e8f70a31d49606270912769169d58c255385a39432"
+    },
+    "design/LimeSDR-USB_1v4.Annotation": {
+     "src": "hardware/plug/1v4/LimeSDR-USB_1v4.Annotation",
+     "sha256": "d5755c0daba37fb48f6da5815cef0c13daebfa7a9e82a862454fa1fe2ae9e87c"
+    },
+    "design/LimeSDR-USB_1v4.PrjPcb": {
+     "src": "hardware/plug/1v4/LimeSDR-USB_1v4.PrjPcb",
+     "sha256": "92b365402019eec5b7d5dc6be86474ebc87de6c29bfef7721ac3bdbeacbb0ef1"
+    },
+    "design/LimeSDR-USB_1v4.PrjPcbStructure": {
+     "src": "hardware/plug/1v4/LimeSDR-USB_1v4.PrjPcbStructure",
+     "sha256": "419e258e08e9114a12d94ca3b0b8dd68890e5d225c0b836eaab6ed47ea33297e"
+    },
+    "design/OutputJobs/ExportAssembly.OutJob": {
+     "src": "hardware/plug/1v4/OutputJobs/ExportAssembly.OutJob",
+     "sha256": "08435edccc2401e5ab06534ebe1caa7ee3b8015ee4f4e8123803086b290bec5c"
+    },
+    "design/OutputJobs/ExportAssemblyDrawings.OutJob": {
+     "src": "hardware/plug/1v4/OutputJobs/ExportAssemblyDrawings.OutJob",
+     "sha256": "8ecac647018dd079f9d68aad60b2ae1e20128e1231f8ef103ef53998a5eb95ba"
+    },
+    "design/OutputJobs/ExportBOM.OutJob": {
+     "src": "hardware/plug/1v4/OutputJobs/ExportBOM.OutJob",
+     "sha256": "97a5d2f76cf235985cad0229abcc33fac4843423eb3d439425cab7defb3fdb38"
+    },
+    "design/OutputJobs/ExportDRCandERC.OutJob": {
+     "src": "hardware/plug/1v4/OutputJobs/ExportDRCandERC.OutJob",
+     "sha256": "bb66440819681f5ab22e54ef99c22d4e77616f174baade42e5d985a266b00cb4"
+    },
+    "design/OutputJobs/ExportDrills.OutJob": {
+     "src": "hardware/plug/1v4/OutputJobs/ExportDrills.OutJob",
+     "sha256": "6bdb24b22de90e9cdfa78cb05c3ac72b63f6c0ed7cff46fb92010f64d7c70789"
+    },
+    "design/OutputJobs/ExportGerbers.OutJob": {
+     "src": "hardware/plug/1v4/OutputJobs/ExportGerbers.OutJob",
+     "sha256": "d09e5e54f059923e4f285e01e93237d97053ed372bd766d9a8ff805fd847b02d"
+    },
+    "design/OutputJobs/ExportPCBDrawings.OutJob": {
+     "src": "hardware/plug/1v4/OutputJobs/ExportPCBDrawings.OutJob",
+     "sha256": "83831caa80de5040f4d567fd01de27adfe7dd0c0919f99b5356779c0c5795331"
+    },
+    "design/OutputJobs/ExportSchematic.OutJob": {
+     "src": "hardware/plug/1v4/OutputJobs/ExportSchematic.OutJob",
+     "sha256": "e134771979ab780fa3de8783f296bc8d9274bfaa7f9c3516cab51accc34fd940"
+    },
+    "design/PCB/LimeSDR-USB_1v4.PcbDoc": {
+     "src": "hardware/plug/1v4/PCB/LimeSDR-USB_1v4.PcbDoc",
+     "sha256": "3c6ea277bd5c1f2e77a91805f8f3057561df09b751b9e519754697cff063bacb"
+    },
+    "design/PCB/__Previews/LimeSDR-USB_1v4.PcbDocPreview": {
+     "src": "hardware/plug/1v4/PCB/__Previews/LimeSDR-USB_1v4.PcbDocPreview",
+     "sha256": "45f68a70e52ee70d1a29792c654250cab2332205ba1230e4d0921f263ae06037"
+    },
+    "design/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/PCB/ASCII_LimeSDR-USB_1v4.PcbDoc": {
+     "src": "hardware/plug/1v4/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/PCB/ASCII_LimeSDR-USB_1v4.PcbDoc",
+     "sha256": "956eaabc7fbaba61dcff74a18fd28c58f6e03c513364bb4bb35debedc87465f3"
+    },
+    "design/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_01_BlockDiagram.SchDoc": {
+     "src": "hardware/plug/1v4/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_01_BlockDiagram.SchDoc",
+     "sha256": "1d65cc588a74ec605379ff8d0c4e62464ff9d288cc6cd53ed4111a7dd11b7dbc"
+    },
+    "design/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_02_PowerDiagram.SchDoc": {
+     "src": "hardware/plug/1v4/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_02_PowerDiagram.SchDoc",
+     "sha256": "aa8f5851eb7190733cd0d4049ae43ad7938974f89c9ff2887821437146c94b8e"
+    },
+    "design/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_03_ClockDiagram.SchDoc": {
+     "src": "hardware/plug/1v4/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_03_ClockDiagram.SchDoc",
+     "sha256": "d5c2dab250793323b318950c4be882eff51447df3fafd168d287c73b45255e1e"
+    },
+    "design/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_04_LMS7002M_Misc.SchDoc": {
+     "src": "hardware/plug/1v4/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_04_LMS7002M_Misc.SchDoc",
+     "sha256": "0dfbdf491cf9c7381802b165dafbcd2447bd4c874227c7bb3a3e2323d9f70a93"
+    },
+    "design/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_05_LMS7002M_RF1.SchDoc": {
+     "src": "hardware/plug/1v4/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_05_LMS7002M_RF1.SchDoc",
+     "sha256": "ec647e8574a82d952ca2aaf3b311a06c46c5eeb3a08fe89ba58caeb09feca71f"
+    },
+    "design/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_06_LMS7002M_RF2.SchDoc": {
+     "src": "hardware/plug/1v4/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_06_LMS7002M_RF2.SchDoc",
+     "sha256": "8fbb5662264682a628efa3225d69320dd4f96a7afa3e688be998d28b1e593209"
+    },
+    "design/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_07_LMS7002M_Power.SchDoc": {
+     "src": "hardware/plug/1v4/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_07_LMS7002M_Power.SchDoc",
+     "sha256": "64585850dc92183af264fa5eac6cc162202fddc5853153f510fcc82f9f0f013b"
+    },
+    "design/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_08_FPGA_banks_1_2_3_4.SchDoc": {
+     "src": "hardware/plug/1v4/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_08_FPGA_banks_1_2_3_4.SchDoc",
+     "sha256": "04f03a16ccb74ae70253cc28c1781dc851208cf143fb89bbf01bf3391acaad9e"
+    },
+    "design/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_09_FPGA_banks_5_6_7_8.SchDoc": {
+     "src": "hardware/plug/1v4/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_09_FPGA_banks_5_6_7_8.SchDoc",
+     "sha256": "fc0354a89a1b58d2c2e00e04a75212f471f5370578e45c4c1c7346db4afc64c0"
+    },
+    "design/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_10_FPGA_misc.SchDoc": {
+     "src": "hardware/plug/1v4/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_10_FPGA_misc.SchDoc",
+     "sha256": "7fcd0c4fcbd7c71001ef88d2717d8fe6dddf8b1b813b6ec372b121aadf915125"
+    },
+    "design/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_11_DDR2.SchDoc": {
+     "src": "hardware/plug/1v4/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_11_DDR2.SchDoc",
+     "sha256": "ac91ecaa495706138e86a34f5a9f331abe2d34a75e233bba68f93f6d4bdc441b"
+    },
+    "design/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_12_USB3_0_device.SchDoc": {
+     "src": "hardware/plug/1v4/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_12_USB3_0_device.SchDoc",
+     "sha256": "d74ad6574a157aa15841b4c750aa4e6e8379139b702fc09aa2fea7806eb061cc"
+    },
+    "design/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_13_USB3_0_power.SchDoc": {
+     "src": "hardware/plug/1v4/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_13_USB3_0_power.SchDoc",
+     "sha256": "2a36f3ccee2f876fa503c7d5e142d4e4f649e0f3d03cf3907378095b9ed7edc4"
+    },
+    "design/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_14_Clocks.SchDoc": {
+     "src": "hardware/plug/1v4/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_14_Clocks.SchDoc",
+     "sha256": "0505b7874333f9739b6e78ea6cbe4b6c945d9250f980214cb47d0ef901db3a4c"
+    },
+    "design/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_15_BoardPowerSupply.SchDoc": {
+     "src": "hardware/plug/1v4/Project Outputs for LimeSDR-USB_1v4_LMS031pad/ASCII/Schematic/ASCII_15_BoardPowerSupply.SchDoc",
+     "sha256": "b1f3eb44b73332c47291d1aada4ea43fadc5fee30a4415822f22c4a5f294cdc6"
+    },
+    "3d/LimeSDR-USB_1v4.step": {
+     "src": "hardware/plug/1v4/Project Outputs for LimeSDR-USB_1v4_LMS031pad/LimeSDR-USB_1v4.step",
+     "sha256": "e338651f033ebb6f27d160a39bda4cf4e3a71a9d6e327c7c2bd3c37df0d149e4"
+    },
+    "design/Schematics/01_BlockDiagram.SchDoc": {
+     "src": "hardware/plug/1v4/Schematics/01_BlockDiagram.SchDoc",
+     "sha256": "39f1f15fb10eb832cfe4b49a99357ad07810c2fdaadbebac63957c237c51085d"
+    },
+    "design/Schematics/02_PowerDiagram.SchDoc": {
+     "src": "hardware/plug/1v4/Schematics/02_PowerDiagram.SchDoc",
+     "sha256": "f9e7da146e4967163b0fb173fae6740f6776fcec0a2489c211540c62c3ea8a70"
+    },
+    "design/Schematics/03_ClockDiagram.SchDoc": {
+     "src": "hardware/plug/1v4/Schematics/03_ClockDiagram.SchDoc",
+     "sha256": "97c95ccd9d175601df461f05d05a3cf6e8b3273d9f5c30e797b786488113a061"
+    },
+    "design/Schematics/04_LMS7002M_Misc.SchDoc": {
+     "src": "hardware/plug/1v4/Schematics/04_LMS7002M_Misc.SchDoc",
+     "sha256": "4a9e9424efb231c3680027a3cd25809e8a728f9b9740bd02b159cc65160e8ef7"
+    },
+    "design/Schematics/05_LMS7002M_RF1.SchDoc": {
+     "src": "hardware/plug/1v4/Schematics/05_LMS7002M_RF1.SchDoc",
+     "sha256": "cc6aef7c626bcaf4c2038ce1c3f55c4be4d87c22c67d0a75910e794e449ea9a4"
+    },
+    "design/Schematics/06_LMS7002M_RF2.SchDoc": {
+     "src": "hardware/plug/1v4/Schematics/06_LMS7002M_RF2.SchDoc",
+     "sha256": "30420a4ec1ae516e2363bcafbc8e8b870719b8807a90b82d46a755fdf34ee219"
+    },
+    "design/Schematics/07_LMS7002M_Power.SchDoc": {
+     "src": "hardware/plug/1v4/Schematics/07_LMS7002M_Power.SchDoc",
+     "sha256": "4a2452763955bc4341f922c3d31bfe8be79391f68f6ef5b05f269992683c2748"
+    },
+    "design/Schematics/08_FPGA_banks_1_2_3_4.SchDoc": {
+     "src": "hardware/plug/1v4/Schematics/08_FPGA_banks_1_2_3_4.SchDoc",
+     "sha256": "4981260816bd12b0e5594f2d43a358d60e033e4754ea6a1d13e7bad01d1bdec9"
+    },
+    "design/Schematics/09_FPGA_banks_5_6_7_8.SchDoc": {
+     "src": "hardware/plug/1v4/Schematics/09_FPGA_banks_5_6_7_8.SchDoc",
+     "sha256": "39eb8c0fe22e110a8a5a1c577b508971f9b1ef302d3cd9bc3d46a50231b0f7a0"
+    },
+    "design/Schematics/10_FPGA_misc.SchDoc": {
+     "src": "hardware/plug/1v4/Schematics/10_FPGA_misc.SchDoc",
+     "sha256": "3695ceacb8a9c3454416e7ecbf08d295651052183292645269ef32c9d72b51ee"
+    },
+    "design/Schematics/11_DDR2.SchDoc": {
+     "src": "hardware/plug/1v4/Schematics/11_DDR2.SchDoc",
+     "sha256": "f263d5218c673da057474e06e5d09395ea2dcd6486e2158b747f8184c1554868"
+    },
+    "design/Schematics/12_USB3_0_device.SchDoc": {
+     "src": "hardware/plug/1v4/Schematics/12_USB3_0_device.SchDoc",
+     "sha256": "f8e4fcf21ed2315729899856b698c0644537c52ee0a7b1388b0b837601aaad7b"
+    },
+    "design/Schematics/13_USB3_0_power.SchDoc": {
+     "src": "hardware/plug/1v4/Schematics/13_USB3_0_power.SchDoc",
+     "sha256": "5793ffa2e07a0d705fd6401451a355dc07ace473eaa3568645d92f62d26598c4"
+    },
+    "design/Schematics/14_Clocks.SchDoc": {
+     "src": "hardware/plug/1v4/Schematics/14_Clocks.SchDoc",
+     "sha256": "2d62907a6cd06c16545cfdcc445d774082c6317901a48ba1476f8a3df3169369"
+    },
+    "design/Schematics/15_BoardPowerSupply.SchDoc": {
+     "src": "hardware/plug/1v4/Schematics/15_BoardPowerSupply.SchDoc",
+     "sha256": "6e76194edde1ffe131c1cf094488c10d8459d9f523786ea22f8abf2c15b0a222"
+    },
+    "design/Schematics/__Previews/01_BlockDiagram.SchDocPreview": {
+     "src": "hardware/plug/1v4/Schematics/__Previews/01_BlockDiagram.SchDocPreview",
+     "sha256": "a6cccfddfcd4a49d6a6a0a6a27cf077d51b6d29df05788c85a119871b2c55c4d"
+    },
+    "design/Schematics/__Previews/02_PowerDiagram.SchDocPreview": {
+     "src": "hardware/plug/1v4/Schematics/__Previews/02_PowerDiagram.SchDocPreview",
+     "sha256": "7c2ebe3e381a78cc1d8deccb8afed7bcbe2af22bba4d8c51f66001f159a94690"
+    },
+    "design/Schematics/__Previews/03_ClockDiagram.SchDocPreview": {
+     "src": "hardware/plug/1v4/Schematics/__Previews/03_ClockDiagram.SchDocPreview",
+     "sha256": "99fb3262351632c88bab8d8745e738e5a21c0ae44c6ac7b4ef9914159c8e77cd"
+    },
+    "design/Schematics/__Previews/04_LMS7002M_Misc.SchDocPreview": {
+     "src": "hardware/plug/1v4/Schematics/__Previews/04_LMS7002M_Misc.SchDocPreview",
+     "sha256": "b3073ff3403df685f6dc4dc1c89526f9b8828c71770319c53a6e829bc2b7c148"
+    },
+    "design/Schematics/__Previews/05_LMS7002M_RF1.SchDocPreview": {
+     "src": "hardware/plug/1v4/Schematics/__Previews/05_LMS7002M_RF1.SchDocPreview",
+     "sha256": "b5ebce18b29acd87992bd3b6a0ad8330b26bb4acca872956c1f6b23b769f5959"
+    },
+    "design/Schematics/__Previews/06_LMS7002M_RF2.SchDocPreview": {
+     "src": "hardware/plug/1v4/Schematics/__Previews/06_LMS7002M_RF2.SchDocPreview",
+     "sha256": "4f8468fecfbab9d35ffd4ecbb5197f5af9902829b9b309d2543e6f9898143c2c"
+    },
+    "design/Schematics/__Previews/07_LMS7002M_Power.SchDocPreview": {
+     "src": "hardware/plug/1v4/Schematics/__Previews/07_LMS7002M_Power.SchDocPreview",
+     "sha256": "549e500a4e9127a4b128f6fd9da3e00c04b239367d04407ab520d650f5281503"
+    },
+    "design/Schematics/__Previews/08_FPGA_banks_1_2_3_4.SchDocPreview": {
+     "src": "hardware/plug/1v4/Schematics/__Previews/08_FPGA_banks_1_2_3_4.SchDocPreview",
+     "sha256": "f64bde03ce7491286a664668d37df582d05d25470630b722f5b5492f8ef56813"
+    },
+    "design/Schematics/__Previews/09_FPGA_banks_5_6_7_8.SchDocPreview": {
+     "src": "hardware/plug/1v4/Schematics/__Previews/09_FPGA_banks_5_6_7_8.SchDocPreview",
+     "sha256": "f6a7903bf2fe8135093fda640d3e74cee4f79543c8db9d1f2f9502a40d1569cf"
+    },
+    "design/Schematics/__Previews/10_FPGA_misc.SchDocPreview": {
+     "src": "hardware/plug/1v4/Schematics/__Previews/10_FPGA_misc.SchDocPreview",
+     "sha256": "1a7393f4293ca9ef998305dfff307931cdb991f87db6e2a024dc48241f0f19c3"
+    },
+    "design/Schematics/__Previews/11_DDR2.SchDocPreview": {
+     "src": "hardware/plug/1v4/Schematics/__Previews/11_DDR2.SchDocPreview",
+     "sha256": "0ec2aeb8d01a8ecbf64a41e22e6588940ed1a5830fc80ba4066fba956794fb39"
+    },
+    "design/Schematics/__Previews/12_USB3_0_device.SchDocPreview": {
+     "src": "hardware/plug/1v4/Schematics/__Previews/12_USB3_0_device.SchDocPreview",
+     "sha256": "0791cd9c1bd54031c2cfc8aefe145b0736e60b7cd234db0d1aef8d4d9e89709c"
+    },
+    "design/Schematics/__Previews/13_USB3_0_power.SchDocPreview": {
+     "src": "hardware/plug/1v4/Schematics/__Previews/13_USB3_0_power.SchDocPreview",
+     "sha256": "e068f17d8d4255cb1ba571ff2368ec5be529803fa2ade4be9bee0535bd2ececd"
+    },
+    "design/Schematics/__Previews/14_Clocks.SchDocPreview": {
+     "src": "hardware/plug/1v4/Schematics/__Previews/14_Clocks.SchDocPreview",
+     "sha256": "8dfcab41fa0bf26eba2a70dcde538638238440e08608a6dd9b363da150cce365"
+    },
+    "design/Schematics/__Previews/15_BoardPowerSupply.SchDocPreview": {
+     "src": "hardware/plug/1v4/Schematics/__Previews/15_BoardPowerSupply.SchDocPreview",
+     "sha256": "52486b66ac662c4cc738885a82e505385304584a28888f3b503342e26f56459c"
+    }
+   }
+  },
+  {
+   "id": "ti-tmds62levm",
+   "title": "TI TMDS62LEVM (PROC181E1-1)",
+   "refs": [],
+   "covers": "Large TI EVM project (57 sheets, 60 MB PcbDoc, OutJobs, variants) with manufacturer Gerber/drill, IPC-D-356, ODB++, BOM, XY and STEP",
+   "licence": "TI design files; see the 'Important Notice' PDF in the archive (not kept)",
+   "altium": "see design/*.PcbDoc FileVersionInfo",
+   "source": {
+    "type": "url",
+    "url": "https://www.ti.com/lit/zip/SPRCAL9",
+    "page": "https://www.ti.com/tool/TMDS62LEVM"
+   },
+   "files": {
+    "design/01.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!01.SchDoc",
+     "sha256": "3daedf995eb3c49c946360417c4a44ab834b437425709422f7f56d5355d38cf9"
+    },
+    "design/02.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!02.SchDoc",
+     "sha256": "0f81da15cdd3b4c86749403f0cdf185d8c342addd8dcec23219abb5f380fbd76"
+    },
+    "design/03.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!03.SchDoc",
+     "sha256": "dfb9bba2ada9767ed9e79de2a158cc029808ce1f53d75e43a2a85f2c5fdc6242"
+    },
+    "design/04.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!04.SchDoc",
+     "sha256": "d19698c9ea72b4c54ef1c2eb9e15f980e6ea6b85a1b3555a41fce56608639740"
+    },
+    "design/05.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!05.SchDoc",
+     "sha256": "bf2560e9c0bd9a8f347f9ecdeca9e28ae067c921fdef3b5d8b59f4f4697c09a4"
+    },
+    "design/06.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!06.SchDoc",
+     "sha256": "f4f9b511c9c32f887b9698301a1c2cbf86e7567c1932a3fafedfbedcb786d813"
+    },
+    "design/07.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!07.SchDoc",
+     "sha256": "38f2924d0104586c5703e5b218db26d1e96fddc3269c16da7d8fff4889afd1f8"
+    },
+    "design/08.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!08.SchDoc",
+     "sha256": "fc3bf5e6fd9e9d49a6eb71f56386f10c8d69484c2a5ad57a9fa48a300a94f44d"
+    },
+    "design/09.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!09.SchDoc",
+     "sha256": "07c0fdd45dff857276eab3cb605977cd0ae6f6599f0c4b460a22e782b3bc6c2b"
+    },
+    "design/10.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!10.SchDoc",
+     "sha256": "c77dc2008904150dc34e9f939ad2644a481f06b8bb3c633455f4f0498b786dcb"
+    },
+    "design/11.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!11.SchDoc",
+     "sha256": "f650f5d0f85917d37370fc5c5151c6b36bd8c556cd15045726afb4b5b07af1e9"
+    },
+    "design/12.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!12.SchDoc",
+     "sha256": "f217da8b6b06e994fb723841af970239bfaee938ddb6d50a7332b353f7c66114"
+    },
+    "design/13.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!13.SchDoc",
+     "sha256": "ddf9a5db07ad469acac778f2d2b5d32efbe164b5428f62202a37d44f009e323a"
+    },
+    "design/14.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!14.SchDoc",
+     "sha256": "bbefcd9ce867c064ceb926dfb01f72d4f47480abd93045219c4594125fbb2b61"
+    },
+    "design/15.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!15.SchDoc",
+     "sha256": "e7db38c1a7ba90636e613a03f2794791b4c28c590dadfafbd10b424cbe4785c2"
+    },
+    "design/16.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!16.SchDoc",
+     "sha256": "dc87ca4eb6720fd094113e4f2fb8432bc1ac2f9b102d2bd6f17fe179af153eca"
+    },
+    "design/17.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!17.SchDoc",
+     "sha256": "dae919e65c9e0c2d26cb6843701ad41ab4ee676bf7e6df5b97ad6e4586b2a9a3"
+    },
+    "design/18.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!18.SchDoc",
+     "sha256": "6b269af7c77c5af888f7a19440465c60c3f0d6b69687ad930d879427193cef3b"
+    },
+    "design/19.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!19.SchDoc",
+     "sha256": "35179900cbc314d1d61ae8512d175d6ad523f248fa3bf9a2c20654b5e87ca0ed"
+    },
+    "design/20.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!20.SchDoc",
+     "sha256": "187d544764524cdeb6640a88ad23fb64e545ed0a114135349f54e35678765aff"
+    },
+    "design/21.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!21.SchDoc",
+     "sha256": "497c9a1cae3007906b05eec05162f82e752dac41518e3d70ff13d79ca3819958"
+    },
+    "design/22.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!22.SchDoc",
+     "sha256": "ff055e8872819658311dbb548e7288d017a9ded26644abe1b38af1e5cc724f15"
+    },
+    "design/23.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!23.SchDoc",
+     "sha256": "bd0d160b8b89f2ecdb2d8d4fd2b69811f81696a7c14366cc795ba53f26c58666"
+    },
+    "design/24.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!24.SchDoc",
+     "sha256": "c5a358315a556bb8dcd0a4cfff04dc8948ec84c3f89c4648ba3cc7ca43d5a502"
+    },
+    "design/25.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!25.SchDoc",
+     "sha256": "10cc960fa46a38fb2a03dc1379d4302ce5381e3248cddbecc4ecbffa2e9bbc71"
+    },
+    "design/26.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!26.SchDoc",
+     "sha256": "292f97168da7f7e2e023ad45f429e9570911471c7e1276d3bcfa218c66304c79"
+    },
+    "design/27.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!27.SchDoc",
+     "sha256": "4669023a126654b585ccb669372ec06bb1586bf987e081bf11d5db464374fa23"
+    },
+    "design/28.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!28.SchDoc",
+     "sha256": "bcd9cc4a5599b15f5f024bb4d37e96c498815560301c9039a86c00d4bcbe27d9"
+    },
+    "design/29.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!29.SchDoc",
+     "sha256": "6d437dfaa3125dbb4cc1198465b5dd9db1105beea1c0ccb7a3ebf4af42230d7f"
+    },
+    "design/30.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!30.SchDoc",
+     "sha256": "12d72ef1323bfb791898f0a95319e2dfd15066b3eb36bdffa13ca2e4dad754d2"
+    },
+    "design/31.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!31.SchDoc",
+     "sha256": "94299862e4a77f2cdfa3f318011e67a8a4b8fdf013fb82a6b8181baddb3c1cb8"
+    },
+    "design/32.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!32.SchDoc",
+     "sha256": "d64312376eb9358d6d69b4acf3ffd8cc16841e74538e7568b3d000e256dcc672"
+    },
+    "design/33.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!33.SchDoc",
+     "sha256": "98c806b8856fa26186e3debf2ec763a59b95f0c2327e6c79a3f2717c150192f6"
+    },
+    "design/34.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!34.SchDoc",
+     "sha256": "fb897c981983ca7dbbe9454f61a59199f3a7b689ac0666d28f7d8087b4272258"
+    },
+    "design/35.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!35.SchDoc",
+     "sha256": "43ad337a7ed0b2c4259274ec196854bd1305775043f0efbf4dcc32e26ff91f4f"
+    },
+    "design/36.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!36.SchDoc",
+     "sha256": "61581372bd6ffd46f34f178d94c4837ebdf212d3ae0a59f3bc6566ae007a8a6f"
+    },
+    "design/37.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!37.SchDoc",
+     "sha256": "9f46d29964b739cf34f57cff3a65d537f12853fb3dcb7f3edd92588d8bcab758"
+    },
+    "design/38.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!38.SchDoc",
+     "sha256": "fdc3e37d5207dc0ddd272933d9d772988bb0ba9fb115aeee1f9397781cbd0dcf"
+    },
+    "design/39.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!39.SchDoc",
+     "sha256": "9962382fe121415dc5b8966f52246e1aaf88bb68af6f14614cfb3bdefd3faee7"
+    },
+    "design/40.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!40.SchDoc",
+     "sha256": "3b59032dabbd2253cd69ba15e5b6545e1061eb0f7f1eb188270dbb4af782ac2b"
+    },
+    "design/41.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!41.SchDoc",
+     "sha256": "20aa502d9003ff1bd17c8fe1a863117ac4359a01e8793181f84ca1c28f87b4a7"
+    },
+    "design/42.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!42.SchDoc",
+     "sha256": "7f9ebe5b79c29839f92eb99b0706f641cfa802e6fef1b2b75c3a521c6bdef99c"
+    },
+    "design/43.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!43.SchDoc",
+     "sha256": "d53baffa579676e31aa77adcf460b0b16f8f2ee1de111356a0b37b45007d0e7a"
+    },
+    "design/44.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!44.SchDoc",
+     "sha256": "17d59b06159408d0a4b80dcb6e42fa9de2d5a9bcc9f876b3fa116af277c4d35d"
+    },
+    "design/45.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!45.SchDoc",
+     "sha256": "aacf69e49e0dcb942de7a42039254a1b954522c003ab343f148266575401b4b1"
+    },
+    "design/46.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!46.SchDoc",
+     "sha256": "e441dd979dc65b6d9f3e2c004cd4e9f1d5d7f24048e5208904c5517daa111a00"
+    },
+    "design/47.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!47.SchDoc",
+     "sha256": "7f954a1134d7a8db2b47970b14538c6e1ad9ec1a5f40eb4c0fa51d0b7ec7aa23"
+    },
+    "design/48.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!48.SchDoc",
+     "sha256": "6f4d2183e46951fcdd9a39fbac077892da455ebe75ce5a0e437f273f08f4fca1"
+    },
+    "design/49.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!49.SchDoc",
+     "sha256": "de2896a91d1171c3f3d95c2cce877458f075f554553cc2c6cec4d90730858cad"
+    },
+    "design/50.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!50.SchDoc",
+     "sha256": "8348a4c5148b3288a9b8c401caea8264c35cdd9792339f27c87b65df485f12da"
+    },
+    "design/51.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!51.SchDoc",
+     "sha256": "a5b5f9feaf4d585ce28e2b9ca3e47bf854dd982ec11b8692531d60d52de0df15"
+    },
+    "design/52.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!52.SchDoc",
+     "sha256": "09476a05905bf22fde1bbcf630602a9e13a04547bf56df49a3a27aff4b194214"
+    },
+    "design/53.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!53.SchDoc",
+     "sha256": "d7281ad4c8f64086da1d35415f226d211f58f595832d0fa1228892b1b4a91513"
+    },
+    "design/54.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!54.SchDoc",
+     "sha256": "d3cbeaeeade0c3cb0e75ad7a14b28476ebff83f289c2c76c9500e534f729d591"
+    },
+    "design/55.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!55.SchDoc",
+     "sha256": "5d1e475cf86dde5d9e62f87becb64717b15012e824929448ed525bce925c9698"
+    },
+    "design/56.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!56.SchDoc",
+     "sha256": "c875b2e89da73c75c302276a254b5adef7b27a7ba85a92d4f884d6e44dd662d1"
+    },
+    "design/57.SchDoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!57.SchDoc",
+     "sha256": "8505b9f046ebae2d6bd8c9df7464928a73867e123d1bf760477e9262cc4be7f8"
+    },
+    "design/AssemblyRelease.OutJob": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!AssemblyRelease.OutJob",
+     "sha256": "c35d697f8340a9590e007007fa561b381fa799d8f73dd55798c6670b8b316c89"
+    },
+    "design/Common Documentation.OutJob": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!Common Documentation.OutJob",
+     "sha256": "18958c25d3c4d25d348972a08d8b139d169402818dc1257a85420422f91adb79"
+    },
+    "design/FabricationRelease.OutJob": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!FabricationRelease.OutJob",
+     "sha256": "f39d2c5fb6522fdbe36ea5501c5915b82ba0a8ff4411cd8c2c69a069c420b6a3"
+    },
+    "design/Job1.OutJob": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!Job1.OutJob",
+     "sha256": "13a534438c5ede685b589caa3efff05c1ccb772ef30fa996d8cea6ef913b3345"
+    },
+    "design/PROC181E1-1_BRD_11_3.pcbdoc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!PROC181E1-1_BRD_11_3.pcbdoc",
+     "sha256": "8444ad8456ff028b7aa11389362ba2fbc01291e87ff46e394576cb044c3612fc"
+    },
+    "design/PROC181E1-1_SCH_With_Design_Updates..Notes_V1.0.PrjPcb": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!PROC181E1-1_SCH_With_Design_Updates..Notes_V1.0.PrjPcb",
+     "sha256": "5bca99bd39d6f9b3d8a483b6906b72463014e4645af1ba1608715c8d713ec3b6"
+    },
+    "design/PROC181E1-1_SCH_With_Design_Updates..Notes_V1.0.PrjPcbStructure": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!PROC181E1-1_SCH_With_Design_Updates..Notes_V1.0.PrjPcbStructure",
+     "sha256": "44b4117deae3b317232e6af9a99cb3181d6a434b03152b820c5686cbd55591ff"
+    },
+    "design/PROC181E1-1_SCH_With_Design_Updates..Notes_V1.0.PrjPcbVariants": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!PROC181E1-1_SCH_With_Design_Updates..Notes_V1.0.PrjPcbVariants",
+     "sha256": "3b40b157f9954d2c4df8e8ccd2de469df464fc47b4d9736eaa50d3884e64193c"
+    },
+    "design/PROC181E1-1_SCH_With_Design_Updates..Notes_V1.0_Library.SchLib": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!PROC181E1-1_SCH_With_Design_Updates..Notes_V1.0_Library.SchLib",
+     "sha256": "6f90e64bcf758dc7e57ee35a249b900808c0473631132f7f915c7ce70e2fcc77"
+    },
+    "design/Schematic PDF.OutJob": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!Schematic PDF.OutJob",
+     "sha256": "d47b6aebf9f83242d350f8a18179892bff8f3a08edd14e2a4b822f2b612bfe13"
+    },
+    "design/Validation.OutJob": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/3_BoardFile/Altium/PROC181E1-1_PRJPCB.zip!Validation.OutJob",
+     "sha256": "4dc2f5b957f0e71aba5dc33a4044ebb39884e6b21eee8823737d4229e9a33a05"
+    },
+    "fab/gerber/PROC181E1-1_BRD_11_3.G1": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/4_Gerber/274X/PROC181E1-1_274XGBR.zip!PROC181E1-1_274XGBR/PROC181E1-1_BRD_11_3.G1",
+     "sha256": "5c66a8af485d40790ecdfcca8f9f63e071f629f6f7c958819894ea8280955b6c"
+    },
+    "fab/gerber/PROC181E1-1_BRD_11_3.G2": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/4_Gerber/274X/PROC181E1-1_274XGBR.zip!PROC181E1-1_274XGBR/PROC181E1-1_BRD_11_3.G2",
+     "sha256": "6409266bbd0ba52a01e4792d4443dcc5e3d9fdaadce8a3df7f8dc45a87c8c6d2"
+    },
+    "fab/gerber/PROC181E1-1_BRD_11_3.G3": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/4_Gerber/274X/PROC181E1-1_274XGBR.zip!PROC181E1-1_274XGBR/PROC181E1-1_BRD_11_3.G3",
+     "sha256": "2024f875a7bae93f20dc0c0cb03096a0b628816f8d3a0b5cecc166e4e4afc513"
+    },
+    "fab/gerber/PROC181E1-1_BRD_11_3.G4": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/4_Gerber/274X/PROC181E1-1_274XGBR.zip!PROC181E1-1_274XGBR/PROC181E1-1_BRD_11_3.G4",
+     "sha256": "9176204571d893cdb697d0e5e7b122f67c7e6495a533924ce49697a5d2806fe5"
+    },
+    "fab/gerber/PROC181E1-1_BRD_11_3.GBL": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/4_Gerber/274X/PROC181E1-1_274XGBR.zip!PROC181E1-1_274XGBR/PROC181E1-1_BRD_11_3.GBL",
+     "sha256": "4fa197b4cbe52fecc24d38601767767129e5d017d59adfb1b6f3e1ea10db7793"
+    },
+    "fab/gerber/PROC181E1-1_BRD_11_3.GBO": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/4_Gerber/274X/PROC181E1-1_274XGBR.zip!PROC181E1-1_274XGBR/PROC181E1-1_BRD_11_3.GBO",
+     "sha256": "33264544fd6a445292a2909d21f5f1a3876f60029e6488b9244ad8be01befc31"
+    },
+    "fab/gerber/PROC181E1-1_BRD_11_3.GBP": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/4_Gerber/274X/PROC181E1-1_274XGBR.zip!PROC181E1-1_274XGBR/PROC181E1-1_BRD_11_3.GBP",
+     "sha256": "4b330712b4355c08dc953d9de8b30f30fe9673089e3359c0e884038b9191a451"
+    },
+    "fab/gerber/PROC181E1-1_BRD_11_3.GBS": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/4_Gerber/274X/PROC181E1-1_274XGBR.zip!PROC181E1-1_274XGBR/PROC181E1-1_BRD_11_3.GBS",
+     "sha256": "25545b41563a357f5d20803744ea559be589c5ea980d42c3a33f914b0b637198"
+    },
+    "fab/gerber/PROC181E1-1_BRD_11_3.GD1": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/4_Gerber/274X/PROC181E1-1_274XGBR.zip!PROC181E1-1_274XGBR/PROC181E1-1_BRD_11_3.GD1",
+     "sha256": "82871edcdc1c2b99f102a12202000c93677b72b9a7a5c924584c6e09f0289a80"
+    },
+    "fab/gerber/PROC181E1-1_BRD_11_3.GM1": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/4_Gerber/274X/PROC181E1-1_274XGBR.zip!PROC181E1-1_274XGBR/PROC181E1-1_BRD_11_3.GM1",
+     "sha256": "e3645ec678e56eed9e7b6e33b136997374c9eef8dac51b505f37bd19d299fb6d"
+    },
+    "fab/gerber/PROC181E1-1_BRD_11_3.GTL": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/4_Gerber/274X/PROC181E1-1_274XGBR.zip!PROC181E1-1_274XGBR/PROC181E1-1_BRD_11_3.GTL",
+     "sha256": "d7daf1bea9f8f8c0f8f3728a4aabe11f9a5030bd2301dd2957279a2b213ff471"
+    },
+    "fab/gerber/PROC181E1-1_BRD_11_3.GTO": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/4_Gerber/274X/PROC181E1-1_274XGBR.zip!PROC181E1-1_274XGBR/PROC181E1-1_BRD_11_3.GTO",
+     "sha256": "1b1a1b400c6fb8b4f3d53faaa3c09feb210202b676ede500504de154fdf7a8f8"
+    },
+    "fab/gerber/PROC181E1-1_BRD_11_3.GTP": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/4_Gerber/274X/PROC181E1-1_274XGBR.zip!PROC181E1-1_274XGBR/PROC181E1-1_BRD_11_3.GTP",
+     "sha256": "ba9afec3656fbcb1aebcf6bbe07a98f227b561db15bf7a53ebfe8d52235a7d41"
+    },
+    "fab/gerber/PROC181E1-1_BRD_11_3.GTS": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/4_Gerber/274X/PROC181E1-1_274XGBR.zip!PROC181E1-1_274XGBR/PROC181E1-1_BRD_11_3.GTS",
+     "sha256": "60b641e99358162baf2f5fb5ec7023d9ea7238d4c4af5b84cab054ca0a10e022"
+    },
+    "fab/gerber/PROC181E1-1_BRD_11_3-RoundHoles-NonPlated.TXT": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/4_Gerber/274X/PROC181E1-1_274XGBR.zip!PROC181E1-1_274XGBR/PROC181E1-1_BRD_11_3-RoundHoles-NonPlated.TXT",
+     "sha256": "a4c209c79d220269d54b0aad526cdb6615a9887c844d479498e56349bc35d9b7"
+    },
+    "fab/gerber/PROC181E1-1_BRD_11_3-RoundHoles-Plated.TXT": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/4_Gerber/274X/PROC181E1-1_274XGBR.zip!PROC181E1-1_274XGBR/PROC181E1-1_BRD_11_3-RoundHoles-Plated.TXT",
+     "sha256": "670d176adf1b0e02cca8646cbdf010617728edc1858ddce118970d5c343b24d9"
+    },
+    "fab/gerber/PROC181E1-1_BRD_11_3-SlotHoles-Plated.TXT": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/4_Gerber/274X/PROC181E1-1_274XGBR.zip!PROC181E1-1_274XGBR/PROC181E1-1_BRD_11_3-SlotHoles-Plated.TXT",
+     "sha256": "374fcb17d12aeb86b1eafbfce6c230fe91e5d6304f14d66b7bf8c5916d5cc774"
+    },
+    "fab/gerber/Readme_Fab.txt": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/4_Gerber/274X/PROC181E1-1_274XGBR.zip!PROC181E1-1_274XGBR/Readme_Fab.txt",
+     "sha256": "abc92301992121bdb5e1ab63dc6e7a54fbeb7eb2ac1a2e07bc22d982740d78bb"
+    },
+    "fab/PROC181E1-1_BOM.xls": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/2_BOM/PROC181E1-1_BOM.xls",
+     "sha256": "526eca92bc49144d497afebfc77bb19f366821e2fa6be61d6d1664cc79b67b7e"
+    },
+    "fab/PROC181E1-1_IPCD356.ipc": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/4_Gerber/IPC-D-356_NETLIST/PROC181E1-1_IPCD356.ipc",
+     "sha256": "3c425bc0214168874a6b914ed580d36667be60ae9b614cd45f4cc1a744f009b7"
+    },
+    "fab/PROC181E1-1_ODBGBR.tgz": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/4_Gerber/ODBGBR/PROC181E1-1_ODBGBR.tgz",
+     "sha256": "bf34e62b8ce0786362bd2e72d291c4a23e45335a2727a51e9b0feb9b2b12db3d"
+    },
+    "fab/_PROC181E1-1_XY_REPORT.XLS": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/6_Assembly_Models_Package/XY-REP/_PROC181E1-1_XY_REPORT.XLS",
+     "sha256": "df99aa7d2b0db4543ed59ce5b1a4dd956014be6542611b00560258dfb3047ae4"
+    },
+    "3d/PROC181E1-1_BRD.step": {
+     "src": "TMDS62LEVM Design File Package Altium (Rev. B)/PROC180/PROC181E1_1/6_Assembly_Models_Package/3D/PROC181E1-1_BRD.step",
+     "sha256": "9a3bca010183e154a40695b71cf5d411afc6e921aa1cac5934e522aaa8d63624"
+    }
+   }
+  },
+  {
+   "id": "urukul",
+   "title": "Sinara Urukul",
+   "refs": [
+    "R2",
+    "R10"
+   ],
+   "covers": "Most tracks, 7 sheets, harnesses, stackup, BomDoc, PCBDwf; Panel_9910 embedded-board panel of R2",
+   "licence": "none at repo root (all rights reserved; local testing only)",
+   "altium": "Release 23.6 (PcbDoc FileVersionInfo); panel Release 20.0",
+   "source": {
+    "type": "git",
+    "host": "github",
+    "repo": "sinara-hw/Urukul",
+    "commit": "26aa02a0b66ebe02d6381ad023455da1e4391f4c"
+   },
+   "files": {
+    "design/PCB/CLK_INPUT.SchDoc": {
+     "src": "PCB/CLK_INPUT.SchDoc",
+     "sha256": "8819d58f74d06565e535322268eca4c2c01a4c963542a04108935e8892744064"
+    },
+    "design/PCB/CTRL_LOGIC.Harness": {
+     "src": "PCB/CTRL_LOGIC.Harness",
+     "sha256": "408ba649eb98745dec277060d608d855c73a7d0f45a133d5a6ee2e583f296457"
+    },
+    "design/PCB/CTRL_LOGIC.SchDoc": {
+     "src": "PCB/CTRL_LOGIC.SchDoc",
+     "sha256": "33a99d55ea9549096ea3b920242d023e5d2b82a94db639d95117498d3005009a"
+    },
+    "design/PCB/DDS_OUT_channel.SchDoc": {
+     "src": "PCB/DDS_OUT_channel.SchDoc",
+     "sha256": "279403381d433f62230a7d1921678b3cf158a3a1b3dc79f34192940b27bcc6ae"
+    },
+    "design/PCB/DDS_channel.Harness": {
+     "src": "PCB/DDS_channel.Harness",
+     "sha256": "bc8a390df72d66108c939fef7fd02cc08816908297ac458402a905f601c1efd4"
+    },
+    "design/PCB/DDS_channel.SchDoc": {
+     "src": "PCB/DDS_channel.SchDoc",
+     "sha256": "bd2382a2efadf6ee751d70266bf8e98ec0a6d7e7be99d74d284a5e54dca2d425"
+    },
+    "design/PCB/LVDS_IFC_DDS.SchDoc": {
+     "src": "PCB/LVDS_IFC_DDS.SchDoc",
+     "sha256": "90ecd36037b756d7e997b51399f725641960211f69577cc151250dd2cb56e3a2"
+    },
+    "design/PCB/Supply_DDS.SchDoc": {
+     "src": "PCB/Supply_DDS.SchDoc",
+     "sha256": "a0ac462f1b40e9be6abe16ac347765c0568ec9d9af2a36a116713fa6d5e6b310"
+    },
+    "design/PCB/Urukul.BomDoc": {
+     "src": "PCB/Urukul.BomDoc",
+     "sha256": "51bec505522c86fb28086ab23767b6f5b85fd2161631675a716f188645fbf8d8"
+    },
+    "design/PCB/Urukul.PCBDwf": {
+     "src": "PCB/Urukul.PCBDwf",
+     "sha256": "e22f7ed0957951e406db38634843fe8c2a24233f628687794a6110a21393df54"
+    },
+    "design/PCB/Urukul.PcbDoc": {
+     "src": "PCB/Urukul.PcbDoc",
+     "sha256": "35297ab389d84370fc9c35bfe3df93f453f996f29f649e70ac55c39b1096fc03"
+    },
+    "design/PCB/Urukul.PrjPCB": {
+     "src": "PCB/Urukul.PrjPCB",
+     "sha256": "119635c5eaa00c6d0e4fc1b4d96936c613234fe6e5a7a7e6915bf1be13796b2b"
+    },
+    "design/PCB/Urukul.PrjPCBStructure": {
+     "src": "PCB/Urukul.PrjPCBStructure",
+     "sha256": "a1ca0dc14be350824b32ab83acaa4bea109c3ce79de7eaf583ce32ed4969b928"
+    },
+    "design/PCB/Urukul.schdoc": {
+     "src": "PCB/Urukul.schdoc",
+     "sha256": "697e61d621b96403eacffaddbe620d35b8b43001818b36a68c07048726bdfe39"
+    },
+    "design/PCB/Urukul.stackup": {
+     "src": "PCB/Urukul.stackup",
+     "sha256": "e0a27931209acd06e7f43f76a06cc94ebefd80beae6da2a4c2cd00dcb264cf31"
+    },
+    "design/Panel_9910/Panel_Urukul_9910.PcbDoc": {
+     "src": "Panel_9910/Panel_Urukul_9910.PcbDoc",
+     "sha256": "6e4df9d53ea124d9d4816a736b21d0589cbe380b7e5e8a411c15e29f29af6856"
+    }
+   }
+  },
+  {
+   "id": "oak-dm3370-rae",
+   "title": "Luxonis OAK DM3370 (RAE)",
+   "refs": [
+    "R3"
+   ],
+   "covers": "28 layers, most TrueType text, 18 sheets, 16 harnesses, PCBDwf drawings",
+   "licence": "MIT (root LICENSE)",
+   "altium": "Release 22.0 (PcbDoc FileVersionInfo)",
+   "source": {
+    "type": "git",
+    "host": "github",
+    "repo": "luxonis/oak-hardware",
+    "commit": "7d569e3ccdff30014a498dc6c64a2e0dcad6964c"
+   },
+   "files": {
+    "design/PCB/Assembly_Drawing.PCBDwf": {
+     "src": "DM3370_RAE/PCB/Assembly_Drawing.PCBDwf",
+     "sha256": "b153738a958b38a16458ed99f4587604d32544f007d7faa8669e4850d0543abf"
+    },
+    "design/PCB/DM3370.PcbDoc": {
+     "src": "DM3370_RAE/PCB/DM3370.PcbDoc",
+     "sha256": "64e23e984eac9f9d68114bae333a5929ada60f615402539f115867a286758148"
+    },
+    "design/PCB/DM3370.PrjPcb": {
+     "src": "DM3370_RAE/PCB/DM3370.PrjPcb",
+     "sha256": "e4f0353a30cd12e08d1732d52b8026213044716e847248919c5a3e5b153cf75e"
+    },
+    "design/PCB/DM3370_Connector_A.Harness": {
+     "src": "DM3370_RAE/PCB/DM3370_Connector_A.Harness",
+     "sha256": "7c165e1452a7a0b7cb82c159390f9ff098834be695a50a3a4dac2a70b38adc3c"
+    },
+    "design/PCB/DM3370_Connector_A.SchDoc": {
+     "src": "DM3370_RAE/PCB/DM3370_Connector_A.SchDoc",
+     "sha256": "51c59676571ce21d10c5333333470741e35b1010cf30754334b14b48ba52a5fb"
+    },
+    "design/PCB/DM3370_Connector_B.Harness": {
+     "src": "DM3370_RAE/PCB/DM3370_Connector_B.Harness",
+     "sha256": "5802676044557eb0f6f694bcbcea16af4ad2fe2ce246d94f603be0b5f726550f"
+    },
+    "design/PCB/DM3370_Connector_B.SchDoc": {
+     "src": "DM3370_RAE/PCB/DM3370_Connector_B.SchDoc",
+     "sha256": "ef841cd4c61f8d03a30331486304eb866932d1147d8a9c3f91bbc79e8ae9a7ee"
+    },
+    "design/PCB/DM3370_Connector_C.Harness": {
+     "src": "DM3370_RAE/PCB/DM3370_Connector_C.Harness",
+     "sha256": "02d4916ca9553bbb9957bc3502ca1cc68563269c3ed28ffd00f84dfc07db6333"
+    },
+    "design/PCB/DM3370_Connector_C.SchDoc": {
+     "src": "DM3370_RAE/PCB/DM3370_Connector_C.SchDoc",
+     "sha256": "eacd7853b873daf2174ac2ed66276949c913ff25eb790666b8adb2820ddfc396"
+    },
+    "design/PCB/DM3370_EEPROM_Add.Harness": {
+     "src": "DM3370_RAE/PCB/DM3370_EEPROM_Add.Harness",
+     "sha256": "45f8c545b30cee0b1dba9acee3291f80dcbce6dd5adae04ad45eb585ca4261d4"
+    },
+    "design/PCB/DM3370_EEPROM_Add.SchDoc": {
+     "src": "DM3370_RAE/PCB/DM3370_EEPROM_Add.SchDoc",
+     "sha256": "02b4f80c74443191b164b9c9980e247da2e2b1b46ce04330d8008bb481fe01cb"
+    },
+    "design/PCB/DM3370_I2S_MICS.Harness": {
+     "src": "DM3370_RAE/PCB/DM3370_I2S_MICS.Harness",
+     "sha256": "35bfa18fea98787d354cb3884c21d04fe918bc324ace53d4afbb57f0ddf1cf20"
+    },
+    "design/PCB/DM3370_I2S_MICS.SchDoc": {
+     "src": "DM3370_RAE/PCB/DM3370_I2S_MICS.SchDoc",
+     "sha256": "5ae84f5bd765cf7d81b7c547d6b3ef7f8d49b24073459176045a3c83386a72af"
+    },
+    "design/PCB/DM3370_IMU_BMI270.Harness": {
+     "src": "DM3370_RAE/PCB/DM3370_IMU_BMI270.Harness",
+     "sha256": "f485ba0d4d82f0ee99972d88f9b78b9733143409a42f953bf30a14d9e8d40d3f"
+    },
+    "design/PCB/DM3370_IMU_BMI270.SchDoc": {
+     "src": "DM3370_RAE/PCB/DM3370_IMU_BMI270.SchDoc",
+     "sha256": "1cbb1e625a082c657634eb6c4067641332cf4e342c6f01dbf2c0e7e148d47a6c"
+    },
+    "design/PCB/DM3370_IMX214.Harness": {
+     "src": "DM3370_RAE/PCB/DM3370_IMX214.Harness",
+     "sha256": "53ce33e653d56a3973a4e9d027910e8cf2e23b5ea7bb099b839d05e9adfb26a9"
+    },
+    "design/PCB/DM3370_IMX214.SchDoc": {
+     "src": "DM3370_RAE/PCB/DM3370_IMX214.SchDoc",
+     "sha256": "5cdab0dc31760949aee3ef4400dfa7b54b7d84848e766ea279423180ecc3ee14"
+    },
+    "design/PCB/DM3370_LCD_LEDring.Harness": {
+     "src": "DM3370_RAE/PCB/DM3370_LCD_LEDring.Harness",
+     "sha256": "2ef502fda21cd39cc2dd719e0448066d16aac2e2e176e047b8e6d07be32bebaf"
+    },
+    "design/PCB/DM3370_LCD_LEDring.SchDoc": {
+     "src": "DM3370_RAE/PCB/DM3370_LCD_LEDring.SchDoc",
+     "sha256": "997cb820c7813206cc86da3ea7d93376ae1206059dfaeafe301c0ee97cdcec1d"
+    },
+    "design/PCB/DM3370_Motor.Harness": {
+     "src": "DM3370_RAE/PCB/DM3370_Motor.Harness",
+     "sha256": "84a2197b91a12bc190854bbecdcbee85bbcf5dc93d278b07edf2067e14547f2e"
+    },
+    "design/PCB/DM3370_Motor.SchDoc": {
+     "src": "DM3370_RAE/PCB/DM3370_Motor.SchDoc",
+     "sha256": "48ca0a96ee17ee614d5314972be54251db372e84c1da750799e56f371dc8b315"
+    },
+    "design/PCB/DM3370_OV9782_1-2.Harness": {
+     "src": "DM3370_RAE/PCB/DM3370_OV9782_1-2.Harness",
+     "sha256": "7e77c87373581b6a4f334a0f85e3e3cf7a22d24c9c2f8808b963e09096b298f7"
+    },
+    "design/PCB/DM3370_OV9782_1-2.SchDoc": {
+     "src": "DM3370_RAE/PCB/DM3370_OV9782_1-2.SchDoc",
+     "sha256": "d824013cd9544930dd4feb889308476d5a14c37cf9ee18194f747dd918a6dcf6"
+    },
+    "design/PCB/DM3370_OV9782_3-4.Harness": {
+     "src": "DM3370_RAE/PCB/DM3370_OV9782_3-4.Harness",
+     "sha256": "588712ef4dfb59c766cc71b110e9d5edd7b3d8abf3032b4e8f8b41e6b1298cb1"
+    },
+    "design/PCB/DM3370_OV9782_3-4.SchDoc": {
+     "src": "DM3370_RAE/PCB/DM3370_OV9782_3-4.SchDoc",
+     "sha256": "e4e3f8fa2c33b8c6d28bfb0d951b24deb3d1a0dcf53f132f6282e9ed02866055"
+    },
+    "design/PCB/DM3370_PCIE_CLK.Harness": {
+     "src": "DM3370_RAE/PCB/DM3370_PCIE_CLK.Harness",
+     "sha256": "373e7ce43354473435bd00bf1da643673a3e6b75aee20eb1151c64ba691272a2"
+    },
+    "design/PCB/DM3370_PCIE_CLK.SchDoc": {
+     "src": "DM3370_RAE/PCB/DM3370_PCIE_CLK.SchDoc",
+     "sha256": "783c7932176417d29dea78dc8f3dc2fac8c79de0075b6f7ec7a4be9140765652"
+    },
+    "design/PCB/DM3370_PCIe.Harness": {
+     "src": "DM3370_RAE/PCB/DM3370_PCIe.Harness",
+     "sha256": "ddf5894e1eccc370816bfa4589ac908c93fd463fef6ca1b14e98d44346932d85"
+    },
+    "design/PCB/DM3370_PCIe.SchDoc": {
+     "src": "DM3370_RAE/PCB/DM3370_PCIe.SchDoc",
+     "sha256": "175dd714b9d1c7a583ba567c5fd438e141ea1f1c30284d6fc81a220dcba929dc"
+    },
+    "design/PCB/DM3370_Power.Harness": {
+     "src": "DM3370_RAE/PCB/DM3370_Power.Harness",
+     "sha256": "598ccffc4ba3491021687502cf5333eb0bf3bf5da0e474a1cb9d3bf3ebdfcc39"
+    },
+    "design/PCB/DM3370_Power.SchDoc": {
+     "src": "DM3370_RAE/PCB/DM3370_Power.SchDoc",
+     "sha256": "5afa9e65ccd1faeb1d31716ae3befec9d464e30abd6ca2980fe22fd5b6e07ee7"
+    },
+    "design/PCB/DM3370_USB.Harness": {
+     "src": "DM3370_RAE/PCB/DM3370_USB.Harness",
+     "sha256": "58ada84bb81879905d2411597e9f68662b32f9783749d08ec0ee9a50d8c603c9"
+    },
+    "design/PCB/DM3370_USB.SchDoc": {
+     "src": "DM3370_RAE/PCB/DM3370_USB.SchDoc",
+     "sha256": "2ab80d1e4738d6911f4f20f0cf763779f1eeb51ac07e2a0b2be62802e0dfea2a"
+    },
+    "design/PCB/DM3370_speaker.Harness": {
+     "src": "DM3370_RAE/PCB/DM3370_speaker.Harness",
+     "sha256": "6e068cdc1e3dc8f2ebaf52a2018a48978cf7d2c777091bfcc0da20657c410d81"
+    },
+    "design/PCB/DM3370_speaker.SchDoc": {
+     "src": "DM3370_RAE/PCB/DM3370_speaker.SchDoc",
+     "sha256": "0efd4cf7f5a448895e4a078c3428df5c9965c3963d02a0786811e88b752ea32a"
+    },
+    "design/PCB/Fabrication_Drawing.PCBDwf": {
+     "src": "DM3370_RAE/PCB/Fabrication_Drawing.PCBDwf",
+     "sha256": "8715e6d72b9d8a123f923d89b43a4165d7a2437f663b8f41d6eefeced589c7c9"
+    },
+    "design/PCB/Project_Information.SchDoc": {
+     "src": "DM3370_RAE/PCB/Project_Information.SchDoc",
+     "sha256": "a9b980040541c8909196091506a9b2ef1254018d251d7b438a53c6720317eae1"
+    },
+    "design/PCB/TopLevel.SchDoc": {
+     "src": "DM3370_RAE/PCB/TopLevel.SchDoc",
+     "sha256": "19229739534ab270829953ab901c6afd6cb26f409a31dc6402fdd987da8deb9c"
+    }
+   }
+  },
+  {
+   "id": "openrex-v1i1",
+   "title": "FEDEVEL OpenRex V1I1",
+   "refs": [
+    "G1b source"
+   ],
+   "covers": "i.MX6 10-layer board, 30 sheets, variants, OutJob; manufacturer Gerber and NC drill; whole-board STEP",
+   "licence": "CC BY 4.0 with FEDEVEL restriction on commercial educational use",
+   "altium": "",
+   "source": {
+    "type": "gdrive",
+    "id": "1RMyKBr-u797W0PX-Fj6DOs394-n7mJcS",
+    "page": "https://www.imx6rex.com/open-rex"
+   },
+   "files": {
+    "design/OpenRex JobFile.OutJob": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/OpenRex JobFile.OutJob",
+     "sha256": "c73bb592606aa93cee17eb9d3bdfe34333efda66cd89bbeb8d4f7162333bcef3"
+    },
+    "design/OpenRex_V1I1 Project.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/OpenRex_V1I1 Project.SchDoc",
+     "sha256": "491d09e826f337ba0f65cb8f54fcc3d4aba141d753d40786ed5c180ae94b8229"
+    },
+    "design/OpenRex_V1I1.PrjPcb": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/OpenRex_V1I1.PrjPcb",
+     "sha256": "e2e5b94f02b4627c3daacb07426ae451d653dd2151cba161946ed325be579c31"
+    },
+    "design/OpenRex_V1I1.PrjPcbStructure": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/OpenRex_V1I1.PrjPcbStructure",
+     "sha256": "2760ab8d6c5c42c66339d9c89a37bbdaa9e3adc0605dae71c9a3827a853da975"
+    },
+    "design/OpenRex_V1I1.PrjPcbVariants": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/OpenRex_V1I1.PrjPcbVariants",
+     "sha256": "c9c59702da18a3109f09ab3ba2fdd2a2539e8ebdb4f4010593c643a0d3c86501"
+    },
+    "design/OpenRex_V1I1_PCB.PcbDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/OpenRex_V1I1_PCB.PcbDoc",
+     "sha256": "8ad2f0044e725c1d3d70ad82956a198e5616f24862d8a3cc32da18392734d68b"
+    },
+    "design/[01] - COVER PAGE.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[01] - COVER PAGE.SchDoc",
+     "sha256": "ba5e4af19b3f5a179bb308d8a2507f74e2a1c17c4726938510fba03683291630"
+    },
+    "design/[02] - BLOCK DIAGRAM.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[02] - BLOCK DIAGRAM.SchDoc",
+     "sha256": "ed91b5946bdd27d54092ae391b31361471cce33a857383174bc2f70b62eef1d9"
+    },
+    "design/[03] - CPU - DDR3, DDR3 MEM.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[03] - CPU - DDR3, DDR3 MEM.SchDoc",
+     "sha256": "7dcfa3c25cb91da665f3c59473696f501dfa0113811e9e2fdf3e70acc43063cd"
+    },
+    "design/[04] - CPU - PCIE, USB.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[04] - CPU - PCIE, USB.SchDoc",
+     "sha256": "520b3f7b38e40491dc2f5cc86d276127edd69e64da2029f7284655eac82112e1"
+    },
+    "design/[05] - CPU - HDMI, LVDS.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[05] - CPU - HDMI, LVDS.SchDoc",
+     "sha256": "daafd5dcf92599523bcf74760cb31ab50a922e31059cf217a62ddf4ba42831fb"
+    },
+    "design/[06] - CPU - ETHERNET, SATA.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[06] - CPU - ETHERNET, SATA.SchDoc",
+     "sha256": "aefbb084c8749c533a3f69e7cd1e81dfd5e76d6d1d213d69a078efeeda348d04"
+    },
+    "design/[07] - CPU - CSI, DISP.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[07] - CPU - CSI, DISP.SchDoc",
+     "sha256": "d398c29563cfc6aaa8f42ff69971572bc787b287880481ee50d852f7f39eb98a"
+    },
+    "design/[08] - CPU - SPI, UART.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[08] - CPU - SPI, UART.SchDoc",
+     "sha256": "9f0ff039ff32882c1ac476bd83c8b9f372e7ea860ddff997f05bb3a21f0cb544"
+    },
+    "design/[09] - CPU - SD, AUDIO, I2C, CAN.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[09] - CPU - SD, AUDIO, I2C, CAN.SchDoc",
+     "sha256": "267037d0e3b85cf9d925caeb0971507ff29289b2ea39f96e580164f0fe73e197"
+    },
+    "design/[10] - CPU - GPIO, PWM, LEDS, BUTTONS.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[10] - CPU - GPIO, PWM, LEDS, BUTTONS.SchDoc",
+     "sha256": "4c9ae3b64fa386b6162c5c932e14dc64040e9c51ed7118bdfa086aefe3459bc8"
+    },
+    "design/[11] - CPU - JTAG, CONTROL.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[11] - CPU - JTAG, CONTROL.SchDoc",
+     "sha256": "f8fb5aac2da681c1c4b09ad617336d322f7d47f89d930bad763b2ae51b9597c8"
+    },
+    "design/[12] - CPU - POWER.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[12] - CPU - POWER.SchDoc",
+     "sha256": "91a54b1f6d8446baa8fd0b49539bd9173d62989b6afe8a487f38b719b685fcb0"
+    },
+    "design/[13] - CPU - UNUSED.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[13] - CPU - UNUSED.SchDoc",
+     "sha256": "9c38083833b1434425120f7168477cbfb24c0b0748ae6a942afa5e17eef2e06a"
+    },
+    "design/[14] - MCU.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[14] - MCU.SchDoc",
+     "sha256": "5d0150c7eeaf2a3e346d1abe694e3c2e405656a2505c0931c518b285d32a75e0"
+    },
+    "design/[15] - ETHERNET PHY.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[15] - ETHERNET PHY.SchDoc",
+     "sha256": "212d44006f1db537b9ad25332a80a2a26130431b258df76c48a927d73c11498d"
+    },
+    "design/[16] - HDMI.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[16] - HDMI.SchDoc",
+     "sha256": "0501ffd7113d8183082634b549d92f90f133ce37ab949e9b3d0efcb1f374530e"
+    },
+    "design/[17] - LVDS, CSI, LCD, TSC.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[17] - LVDS, CSI, LCD, TSC.SchDoc",
+     "sha256": "7ac3899c6b9ad6d05d7af72a6f9810908270d9a0a53bb7055dfc240ad7087981"
+    },
+    "design/[18] - PCIE MINI.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[18] - PCIE MINI.SchDoc",
+     "sha256": "e90e92b344098218d19a0bb5ed9e7a171aa956ac4bf9543f7beabd4746c180a6"
+    },
+    "design/[19] - USB.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[19] - USB.SchDoc",
+     "sha256": "a8d30548f9e746bb0cd95adef28b8e7ae375a2a46dcb00e9775d1dedb056b139"
+    },
+    "design/[20] - ETHERNET, SATA.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[20] - ETHERNET, SATA.SchDoc",
+     "sha256": "3b74d64e2b046bde22668a889440a8319704787c4a540b4a055080fe7d952ed8"
+    },
+    "design/[21] - AUDIO.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[21] - AUDIO.SchDoc",
+     "sha256": "5ead938e52de02a09c57958805c836c06455dc28a543067228a933433862f0cb"
+    },
+    "design/[22] - SD CARD, SPI, FLASH, EEPROM,.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[22] - SD CARD, SPI, FLASH, EEPROM,.SchDoc",
+     "sha256": "c32809e6eb5fd598a5d31967bcec431b55a4b21e5338910113b1c6bfed8a418a"
+    },
+    "design/[22] - SD CARD.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[22] - SD CARD.SchDoc",
+     "sha256": "d86ec6c3998eb19eca02d44c307917340215889970c67a5fdc682923e28d8edc"
+    },
+    "design/[23] - SENSORS, CAN, IR.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[23] - SENSORS, CAN, IR.SchDoc",
+     "sha256": "995910d4e375e62d9f1b050b52bc1d0b142df9b958b7f4b35a8bb9e06091dcb1"
+    },
+    "design/[23] - SENSORS, FLASH, EEPROM, CAN, IR.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[23] - SENSORS, FLASH, EEPROM, CAN, IR.SchDoc",
+     "sha256": "82572a86b488cdf3afb06c0a37bbec29ad466d284b96511d1292847af92330ba"
+    },
+    "design/[24] - HEADERS, UART.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[24] - HEADERS, UART.SchDoc",
+     "sha256": "c8493e6c2a6ff47469c2366bbde7132015502a113f1f715ab5da67dc86e31e6a"
+    },
+    "design/[25] - LEDS, BUTTONS.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[25] - LEDS, BUTTONS.SchDoc",
+     "sha256": "4bf9ac21f3e8e81ad76ef98a12abf931cabf9cd470cfaa25ad56581d46fb7ab3"
+    },
+    "design/[26] - PWR PMIC.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[26] - PWR PMIC.SchDoc",
+     "sha256": "5cb799de1e5c7ebad1f9658b9731ba7d1a3ac8f7e35987677b4e18199f633869"
+    },
+    "design/[27] - PWR 1V375 OPT, 3V3 OPT.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[27] - PWR 1V375 OPT, 3V3 OPT.SchDoc",
+     "sha256": "a890b6867a7dc9cda793cb3aebf96cfe7eaf4e1d262555e0a626b5124664b589"
+    },
+    "design/[28] - PWR IN, MECH, DOC.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[28] - PWR IN, MECH, DOC.SchDoc",
+     "sha256": "a11a5f39ee321c59215c5c896bba8fd216738fd09c9a87e18959debb7b72b3a2"
+    },
+    "design/[29] - POWER SEQUENCING.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[29] - POWER SEQUENCING.SchDoc",
+     "sha256": "4836524e91f2d93f2c6654e25471a3bffeebe5075ce21c6f53507a6144bb7a15"
+    },
+    "design/[30] - REVISION HISTORY.SchDoc": {
+     "src": "V1I1/Step 6 - Source Files/Design Files - OpenRex V1I1.ZIP!V1I1/[30] - REVISION HISTORY.SchDoc",
+     "sha256": "0566570221650dd1198aef630aa71b2aed5b3078467974f1a94df70a1d693116"
+    },
+    "fab/gerber/Gerber Files-macro.APR_LIB": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/Gerber Output/Gerber Files-macro.APR_LIB",
+     "sha256": "6ffd2408890b6a3fbf544fe3a3686d98b2fde8f988167f6a164f90d5cbae0976"
+    },
+    "fab/gerber/Gerber Files.apr": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/Gerber Output/Gerber Files.apr",
+     "sha256": "56ef3d7c7e6e36ecf66f2b8e573c107f2b1dbc203fc2a4abe618cb4590041483"
+    },
+    "fab/gerber/Gerber Files.EXTREP": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/Gerber Output/Gerber Files.EXTREP",
+     "sha256": "e39de5624f11cb005a6e3e43c72872344fc18638d65bc6956085d10488be9375"
+    },
+    "fab/gerber/Gerber Files.G1": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/Gerber Output/Gerber Files.G1",
+     "sha256": "2ba2450da98c0f1b2064620974a2414167bfcb07decce1cf77a13465a36edee6"
+    },
+    "fab/gerber/Gerber Files.G2": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/Gerber Output/Gerber Files.G2",
+     "sha256": "20a3b33ebd2b1f37ed4bc4641b9066751adc96556d65431c6cd452b1e5bf9e37"
+    },
+    "fab/gerber/Gerber Files.G3": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/Gerber Output/Gerber Files.G3",
+     "sha256": "d205e07e8b699e486c33361c0ab062840ef73ae4818c45c263ed1067c4161469"
+    },
+    "fab/gerber/Gerber Files.G4": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/Gerber Output/Gerber Files.G4",
+     "sha256": "1e1a992a3951a3034097148f75c3a82bf095b5fdcc21be58e51ede854846f4ae"
+    },
+    "fab/gerber/Gerber Files.G5": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/Gerber Output/Gerber Files.G5",
+     "sha256": "fa080c70eb2c68c4d22b447b9b8b26897c6372862a8256bb66f67825e3395e9e"
+    },
+    "fab/gerber/Gerber Files.G6": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/Gerber Output/Gerber Files.G6",
+     "sha256": "4d98cb14b7b3c3c22d86ad61952666ecfd53c0c079aeb8bb94e508a31c6dd5a4"
+    },
+    "fab/gerber/Gerber Files.GBL": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/Gerber Output/Gerber Files.GBL",
+     "sha256": "dc9b96fd49b45ab6a45f6abd14087d021db16f9c6d907553577feda93829986f"
+    },
+    "fab/gerber/Gerber Files.GBO": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/Gerber Output/Gerber Files.GBO",
+     "sha256": "2cd7572b439d5d7bc90113836962bdd626c944a430d4d72a22e9489ac26f68a1"
+    },
+    "fab/gerber/Gerber Files.GBP": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/Gerber Output/Gerber Files.GBP",
+     "sha256": "28d3e7f24b456283df93c9d86616b78ba14b9fd4b876c9482af8113bdc84aca7"
+    },
+    "fab/gerber/Gerber Files.GBS": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/Gerber Output/Gerber Files.GBS",
+     "sha256": "8d5a34b1449da94da7e08d4721bca533e27b777da8bb718cb30ede9c8af344d6"
+    },
+    "fab/gerber/Gerber Files.GM28": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/Gerber Output/Gerber Files.GM28",
+     "sha256": "4cf020addaf3a9533571e81c667e0776f25131b38cc984f2c64bcd337281181f"
+    },
+    "fab/gerber/Gerber Files.GM3": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/Gerber Output/Gerber Files.GM3",
+     "sha256": "f2ca6fd892c9df4e98ad78b43f58c84139215f7d01ecd6649c3eacbec70c92eb"
+    },
+    "fab/gerber/Gerber Files.GM4": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/Gerber Output/Gerber Files.GM4",
+     "sha256": "b8c73b3b85185d7b4c1f8809406897ec10d6537208d3a245517cb819ad87d8e0"
+    },
+    "fab/gerber/Gerber Files.GM6": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/Gerber Output/Gerber Files.GM6",
+     "sha256": "2220e9989c62695e59bdfa7c3fed79a76fd5afc85e8eba7cf5be123c918f9b92"
+    },
+    "fab/gerber/Gerber Files.GP1": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/Gerber Output/Gerber Files.GP1",
+     "sha256": "50dd75c1df4a4032e2ef9168306a726dcb8099ba264b4632b6d1ec93ee79cfd7"
+    },
+    "fab/gerber/Gerber Files.GP2": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/Gerber Output/Gerber Files.GP2",
+     "sha256": "fa76fa115d4ac9c29264168cb943f3db586a63033ab20f2a5d56230b24f6e6cc"
+    },
+    "fab/gerber/Gerber Files.GTL": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/Gerber Output/Gerber Files.GTL",
+     "sha256": "b789201c09cef4a06d8a6a8e981df50d3d8c67fd02bc09ae8cabb42c75d24a60"
+    },
+    "fab/gerber/Gerber Files.GTO": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/Gerber Output/Gerber Files.GTO",
+     "sha256": "8b7a3e4ee8b82b744b60bd1e06d82d9ebb27d6e2d412d227b11f48d7350fb102"
+    },
+    "fab/gerber/Gerber Files.GTP": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/Gerber Output/Gerber Files.GTP",
+     "sha256": "0fe56ed642128526a32d295808e3349611ded7103974d5d2e544170a0e29c11e"
+    },
+    "fab/gerber/Gerber Files.GTS": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/Gerber Output/Gerber Files.GTS",
+     "sha256": "2383bba14d7639e56a4e37129b7b5cf83865f00e058a5562cd81a388f7a8430b"
+    },
+    "fab/gerber/Gerber Files.REP": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/Gerber Output/Gerber Files.REP",
+     "sha256": "f6190714d6553205d927ea40dab67e91a5f36669870368d2425d72de7c35955a"
+    },
+    "fab/gerber/Gerber Files.RUL": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/Gerber Output/Gerber Files.RUL",
+     "sha256": "c7dc4bc7ee2edb3412cfe090331a37b6dd53b1b734f5db4d62634a7617a45324"
+    },
+    "fab/drill/NC Drill Files-RoundHoles.TXT": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/NC Drill Output/NC Drill Files-RoundHoles.TXT",
+     "sha256": "c964260fee229dbe4546f15064ce92f29640f94dd52828565168a42e82caf673"
+    },
+    "fab/drill/NC Drill Files-SlotHoles.TXT": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/NC Drill Output/NC Drill Files-SlotHoles.TXT",
+     "sha256": "d0c7b3b15225dacadbf95230111a1946faec3fa894ba52ac261891ab3dc4fe82"
+    },
+    "fab/drill/NC Drill Files.DRR": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/NC Drill Output/NC Drill Files.DRR",
+     "sha256": "7d3ccccc09a3fecbc578fbd0601c159d4a81b731b88d1c0969ed3d5c7e9e0f52"
+    },
+    "fab/drill/NC Drill Files.LDP": {
+     "src": "V1I1/Step 1 - PCB Manufacturing/NC Drill Output/NC Drill Files.LDP",
+     "sha256": "c7d5c6004ff08b4cc12224b4f9a487f942941d63f46752109dd41ca06a20750c"
+    },
+    "3d/3D Model - OpenRex V1I1 - Production.step": {
+     "src": "V1I1/Step 4 - 3D/3D Model - OpenRex V1I1 - Production.step",
+     "sha256": "e63813332858d3f5e5653c635672e4c503dc31e80732b157955df1911f4196bf"
+    }
+   }
+  },
+  {
+   "id": "einsy-rambo",
+   "title": "Ultimachine Einsy-Rambo",
+   "refs": [
+    "R6"
+   ],
+   "covers": "Mid-size board, 11 sheets, project libraries, OutJobs, stackup, CAMtastic panel, whole-board STEP",
+   "licence": "none at repo root (all rights reserved; local testing only)",
+   "altium": "Release 17.1 (PcbDoc FileVersionInfo)",
+   "source": {
+    "type": "git",
+    "host": "github",
+    "repo": "ultimachine/Einsy-Rambo",
+    "commit": "11e0bdebb0709aad8b2699fa6be856e36436582b"
+   },
+   "files": {
+    "design/AOI.OutJob": {
+     "src": "board/AOI.OutJob",
+     "sha256": "ec3de337f246bb344442821689274f5a7775654a20249022dee88ba4c9bfbed4"
+    },
+    "design/Connectors.SchDoc": {
+     "src": "board/Connectors.SchDoc",
+     "sha256": "e6e5fad8d3ef26412f1c29a216efd0960a8ee8e15e327815d86a20068813cbcf"
+    },
+    "design/Einsy_Rambo.OutJob": {
+     "src": "board/Einsy_Rambo.OutJob",
+     "sha256": "5d62e02cc995d78a20237aab6f5eea829df874ebbe9e0191c99cb78d3d93dca9"
+    },
+    "design/Einsy_Rambo.PcbDoc": {
+     "src": "board/Einsy_Rambo.PcbDoc",
+     "sha256": "9746c92d0ddfc35f0ba82b52261ce2702f74ca7e96492dc41212eb1f735ef190"
+    },
+    "design/Einsy_Rambo.PrjPcb": {
+     "src": "board/Einsy_Rambo.PrjPcb",
+     "sha256": "33f04052013c47db2f77e1a3c98460a4cad5f3d0a4dec0abe342674a5e313675"
+    },
+    "design/Einsy_Rambo.stackup": {
+     "src": "board/Einsy_Rambo.stackup",
+     "sha256": "7ccf6c97116342ac363c31753d4bf3097de4e3587e7aaad901c49159e052741b"
+    },
+    "design/Einsy_Rambo_Panels/Einsy_Rambo_Panel.PcbDoc": {
+     "src": "board/Einsy_Rambo_Panels/Einsy_Rambo_Panel.PcbDoc",
+     "sha256": "627e78a1024030320e1dacc1acc29e268045ff2ceefa5cce6db5686f9d7157e2"
+    },
+    "design/Einsy_Rambo_Panels/Einsy_Rambo_Panels.PrjPcb": {
+     "src": "board/Einsy_Rambo_Panels/Einsy_Rambo_Panels.PrjPcb",
+     "sha256": "a229eb720b1e7c2fbdcb0617d0db59dd3157add1c32847e23fae2cb03943deef"
+    },
+    "design/Einsy_Rambo_Panels/Einsy_Rambo_panel.Cam": {
+     "src": "board/Einsy_Rambo_Panels/Einsy_Rambo_panel.Cam",
+     "sha256": "ea1208b6c0bf0dbe24e9997bb600a93a72882594e10c465b4ae496ccc68777bd"
+    },
+    "design/Einsy_Rambo_Panels/Einsy_Rambo_panel.OutJob": {
+     "src": "board/Einsy_Rambo_Panels/Einsy_Rambo_panel.OutJob",
+     "sha256": "67da7d07bc43cdc387f883a427f0a7231aae76d772db0a9005dd2ff3c7175eab"
+    },
+    "design/Endstops.SchDoc": {
+     "src": "board/Endstops.SchDoc",
+     "sha256": "991c333695d68b1c548bfff0394424eb702ea637122838feb770e5bfbfd453b6"
+    },
+    "design/Heaters.SchDoc": {
+     "src": "board/Heaters.SchDoc",
+     "sha256": "deaaea399228eba136a4fdc0116730174eb58c2c1df43caef28740f6f3703041"
+    },
+    "design/MCU.SchDoc": {
+     "src": "board/MCU.SchDoc",
+     "sha256": "81554fc22819b6bda727082de7c1402264c2609b8eb16d0732cad12809953413"
+    },
+    "design/Mini-Rambo.Annotation": {
+     "src": "board/Mini-Rambo.Annotation",
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "design/Mini-Rambo.BomDoc": {
+     "src": "board/Mini-Rambo.BomDoc",
+     "sha256": "6ae7e33af5ac3ec4bb022057471011ed938e1636400538b46a4b65af41fe0446"
+    },
+    "design/Motor-E.SchDoc": {
+     "src": "board/Motor-E.SchDoc",
+     "sha256": "c20d9ec414be68586947335d395121d7af2e2819df861271950e5a93371ee312"
+    },
+    "design/Motor-X.SchDoc": {
+     "src": "board/Motor-X.SchDoc",
+     "sha256": "70ea8f6442b1f97f406a91043f59fe252e8ab660b1d0afb38640d2c2a0bde817"
+    },
+    "design/Motor-Y.SchDoc": {
+     "src": "board/Motor-Y.SchDoc",
+     "sha256": "0d216064f341152b9f7ecb772b27ea6b7dc41e4fa36e39d238f8753538e44603"
+    },
+    "design/Motor-Z.SchDoc": {
+     "src": "board/Motor-Z.SchDoc",
+     "sha256": "5736c0fdc27219410128361f81d5249ba1fba767aa250c6de6de68b8f3031a25"
+    },
+    "design/Power-SMPS.SchDoc": {
+     "src": "board/Power-SMPS.SchDoc",
+     "sha256": "e1413f7bea2878c5d936f8c97991cd20b012464ba0ba52f07a80253db212e829"
+    },
+    "3d/Export STEP_Einsy Rambo_1.1a.step": {
+     "src": "board/Project Outputs/Assembly/Export STEP_Einsy Rambo_1.1a.step",
+     "sha256": "e683483a4404f347517806b6c4c91142257d939c6e3125b152f6154db0295319"
+    },
+    "design/Title.SchDoc": {
+     "src": "board/Title.SchDoc",
+     "sha256": "3dc94cdaae5e99ae54ebf6b6846c4687667ad1c7746c271376629c248c587360"
+    },
+    "design/USB-Serial.SchDoc": {
+     "src": "board/USB-Serial.SchDoc",
+     "sha256": "7504f9c68fb7b172e7eda011d25f01632b73131a2b9a626439be674def51b9a7"
+    },
+    "design/libraries/3Delight.PcbLib": {
+     "src": "board/libraries/3Delight.PcbLib",
+     "sha256": "4c2ccc6e17c129ec2d7d2b6aa44d16b11c8e4575792349f81e711889e65ce3f4"
+    },
+    "design/libraries/3Delight.SCHLIB": {
+     "src": "board/libraries/3Delight.SCHLIB",
+     "sha256": "5634e25cb1261ed8a9ad3542721985507c932348f9709e7f1f7cf0023754a42c"
+    },
+    "design/libraries/murata-filter.PCBLIB": {
+     "src": "board/libraries/murata-filter.PCBLIB",
+     "sha256": "18105a4a94ab728fac130906749930595defe23f9d92d7388a1379d62d3bfa94"
+    },
+    "design/libraries/murata-filter.SCHLIB": {
+     "src": "board/libraries/murata-filter.SCHLIB",
+     "sha256": "978f5bb955a4b0c5f1a3b866f60da59795484ca0bdd97a6d1a3217c00e985682"
+    }
+   }
+  },
+  {
+   "id": "goomba-sb0041b",
+   "title": "Wavenumber goomba SB0041B",
+   "refs": [
+    "R5"
+   ],
+   "covers": "Small 4-layer board with Altium 25.8 reference outputs: Gerber, NC drill, ODB++ (tgz), IPC-2581, netlist, BOM, pick&place",
+   "licence": "AGPL-3.0 repo (root LICENSE); data files only",
+   "altium": "Release 20.0 (PcbDoc FileVersionInfo); outputs Altium 25.8",
+   "source": {
+    "type": "git",
+    "host": "github",
+    "repo": "wavenumber-eng/altium_monkey",
+    "commit": "aa9e39c3be9aeba8f11eb7cb9773e42dfafd37b9"
+   },
+   "files": {
+    "design/SB0040B.PrjPCB": {
+     "src": "examples/assets/projects/goomba/input/SB0040B.PrjPCB",
+     "sha256": "b3a49c3e0ccbfc68dda1cc13b03e79f3a4bbff406f174886822230c633377d3f"
+    },
+    "design/SB0041B.PCBDOC": {
+     "src": "examples/assets/projects/goomba/input/SB0041B.PCBDOC",
+     "sha256": "1894f88bf07303d1eb7c74701e5613c8e25842ae6d0b8b9667bd65bd188eec38"
+    },
+    "design/TOP_LEVEL.SCHDOC": {
+     "src": "examples/assets/projects/goomba/input/TOP_LEVEL.SCHDOC",
+     "sha256": "fe5b213c1a837fd00bb6153790887751602433e62d30ce68bd60941d0a63d715"
+    },
+    "design/reference_gen.OutJob": {
+     "src": "examples/assets/projects/goomba/input/reference_gen.OutJob",
+     "sha256": "f30d1d64fba7bb6a8957382bbddb34412682c8864f46ea7c8c3a45529f859a1a"
+    },
+    "fab/CSV-BOM/CSV-BOM-SB0040B.csv": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/CSV-BOM/CSV-BOM-SB0040B.csv",
+     "sha256": "7fc1379ea193c9407b34b684c7970c27ae5cbc6514406de91b3975e58b9ca6e5"
+    },
+    "fab/GERBER/SB0041B.GBL": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GBL",
+     "sha256": "ec9e1f19b42ec57483eea29db481a961f50df1c43d6176843f843b3a9745e9d4"
+    },
+    "fab/GERBER/SB0041B.GBO": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GBO",
+     "sha256": "bf0f41542b15eeacc1c1663cd6dca96cda3d7129dc2c4cd368ff1c2b57e867ab"
+    },
+    "fab/GERBER/SB0041B.GBP": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GBP",
+     "sha256": "ae20f9eac6fb28f8669ed2833cda4d172766614d2643caaeae2e27fcc8baf4cb"
+    },
+    "fab/GERBER/SB0041B.GBS": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GBS",
+     "sha256": "b1708a9af4cf9be2b4f95487f356b183e7dfa48eb838eed50f3e0f36271150bb"
+    },
+    "fab/GERBER/SB0041B.GD1": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GD1",
+     "sha256": "ce328abc8164a2f8c52469c01962cb3dcd1fe19887a68fc6019b1f4201e2eea8"
+    },
+    "fab/GERBER/SB0041B.GG1": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GG1",
+     "sha256": "5a50c1bf91d4df97ca2f85a1c873638c170684edc046c39ffaa1df78cd1de660"
+    },
+    "fab/GERBER/SB0041B.GKO": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GKO",
+     "sha256": "2727ebef633f0b6c30876b573d5e5fcefd70c42fa195f1c972eb8d8b3b4691c8"
+    },
+    "fab/GERBER/SB0041B.GM1": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GM1",
+     "sha256": "407e9dedf75f289d79e72ab011c73d070d21d5c205dfa1852b9ffb69cf9fbb4d"
+    },
+    "fab/GERBER/SB0041B.GM10": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GM10",
+     "sha256": "ea53d29bff9278a120f4da5f8937daf6319bb10e5bb3b00767bdccf62d58610b"
+    },
+    "fab/GERBER/SB0041B.GM11": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GM11",
+     "sha256": "5ad65a0b48fe5b52fc7035f85691f22296f31ec405bbd3058131c4afb04df80a"
+    },
+    "fab/GERBER/SB0041B.GM12": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GM12",
+     "sha256": "043319fa6e52a45e5916cfb99d6a6a11a9d2cb320fb5cec6eeedb84ca776110d"
+    },
+    "fab/GERBER/SB0041B.GM13": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GM13",
+     "sha256": "bc78fbaf6841f9f434824a7c034025f3bfce2c022dcff4bea21918f8ce7fc5bb"
+    },
+    "fab/GERBER/SB0041B.GM14": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GM14",
+     "sha256": "a08c5a9476268e10b6bff23ca5cc68a98aad96ec0640308cd5cb8edf0bb46de3"
+    },
+    "fab/GERBER/SB0041B.GM15": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GM15",
+     "sha256": "6032fae6d5b1f8ec9b38733dae7a8df3ad0cd8a0862a5a768fe722cc9bd57b3d"
+    },
+    "fab/GERBER/SB0041B.GM16": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GM16",
+     "sha256": "7f5e5fca88d66679d9f7329036e443a6a1142c0cc2c835774fd2da67889eade6"
+    },
+    "fab/GERBER/SB0041B.GM17": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GM17",
+     "sha256": "d14810c7c5a437054cd144a24a594c64bcc0811edebe1f7dacbf8d0730189577"
+    },
+    "fab/GERBER/SB0041B.GM19": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GM19",
+     "sha256": "5ad65a0b48fe5b52fc7035f85691f22296f31ec405bbd3058131c4afb04df80a"
+    },
+    "fab/GERBER/SB0041B.GM2": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GM2",
+     "sha256": "26f356f74c0c5e649484a33e12fc1b9de9e88cee9d8f01e4725b75092598fb17"
+    },
+    "fab/GERBER/SB0041B.GM21": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GM21",
+     "sha256": "d14810c7c5a437054cd144a24a594c64bcc0811edebe1f7dacbf8d0730189577"
+    },
+    "fab/GERBER/SB0041B.GM23": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GM23",
+     "sha256": "5ad65a0b48fe5b52fc7035f85691f22296f31ec405bbd3058131c4afb04df80a"
+    },
+    "fab/GERBER/SB0041B.GM25": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GM25",
+     "sha256": "d14810c7c5a437054cd144a24a594c64bcc0811edebe1f7dacbf8d0730189577"
+    },
+    "fab/GERBER/SB0041B.GM27": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GM27",
+     "sha256": "5ad65a0b48fe5b52fc7035f85691f22296f31ec405bbd3058131c4afb04df80a"
+    },
+    "fab/GERBER/SB0041B.GM29": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GM29",
+     "sha256": "d14810c7c5a437054cd144a24a594c64bcc0811edebe1f7dacbf8d0730189577"
+    },
+    "fab/GERBER/SB0041B.GM3": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GM3",
+     "sha256": "894d55ff791014f5337e7abd22ece209c4a227690d787ea2297925ea802a5b10"
+    },
+    "fab/GERBER/SB0041B.GM30": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GM30",
+     "sha256": "9fed23e5231c0f6636d65367225ae1d277481735cd82f8286e68818e8cdf1040"
+    },
+    "fab/GERBER/SB0041B.GM32": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GM32",
+     "sha256": "60592f2700cc649404bd6f9698aa7196eaad968c53cc3eef2d801ded105299b6"
+    },
+    "fab/GERBER/SB0041B.GM4": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GM4",
+     "sha256": "18425324884e2fa8bca71980251c50849ccc855123a731873d12677ae8ccbaef"
+    },
+    "fab/GERBER/SB0041B.GM5": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GM5",
+     "sha256": "bb75b5d7fe33c4e0d0cf7c5a5a1a0e6084a9557867ea513bb65ee46f738d12b4"
+    },
+    "fab/GERBER/SB0041B.GM7": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GM7",
+     "sha256": "5ad65a0b48fe5b52fc7035f85691f22296f31ec405bbd3058131c4afb04df80a"
+    },
+    "fab/GERBER/SB0041B.GM8": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GM8",
+     "sha256": "2ce0b39737d146629caaf3dd4d7abc1b78fc6897ad65bf63d97c21c9d82b0ada"
+    },
+    "fab/GERBER/SB0041B.GPB": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GPB",
+     "sha256": "9ab43ac295256e83795ac6e61045ad2e4c0f8911e9ee828cba43de65c234baf6"
+    },
+    "fab/GERBER/SB0041B.GPT": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GPT",
+     "sha256": "d9c9feea45734e757d05fbada929426af7a7193d259cde126061eeaeb8f14baf"
+    },
+    "fab/GERBER/SB0041B.GTL": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GTL",
+     "sha256": "c8781e990b46588abdff1c9e4c08210ee75a130f7fed825462e5e405f6e1a2d2"
+    },
+    "fab/GERBER/SB0041B.GTO": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GTO",
+     "sha256": "10c37cc4edae7ba7ff44f806b1d604eb0eb9abc675c4c4edc40cae98fff4d369"
+    },
+    "fab/GERBER/SB0041B.GTP": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GTP",
+     "sha256": "d674d71db47df2f5bda30fb182740edba45c2e741bbd6a2c1dcc6fd23de4bf78"
+    },
+    "fab/GERBER/SB0041B.GTS": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/GERBER/SB0041B.GTS",
+     "sha256": "e0cef54ecf7d1722cf34e0f16fabc9d8db77592527417ea81ea1ea761c43a891"
+    },
+    "fab/IPC-2581B/SB0041B.cvg": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/IPC-2581B/SB0041B.cvg",
+     "sha256": "9da555d758355391710086d626a31a210e2be7ad9aca4aea5b7fa538daef6ec5"
+    },
+    "fab/NC_DRILL/SB0041B-BoardEdgeRout.TXT": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/NC_DRILL/SB0041B-BoardEdgeRout.TXT",
+     "sha256": "386c676a9b3948b2e746beb64f1995df60d323e1903e307523466c78e1330caa"
+    },
+    "fab/NC_DRILL/SB0041B-NonPlated.TXT": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/NC_DRILL/SB0041B-NonPlated.TXT",
+     "sha256": "f05b1575cc46fdac3929aac73537c457e75922bd576a48dfb5d7fc95bfcc07cc"
+    },
+    "fab/NC_DRILL/SB0041B-Plated.TXT": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/NC_DRILL/SB0041B-Plated.TXT",
+     "sha256": "23b1bab803c948c4928496dd74d70ea537f506cb11e94067fc52268c93fef20f"
+    },
+    "fab/NC_DRILL/SB0041B.DRR": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/NC_DRILL/SB0041B.DRR",
+     "sha256": "8a1d7f17c4652cb9f8a5668820cf705bfc580fced04c87b2df158c20be81a74c"
+    },
+    "fab/NC_DRILL/SB0041B.LDP": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/NC_DRILL/SB0041B.LDP",
+     "sha256": "c97f77a633235b3b693dce04a12014ece12f7e79d57c1ef69659aaac1d4072b1"
+    },
+    "fab/NETLIST/SB0040B.NET": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/NETLIST/SB0040B.NET",
+     "sha256": "5c75d1bd8fa42f5f9c2b95aec8261305ce3f2b0322e8716870d1614dd585a7d0"
+    },
+    "fab/ODB++/SB0041B.REP": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/ODB++/SB0041B.REP",
+     "sha256": "1ea93d0d25476d532dc0c3e43a282387b0cb8f56fe64055b56c2ab7b2e329cd9"
+    },
+    "fab/ODB++/SB0041B.tgz": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/ODB++/SB0041B.tgz",
+     "sha256": "4eab9708a46e5a527dc64350ea44fa845c00cc4240e874410d11a33be96f5ae5"
+    },
+    "fab/ODB++/sb0041b_netlist.rep": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/ODB++/sb0041b_netlist.rep",
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fab/PNP-METRIC/Pick Place for SB0041B.csv": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/PNP-METRIC/Pick Place for SB0041B.csv",
+     "sha256": "b0e21b9b09e47d15e049d9dba1f54fcc7a08e2132dc655faa9b3684e129aa3a2"
+    },
+    "fab/Status Report.Txt": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/Status Report.Txt",
+     "sha256": "fcf7913d57749f4427b6008fa9f43f63868f6a5c93b752c4dcd32df551b64902"
+    },
+    "fab/XML-BOM/XML-BOM-SB0040B.xml": {
+     "src": "examples/assets/projects/goomba/reference_output/no_variant/XML-BOM/XML-BOM-SB0040B.xml",
+     "sha256": "c2c38a9fa4ffdad9d6400b89063d131215f904a2a23d4c7d8bb237d1128b9175"
+    }
+   }
+  },
+  {
+   "id": "bunny-brain",
+   "title": "Wavenumber bunny_brain_D",
+   "refs": [
+    "R4"
+   ],
+   "covers": "About 16k glyphs, 1 sheet, project PcbLib, BomDoc, PCBDwf",
+   "licence": "AGPL-3.0 repo (root LICENSE); data files only",
+   "altium": "Release 23.6 (PcbDoc FileVersionInfo)",
+   "source": {
+    "type": "git",
+    "host": "github",
+    "repo": "wavenumber-eng/altium_monkey",
+    "commit": "aa9e39c3be9aeba8f11eb7cb9773e42dfafd37b9"
+   },
+   "files": {
+    "design/bunny_brain_D.BomDoc": {
+     "src": "examples/assets/projects/bunny_brain/bunny_brain_D.BomDoc",
+     "sha256": "99e8279819c08c3662db8f959ad85e90fde19e5c8bba5ed7a0abf179d649dd1d"
+    },
+    "design/bunny_brain_D.PCBdoc": {
+     "src": "examples/assets/projects/bunny_brain/bunny_brain_D.PCBdoc",
+     "sha256": "16c25aeddb0208570eaa09e1e5b370f45e9146805e2b9fa96e82cc736b17b8e9"
+    },
+    "design/bunny_brain_D.PcbLib": {
+     "src": "examples/assets/projects/bunny_brain/bunny_brain_D.PcbLib",
+     "sha256": "eb311fd6cb36151acf6558ee288a239585fb8393fb136315f556fb823233755f"
+    },
+    "design/bunny_brain_D.PrjPcb": {
+     "src": "examples/assets/projects/bunny_brain/bunny_brain_D.PrjPcb",
+     "sha256": "8aa72b56d77519295b8d450d5a6cd634fa7f336921e30bf86f46b468a8d88217"
+    },
+    "design/bunny_brain_D.SchDoc": {
+     "src": "examples/assets/projects/bunny_brain/bunny_brain_D.SchDoc",
+     "sha256": "b31052d0881c86c0b9eeab7098d8aba5947c808ba2f054dba8089611713db766"
+    },
+    "design/bunny_brain_D_assy_view.PCBDwf": {
+     "src": "examples/assets/projects/bunny_brain/bunny_brain_D_assy_view.PCBDwf",
+     "sha256": "9269afb01693b484a0082c18b6d581d912d21cc4bf9bf2b584df4a59c9314a54"
+    }
+   }
+  },
+  {
+   "id": "azure-mt3620-exmstlp",
+   "title": "Azure Sphere P-MT3620EXMSTLP-2-0",
+   "refs": [],
+   "covers": "Hierarchical 5-sheet project with harnesses, variants and OutJob",
+   "licence": "CC BY 4.0 (root LICENSE); code MIT",
+   "altium": "Release 19.0 (PcbDoc FileVersionInfo)",
+   "source": {
+    "type": "git",
+    "host": "github",
+    "repo": "Azure/azure-sphere-hardware-designs",
+    "commit": "592f35f73d37e1ef6cdbf59b54e3b44f3e781932"
+   },
+   "files": {
+    "design/Altium P-MT3620EXMSTLP-2-0/FTDIProgrammer.Harness": {
+     "src": "P-MT3620EXMSTLP-2-0/Altium P-MT3620EXMSTLP-2-0/FTDIProgrammer.Harness",
+     "sha256": "75d9b579a831f051740dd0fefb515c44c9b7041370c9d4faa935286c0be937e6"
+    },
+    "design/Altium P-MT3620EXMSTLP-2-0/FTDIProgrammer.SchDoc": {
+     "src": "P-MT3620EXMSTLP-2-0/Altium P-MT3620EXMSTLP-2-0/FTDIProgrammer.SchDoc",
+     "sha256": "96f0a9d65eb7ef7611879f3ab900f5cca749018055354f095bc1045fc6aec341"
+    },
+    "design/Altium P-MT3620EXMSTLP-2-0/MT3620AvnetModule.Harness": {
+     "src": "P-MT3620EXMSTLP-2-0/Altium P-MT3620EXMSTLP-2-0/MT3620AvnetModule.Harness",
+     "sha256": "9090f245f5f85db5de343b7b134ac23f53e8c907fe15e342ca50f1e905d81da4"
+    },
+    "design/Altium P-MT3620EXMSTLP-2-0/MT3620AvnetModule.SchDoc": {
+     "src": "P-MT3620EXMSTLP-2-0/Altium P-MT3620EXMSTLP-2-0/MT3620AvnetModule.SchDoc",
+     "sha256": "873db196582572cb794a97c8cf54561ccb148e55f393d8afd913965f7908bc37"
+    },
+    "design/Altium P-MT3620EXMSTLP-2-0/P-MT3620EXMSTLP-2-0.OutJob": {
+     "src": "P-MT3620EXMSTLP-2-0/Altium P-MT3620EXMSTLP-2-0/P-MT3620EXMSTLP-2-0.OutJob",
+     "sha256": "ffd262867a042c044343d584bcc06841b576138975b7db1c82e88e86d349341d"
+    },
+    "design/Altium P-MT3620EXMSTLP-2-0/P-MT3620EXMSTLP-2-0.PcbDoc": {
+     "src": "P-MT3620EXMSTLP-2-0/Altium P-MT3620EXMSTLP-2-0/P-MT3620EXMSTLP-2-0.PcbDoc",
+     "sha256": "1ca435b42ecd0d29ffa6498d932f8d6b8fcfbc152f8ac630cb8e5d1d5d1156f2"
+    },
+    "design/Altium P-MT3620EXMSTLP-2-0/P-MT3620EXMSTLP-2-0.PrjPcb": {
+     "src": "P-MT3620EXMSTLP-2-0/Altium P-MT3620EXMSTLP-2-0/P-MT3620EXMSTLP-2-0.PrjPcb",
+     "sha256": "1452a7fb6ae502ca94cba2def588fb2c162524e07959efdfda74ac83fadea611"
+    },
+    "design/Altium P-MT3620EXMSTLP-2-0/P-MT3620EXMSTLP-2-0.PrjPcbVariants": {
+     "src": "P-MT3620EXMSTLP-2-0/Altium P-MT3620EXMSTLP-2-0/P-MT3620EXMSTLP-2-0.PrjPcbVariants",
+     "sha256": "87fb8d9fbcc906c6769b6ac4d519cd270b564825b589d1467cdabc778e412843"
+    },
+    "design/Altium P-MT3620EXMSTLP-2-0/PowerSupply.SchDoc": {
+     "src": "P-MT3620EXMSTLP-2-0/Altium P-MT3620EXMSTLP-2-0/PowerSupply.SchDoc",
+     "sha256": "72a39c2b1348fae691e621981787eb362ac0ffd7935ca13cb02d9082495568a4"
+    },
+    "design/Altium P-MT3620EXMSTLP-2-0/STM32L031.SchDoc": {
+     "src": "P-MT3620EXMSTLP-2-0/Altium P-MT3620EXMSTLP-2-0/STM32L031.SchDoc",
+     "sha256": "0657a4af153d5d084e896b875a6fc373b33fed802f7c301f109cff7bfda68083"
+    },
+    "design/Altium P-MT3620EXMSTLP-2-0/TopLevelBlock.SchDoc": {
+     "src": "P-MT3620EXMSTLP-2-0/Altium P-MT3620EXMSTLP-2-0/TopLevelBlock.SchDoc",
+     "sha256": "9d43e913df743ab7742a96387914eefb35f42d24423cc68b1169b360e30150c9"
+    }
+   }
+  },
+  {
+   "id": "wr-switch-scb",
+   "title": "White Rabbit switch SCB (wrs_v3)",
+   "refs": [],
+   "covers": "Older (Release 10) PcbDoc, lowercase extension",
+   "licence": "TAPR OHL 1.0 (circuit_board/wrs_v3/LICENSE.txt)",
+   "altium": "Release 10 update 1 (PcbDoc FileVersionInfo)",
+   "source": {
+    "type": "git",
+    "host": "gitlab",
+    "repo": "ohwr/project/wr-switch-hw",
+    "commit": "54f8a604978bdc65bbde5b1f4c7ec9bee3505a44"
+   },
+   "files": {
+    "design/SCB_SAM9G45/uTCA_MCH_PCB3.pcbdoc": {
+     "src": "circuit_board/wrs_v3/SCB_SAM9G45/uTCA_MCH_PCB3.pcbdoc",
+     "sha256": "f74bcabd7d073327e4236173cea4d2490bf661333d93c88d9bc052d482e82673"
+    }
+   }
+  },
+  {
+   "id": "cw308t-stm32f",
+   "title": "NewAE CW308T-STM32F",
+   "refs": [],
+   "covers": "Small target board, panel and template PcbDocs, OutJob, PCBDwf",
+   "licence": "none at repo root (all rights reserved; local testing only)",
+   "altium": "Release 17.1 (PcbDoc FileVersionInfo)",
+   "source": {
+    "type": "git",
+    "host": "github",
+    "repo": "newaetech/chipwhisperer-target-cw308t",
+    "commit": "5c754c29dc083cdba4a25fd358a9cada54a5b79d"
+   },
+   "files": {
+    "design/altium_src/CW308T_STM32415_PANEL.PcbDoc": {
+     "src": "CW308T_STM32F/altium_src/CW308T_STM32415_PANEL.PcbDoc",
+     "sha256": "21c3deee24e9bc2405f5d155ef8a5da9fe722fdde30ecf0eeb993fbec60edcf6"
+    },
+    "design/altium_src/CW308T_STM32F415.PcbDoc": {
+     "src": "CW308T_STM32F/altium_src/CW308T_STM32F415.PcbDoc",
+     "sha256": "4fa159eea342164362dda26851e1d7e34251a2b27aa7f798e89d929cf5d7009f"
+    },
+    "design/altium_src/CW308T_STM32F415.PrjPcb": {
+     "src": "CW308T_STM32F/altium_src/CW308T_STM32F415.PrjPcb",
+     "sha256": "6067da5251f12d5a59e312ec589e95ee408ad427f84c4d07430dfda9c1186eb6"
+    },
+    "design/altium_src/CW308T_STM32F415.PrjPcbStructure": {
+     "src": "CW308T_STM32F/altium_src/CW308T_STM32F415.PrjPcbStructure",
+     "sha256": "7fe3da488f38892541dae1c6209848a29be98a1fb8974c4ccab925628f69edc3"
+    },
+    "design/altium_src/CW308T_STM32F415_DrillDrawing.PCBDwf": {
+     "src": "CW308T_STM32F/altium_src/CW308T_STM32F415_DrillDrawing.PCBDwf",
+     "sha256": "268baa46f09aa9dfd4d2d7f06edec01d56269fd8d98c037ce9bbb0cc8c4d2908"
+    },
+    "design/altium_src/CW308T_STM32F415_Micro.SchDoc": {
+     "src": "CW308T_STM32F/altium_src/CW308T_STM32F415_Micro.SchDoc",
+     "sha256": "4ec3b36486ef7857f0d87be0fe54b142ead570fc48b8eb3b6cf2fcd80f1b380e"
+    },
+    "design/altium_src/newae_outjob.OutJob": {
+     "src": "CW308T_STM32F/altium_src/newae_outjob.OutJob",
+     "sha256": "56eca81b971af2f373b02ab1c7630e33f620c181c40611d9e3c99ad72ad59da7"
+    },
+    "design/altium_src/newae_pcbtemplate.PcbDoc": {
+     "src": "CW308T_STM32F/altium_src/newae_pcbtemplate.PcbDoc",
+     "sha256": "cd60e1346ec0f63654451d021f2de8139df8734769c96aafee75a0186e1b8fd1"
+    }
+   }
+  },
+  {
+   "id": "fixtures",
+   "title": "Small upstream fixtures",
+   "refs": [
+    "R7",
+    "R8",
+    "R9",
+    "G1b cases"
+   ],
+   "covers": "R7 padshapes, R8 textfonts, R9 KiCad region soldermask expansion, G1b round-trip cases, ASCII and odd-case files, harness/OutJob/stackup/SchDot",
+   "licence": "per origin: altium2kicad GPL-2.0, KiCad GPL-3.0 repo (fixture provenance varies), pluots Apache-2.0, altiumts MIT, Altium-Schematic-Parser MIT, SimpleFOCShield MIT, Phaser none at repo root; data files only",
+   "altium": "mixed",
+   "sources": {
+    "thesourcerer8_altium2kicad": {
+     "type": "git",
+     "host": "github",
+     "repo": "thesourcerer8/altium2kicad",
+     "commit": "e7be475c364ede8faf9e9e9efb95c18e9243b3ba"
+    },
+    "kicad_kicad": {
+     "type": "git",
+     "host": "gitlab",
+     "repo": "kicad/code/kicad",
+     "commit": "e37c27a8ce25c5d6bd847a6204109f7e100da78c"
+    },
+    "pluots_altium": {
+     "type": "git",
+     "host": "github",
+     "repo": "pluots/altium",
+     "commit": "722ac96e13ad201d33a3acb938c66b15ee300a22"
+    },
+    "tscircuit_altiumts": {
+     "type": "git",
+     "host": "github",
+     "repo": "tscircuit/altiumts",
+     "commit": "d9faf03f0ba0165066c82d0352c0d12adcc60409"
+    },
+    "a3ng7n_Altium-Schematic-Parser": {
+     "type": "git",
+     "host": "github",
+     "repo": "a3ng7n/Altium-Schematic-Parser",
+     "commit": "4446e927ee7cd09b359e03c3329419acfaaebc95"
+    },
+    "simplefoc_Arduino-SimpleFOCShield": {
+     "type": "git",
+     "host": "github",
+     "repo": "simplefoc/Arduino-SimpleFOCShield",
+     "commit": "2a83626b86debd5fc5f309ba06b3fb36e3b25533"
+    },
+    "sinara-hw_Phaser": {
+     "type": "git",
+     "host": "github",
+     "repo": "sinara-hw/Phaser",
+     "commit": "f7e28098e3e64f42f4767a288ea67a72765cf408"
+    }
+   },
+   "files": {
+    "design/thesourcerer8_altium2kicad/padshapes.PcbDoc": {
+     "source": "thesourcerer8_altium2kicad",
+     "src": "Tests/padshapes.PcbDoc",
+     "sha256": "22b331e3fc6e72217473192faf8692fed4b01f7d771ad139af39668dd88166cc"
+    },
+    "design/thesourcerer8_altium2kicad/textfonts.PcbDoc": {
+     "source": "thesourcerer8_altium2kicad",
+     "src": "Tests/textfonts.PcbDoc",
+     "sha256": "ab7b75cd89582e9371810698f4b3a7fe7425b0683da1813e811351eb627ebfd4"
+    },
+    "design/thesourcerer8_altium2kicad/footprint_without_schematic_designator.PcbDoc": {
+     "source": "thesourcerer8_altium2kicad",
+     "src": "Tests/footprint_without_schematic_designator.PcbDoc",
+     "sha256": "f91d9ef68f13fbcc8879e5c4849e34c1a9cbac964009852507080ee80d564523"
+    },
+    "design/thesourcerer8_altium2kicad/via2.PcbDoc": {
+     "source": "thesourcerer8_altium2kicad",
+     "src": "Tests/via2.PcbDoc",
+     "sha256": "c3dcf47aced19d39229ec725c7d329078bc9986e3cb82c70ba6a3a74fe5b0667"
+    },
+    "design/thesourcerer8_altium2kicad/via2.PrjPcb": {
+     "source": "thesourcerer8_altium2kicad",
+     "src": "Tests/via2.PrjPcb",
+     "sha256": "8f8a2134860be58c50345046c0d822ff3a8b35cc154d27160831c1913eeb86d0"
+    },
+    "design/thesourcerer8_altium2kicad/via2.SchDoc": {
+     "source": "thesourcerer8_altium2kicad",
+     "src": "Tests/via2.SchDoc",
+     "sha256": "f79c1c31ad845f3c86fb42327a34a7cfb72e7db8c3a6c667c499018beb2f47bd"
+    },
+    "design/thesourcerer8_altium2kicad/vias.PcbDoc": {
+     "source": "thesourcerer8_altium2kicad",
+     "src": "Tests/vias.PcbDoc",
+     "sha256": "7be47005439b783caa6a2bca781155e4df0b50619ccec27b36970f8461a5825d"
+    },
+    "design/thesourcerer8_altium2kicad/vias.PrjPcb": {
+     "source": "thesourcerer8_altium2kicad",
+     "src": "Tests/vias.PrjPcb",
+     "sha256": "fdccdffe6443d5c668e6fa4bb0305fba91f37eceae82c82726c9d04119646b22"
+    },
+    "design/thesourcerer8_altium2kicad/vias.SchDoc": {
+     "source": "thesourcerer8_altium2kicad",
+     "src": "Tests/vias.SchDoc",
+     "sha256": "554b9d456751743e8f9448f5c66c643e8fec34698b0f4ceb238550ef23517324"
+    },
+    "design/thesourcerer8_altium2kicad/extruded rectangle with standoff height 1 and total height 8.PcbDoc": {
+     "source": "thesourcerer8_altium2kicad",
+     "src": "Tests/extruded rectangle with standoff height 1 and total height 8.PcbDoc",
+     "sha256": "de961b6c379a0f52e6ceeb48f4b790d883cb30909ab1a2fe61f97a36c9c15b23"
+    },
+    "design/thesourcerer8_altium2kicad/simple box only.PcbDoc": {
+     "source": "thesourcerer8_altium2kicad",
+     "src": "Tests/simple box only.PcbDoc",
+     "sha256": "fc4acc66af3f38fd36571be2bc77d814ef7f3cded3d6d3280aa9d065bd5ab0ff"
+    },
+    "design/kicad_kicad/pcbnew/plugins/altium/issue13750/altium2kicad_region_soldermask_expansion.PcbDoc": {
+     "source": "kicad_kicad",
+     "src": "qa/data/pcbnew/plugins/altium/issue13750/altium2kicad_region_soldermask_expansion.PcbDoc",
+     "sha256": "6dafaba9d0ba58c02e72e90f90ae9a0f0cc4462f02f67abf8ad02082f3c8603e"
+    },
+    "design/kicad_kicad/pcbnew/plugins/altium/issue24847/PCB1.PcbDoc": {
+     "source": "kicad_kicad",
+     "src": "qa/data/pcbnew/plugins/altium/issue24847/PCB1.PcbDoc",
+     "sha256": "7d4f3706d1191e4b087bb4e86b8f9989a28bad1c94bc6a38d110408a86e9e5bd"
+    },
+    "design/kicad_kicad/pcbnew/plugins/altium/issue25362/OpenRex_V1I1_PCB_reduced.PcbDoc": {
+     "source": "kicad_kicad",
+     "src": "qa/data/pcbnew/plugins/altium/issue25362/OpenRex_V1I1_PCB_reduced.PcbDoc",
+     "sha256": "3d79fd58906d38318c632df37511883dad433056e3f569d9d151fc04fe219e6b"
+    },
+    "design/kicad_kicad/pcbnew/plugins/altium/issue24456/Fastino_Ground_Isolator.PcbDoc": {
+     "source": "kicad_kicad",
+     "src": "qa/data/pcbnew/plugins/altium/issue24456/Fastino_Ground_Isolator.PcbDoc",
+     "sha256": "2b41f70ce85f8ed9f89ad3695cc7233dc8fe5d58fb51a7d4bbbe8673cf5bf6a0"
+    },
+    "design/kicad_kicad/pcbnew/plugins/altium/issue24456/Fastino_Ground_Isolator.PrjPcb": {
+     "source": "kicad_kicad",
+     "src": "qa/data/pcbnew/plugins/altium/issue24456/Fastino_Ground_Isolator.PrjPcb",
+     "sha256": "3cb5226e4b42e9d00e5666ae019e00d4cf990b36ffeea3fc1470fbd8cd747a1d"
+    },
+    "design/kicad_kicad/pcbnew/plugins/altium/eDP_adapter_dvt1_source/eDP_adapter_dvt1.PcbDoc": {
+     "source": "kicad_kicad",
+     "src": "qa/data/pcbnew/plugins/altium/eDP_adapter_dvt1_source/eDP_adapter_dvt1.PcbDoc",
+     "sha256": "17896fdfeaac33a84ac3063db063d0a4d211c127c997632c8000837c0ce6fc12"
+    },
+    "design/kicad_kicad/pcbnew/plugins/altium/eDP_adapter_dvt1_source/eDP_adapter_dvt1.PrjPcb": {
+     "source": "kicad_kicad",
+     "src": "qa/data/pcbnew/plugins/altium/eDP_adapter_dvt1_source/eDP_adapter_dvt1.PrjPcb",
+     "sha256": "6f54e784dff12bba3c58f1a135da54d92107fc6cc2ca133d2f6337acb8769e26"
+    },
+    "design/kicad_kicad/pcbnew/plugins/altium/eDP_adapter_dvt1_source/it6251_core.SchDoc": {
+     "source": "kicad_kicad",
+     "src": "qa/data/pcbnew/plugins/altium/eDP_adapter_dvt1_source/it6251_core.SchDoc",
+     "sha256": "68fb75264814e45985f94b6a2c7c0268a04e46dabebe098c2196a7026b847172"
+    },
+    "design/kicad_kicad/pcbnew/plugins/altium/eDP_adapter_dvt1_source/power.SchDoc": {
+     "source": "kicad_kicad",
+     "src": "qa/data/pcbnew/plugins/altium/eDP_adapter_dvt1_source/power.SchDoc",
+     "sha256": "8c5f70db1f3cb81f43857fb1dfe7db251e0124d2aae3803cbb98ddbb27e81cab"
+    },
+    "design/kicad_kicad/eeschema/plugins/altium/issue16903/harness_subscheet.SchDoc": {
+     "source": "kicad_kicad",
+     "src": "qa/data/eeschema/plugins/altium/issue16903/harness_subscheet.SchDoc",
+     "sha256": "5ed75ef2afb3e48714f4c0574593e9588049ecb4387d19b00d180e8c0d925c86"
+    },
+    "design/kicad_kicad/eeschema/plugins/altium/issue16903/hierarchical_schematic_top.SchDoc": {
+     "source": "kicad_kicad",
+     "src": "qa/data/eeschema/plugins/altium/issue16903/hierarchical_schematic_top.SchDoc",
+     "sha256": "2fc3b0464041d772a556c62e1d1e4dac19890a4bb0af2275704a4910abe6b29e"
+    },
+    "design/kicad_kicad/eeschema/plugins/altium/issue16903/sub_sheet.SchDoc": {
+     "source": "kicad_kicad",
+     "src": "qa/data/eeschema/plugins/altium/issue16903/sub_sheet.SchDoc",
+     "sha256": "d11ac86cb5980cab9ad7135c34d5ec651f8dcf8f0f3e6a277edc6637f6181d0b"
+    },
+    "design/kicad_kicad/eeschema/plugins/altium/issue22908/3_mpcie.SchDoc": {
+     "source": "kicad_kicad",
+     "src": "qa/data/eeschema/plugins/altium/issue22908/3_mpcie.SchDoc",
+     "sha256": "375c3ebc8c67f0c575b9e386f66eb70686b6e091d324f570b6b68c356c6bd339"
+    },
+    "design/kicad_kicad/eeschema/plugins/altium/issue24861/Channel.SchDoc": {
+     "source": "kicad_kicad",
+     "src": "qa/data/eeschema/plugins/altium/issue24861/Channel.SchDoc",
+     "sha256": "e7dc42a4e983e6b716f6883eb0863fe47164d941636e11b1f2b5ec5d0143dca4"
+    },
+    "design/kicad_kicad/eeschema/plugins/altium/issue24861/Repeated_Schematic.PrjPcb": {
+     "source": "kicad_kicad",
+     "src": "qa/data/eeschema/plugins/altium/issue24861/Repeated_Schematic.PrjPcb",
+     "sha256": "229c3da4b633b952b0051bcef98db3afab0699970ba9537fa0bb4d7114eaf7c2"
+    },
+    "design/kicad_kicad/eeschema/plugins/altium/issue24861/Repeated_Schematic.PrjPcbStructure": {
+     "source": "kicad_kicad",
+     "src": "qa/data/eeschema/plugins/altium/issue24861/Repeated_Schematic.PrjPcbStructure",
+     "sha256": "0e14a24e5b793a9554aa80eff9d21c6638caf30ebb5319c503f29346be94b82d"
+    },
+    "design/kicad_kicad/eeschema/plugins/altium/issue24861/Repeated_Schematic.SchDoc": {
+     "source": "kicad_kicad",
+     "src": "qa/data/eeschema/plugins/altium/issue24861/Repeated_Schematic.SchDoc",
+     "sha256": "7bee25094f209e4e412faf005efb73ac4ab543703b7a40d794bc96b84109827f"
+    },
+    "design/pluots_altium/schdoc/simple-ascii.SchDoc": {
+     "source": "pluots_altium",
+     "src": "altium/tests/samples/schdoc/simple-ascii.SchDoc",
+     "sha256": "59430e40510795f81ab4e2aab4db638c815e16f3c0d774a1b1af3bee0ca4326b"
+    },
+    "design/pluots_altium/schdoc/simple.SchDoc": {
+     "source": "pluots_altium",
+     "src": "altium/tests/samples/schdoc/simple.SchDoc",
+     "sha256": "aa67b8a1161fb5173e664d2d2c38b117881a4b834679cef191c071fabdc530e8"
+    },
+    "design/pluots_altium/pcbdoc/simple.PcbDoc": {
+     "source": "pluots_altium",
+     "src": "altium/tests/samples/pcbdoc/simple.PcbDoc",
+     "sha256": "77a9b33a2155336756521376603f7b01348f80edbab7b7e67764009a875fc549"
+    },
+    "design/pluots_altium/prjpcb/simple-proj.prjpcb": {
+     "source": "pluots_altium",
+     "src": "altium/tests/samples/prjpcb/simple-proj.prjpcb",
+     "sha256": "bfd908768800eb0f88f30781dfe42dce01590a4fcb6edbaa8901da6b0bfe73ad"
+    },
+    "design/tscircuit_altiumts/magnetic-core-inductor.SchDoc": {
+     "source": "tscircuit_altiumts",
+     "src": "tests/fixtures/magnetic-core-inductor.SchDoc",
+     "sha256": "5344b1a1a81d2557cd4ad69fd1b3506bdeea70baf72e7604176a59e9783a53de"
+    },
+    "design/tscircuit_altiumts/native-custom-power-symbols.SchDoc": {
+     "source": "tscircuit_altiumts",
+     "src": "tests/fixtures/native-custom-power-symbols.SchDoc",
+     "sha256": "a6f436148632123bc025b1b7b3c7e54a2a2f20b29e1094cea44a833eb40d3117"
+    },
+    "design/tscircuit_altiumts/pidp11-io-expander.SchDoc": {
+     "source": "tscircuit_altiumts",
+     "src": "tests/fixtures/pidp11-io-expander.SchDoc",
+     "sha256": "8555c4ece52cebd911b6152bd211d4e8b7dc59f003fc5a031e1c7d525ff4325d"
+    },
+    "design/tscircuit_altiumts/simplefoc-mini-native-power.SchDoc": {
+     "source": "tscircuit_altiumts",
+     "src": "tests/fixtures/simplefoc-mini-native-power.SchDoc",
+     "sha256": "154644de8483758d47c6547116b673b24ed1913faaf6f5389b8be4c556385064"
+    },
+    "design/tscircuit_altiumts/ti-tps61288-pin-name-margins.SchDoc": {
+     "source": "tscircuit_altiumts",
+     "src": "tests/fixtures/ti-tps61288-pin-name-margins.SchDoc",
+     "sha256": "f7ce2f9b03e999b828026589a05775ce25c7f99efedb85f3f1d37cc0fe18d64e"
+    },
+    "design/tscircuit_altiumts/ti-tps61288-scaled-schematic.SchDoc": {
+     "source": "tscircuit_altiumts",
+     "src": "tests/fixtures/ti-tps61288-scaled-schematic.SchDoc",
+     "sha256": "a5f30ba2fe9b70ab75ab65e07d9ae4209d0da5b989dabbe86656a55a76943bb1"
+    },
+    "design/a3ng7n_Altium-Schematic-Parser/16Bit Group Ripple Adder.SchDoc": {
+     "source": "a3ng7n_Altium-Schematic-Parser",
+     "src": "tests/altium_crap/16Bit Group Ripple Adder.SchDoc",
+     "sha256": "fb02a29b89efbf0b14e35656626a716153f20badde068f62f63f42ab27d36928"
+    },
+    "design/a3ng7n_Altium-Schematic-Parser/555 Astable Multivibrator.schdoc": {
+     "source": "a3ng7n_Altium-Schematic-Parser",
+     "src": "tests/altium_crap/555 Astable Multivibrator.schdoc",
+     "sha256": "04d009ef6197f588ed39694742e359c97736f40826ea932d04c759a9b1e17149"
+    },
+    "design/a3ng7n_Altium-Schematic-Parser/555 Monostable Multivibrator.schdoc": {
+     "source": "a3ng7n_Altium-Schematic-Parser",
+     "src": "tests/altium_crap/555 Monostable Multivibrator.schdoc",
+     "sha256": "2226dba2fc4fcd8ec3fcb61214eda061ade6a4b59956c92eb1ef7af03bb4b452"
+    },
+    "design/a3ng7n_Altium-Schematic-Parser/741 Operational Amplifier.schdoc": {
+     "source": "a3ng7n_Altium-Schematic-Parser",
+     "src": "tests/altium_crap/741 Operational Amplifier.schdoc",
+     "sha256": "16262f1ea7b795880b3efbe030761fb74a95acfbe86728bf0c45c10c68e6d718"
+    },
+    "design/a3ng7n_Altium-Schematic-Parser/7SegSplitter.SchDoc": {
+     "source": "a3ng7n_Altium-Schematic-Parser",
+     "src": "tests/altium_crap/7SegSplitter.SchDoc",
+     "sha256": "a51c4e76178c1d8514863a9f21029d31d4d4287b2e74a2addfa780b07d436f52"
+    },
+    "design/a3ng7n_Altium-Schematic-Parser/8X8PWM.SchDoc": {
+     "source": "a3ng7n_Altium-Schematic-Parser",
+     "src": "tests/altium_crap/8X8PWM.SchDoc",
+     "sha256": "9a6aaf69207e09943b927501086bbf44db57c6f48ad691e6af80f8c0d8092ff4"
+    },
+    "design/a3ng7n_Altium-Schematic-Parser/ARM7_Sharp_LH79520_LCD.SchDoc": {
+     "source": "a3ng7n_Altium-Schematic-Parser",
+     "src": "tests/altium_crap/ARM7_Sharp_LH79520_LCD.SchDoc",
+     "sha256": "2d56375a900ba0d250b22c2fb4a8a1a25501fcedb9b5d52f344be311b63a5d4a"
+    },
+    "design/a3ng7n_Altium-Schematic-Parser/ARM7_Sharp_LH79520_Memory.SchDoc": {
+     "source": "a3ng7n_Altium-Schematic-Parser",
+     "src": "tests/altium_crap/ARM7_Sharp_LH79520_Memory.SchDoc",
+     "sha256": "b94b91491ece27005cdf4c9c2fd09c7461ab755b737e66a31c270c30f39abfe1"
+    },
+    "design/a3ng7n_Altium-Schematic-Parser/Actel_CoreMP7_UART.SchDoc": {
+     "source": "a3ng7n_Altium-Schematic-Parser",
+     "src": "tests/altium_crap/Actel_CoreMP7_UART.SchDoc",
+     "sha256": "7c3f421940eb6bb351354fa3c598f3e386041e03fdaebc84aacb5c22af2d78a1"
+    },
+    "design/a3ng7n_Altium-Schematic-Parser/AddOffsets.SCHDOC": {
+     "source": "a3ng7n_Altium-Schematic-Parser",
+     "src": "tests/altium_crap/AddOffsets.SCHDOC",
+     "sha256": "219dae552e54d4bd8c0b99a8eb2713b56fe8aea9bf379e57c0d6fb43f234adac"
+    },
+    "design/a3ng7n_Altium-Schematic-Parser/Altera_ArriaGX_PCIExpress.SchDoc": {
+     "source": "a3ng7n_Altium-Schematic-Parser",
+     "src": "tests/altium_crap/Altera_ArriaGX_PCIExpress.SchDoc",
+     "sha256": "6774ceb9fb3fbafb1ea0be32e82a0ed9a43f2f4633dea811930391868b41caa2"
+    },
+    "design/a3ng7n_Altium-Schematic-Parser/Altera_Cyclone_II_Nios_II_Dev_Board.SchDoc": {
+     "source": "a3ng7n_Altium-Schematic-Parser",
+     "src": "tests/altium_crap/Altera_Cyclone_II_Nios_II_Dev_Board.SchDoc",
+     "sha256": "ba58a3ee7f9992b1430bc3d509ddfc2f445c360e827015b5d254bc982df39444"
+    },
+    "design/a3ng7n_Altium-Schematic-Parser/Altera_NiosII_VGA.SchDoc": {
+     "source": "a3ng7n_Altium-Schematic-Parser",
+     "src": "tests/altium_crap/Altera_NiosII_VGA.SchDoc",
+     "sha256": "3a2b15994bd3f728f04d7a13579c4c136983b1fd1736ac70d96ab98266b14d05"
+    },
+    "design/a3ng7n_Altium-Schematic-Parser/Altera_Stratix_II_Nios_II_Dev_Board.SchDoc": {
+     "source": "a3ng7n_Altium-Schematic-Parser",
+     "src": "tests/altium_crap/Altera_Stratix_II_Nios_II_Dev_Board.SchDoc",
+     "sha256": "d0e6fda1c55fafef36b67038dc6469b79a3ff8644e9c11cc8fc142d381802081"
+    },
+    "design/a3ng7n_Altium-Schematic-Parser/Amplified Modulator.schdoc": {
+     "source": "a3ng7n_Altium-Schematic-Parser",
+     "src": "tests/altium_crap/Amplified Modulator.schdoc",
+     "sha256": "c676d4a184e81079e7d6f914de9064a00329af16dc3e1888121267e4edbb6e9b"
+    },
+    "design/a3ng7n_Altium-Schematic-Parser/Amplifier.schdoc": {
+     "source": "a3ng7n_Altium-Schematic-Parser",
+     "src": "tests/altium_crap/Amplifier.schdoc",
+     "sha256": "c46012c39ab93bbb57e44f8cfa0f85c36aaa38d0a692622ece3d28d1c92b632f"
+    },
+    "design/a3ng7n_Altium-Schematic-Parser/Analog Amplifier.schdoc": {
+     "source": "a3ng7n_Altium-Schematic-Parser",
+     "src": "tests/altium_crap/Analog Amplifier.schdoc",
+     "sha256": "faf5090330e20899931b188e4d51a95bc36618cdd91be6dbf4587ef82319a5df"
+    },
+    "design/a3ng7n_Altium-Schematic-Parser/Analog Relay.schdoc": {
+     "source": "a3ng7n_Altium-Schematic-Parser",
+     "src": "tests/altium_crap/Analog Relay.schdoc",
+     "sha256": "1ec36895edc6bc51c570895f7c2fb3c6bcb9a0593004aa57503b7f499b5ddc5c"
+    },
+    "design/a3ng7n_Altium-Schematic-Parser/AppregiatorManager.SCHDOC": {
+     "source": "a3ng7n_Altium-Schematic-Parser",
+     "src": "tests/altium_crap/AppregiatorManager.SCHDOC",
+     "sha256": "a3d09478903608e6350582beb09cfc473d1bd5a092c4430cccf636d1338d9283"
+    },
+    "design/a3ng7n_Altium-Schematic-Parser/Audio.SchDoc": {
+     "source": "a3ng7n_Altium-Schematic-Parser",
+     "src": "tests/altium_crap/Audio.SchDoc",
+     "sha256": "0fcb9ec3f53e0a53c1de02700a4b30d881bef57375d20c5c0fc3bcfa7017786d"
+    },
+    "design/a3ng7n_Altium-Schematic-Parser/AudioCodec_Hardware.schdoc": {
+     "source": "a3ng7n_Altium-Schematic-Parser",
+     "src": "tests/altium_crap/AudioCodec_Hardware.schdoc",
+     "sha256": "225c2a80ac623caa334eb563440864a80572b742611dce8cc7133341679706f4"
+    },
+    "design/a3ng7n_Altium-Schematic-Parser/AudioCodec_Polyphonic.schdoc": {
+     "source": "a3ng7n_Altium-Schematic-Parser",
+     "src": "tests/altium_crap/AudioCodec_Polyphonic.schdoc",
+     "sha256": "ebdccf2bc08caa59db302631ec6178a0596fbc8fa097503926f69db3d59b8aba"
+    },
+    "design/a3ng7n_Altium-Schematic-Parser/AudioDriver.schDOC": {
+     "source": "a3ng7n_Altium-Schematic-Parser",
+     "src": "tests/altium_crap/AudioDriver.schDOC",
+     "sha256": "3d57efe1bdeecfbed2d4e57dd7af5e564a87fc59d852c250fdbc90f39d5620d7"
+    },
+    "design/a3ng7n_Altium-Schematic-Parser/Audio_Service.SchDoc": {
+     "source": "a3ng7n_Altium-Schematic-Parser",
+     "src": "tests/altium_crap/Audio_Service.SchDoc",
+     "sha256": "97a662086f56e5513c5412d2866931685a04b52fc3ba791264aa413be662289f"
+    },
+    "design/a3ng7n_Altium-Schematic-Parser/BCD8.schdoc": {
+     "source": "a3ng7n_Altium-Schematic-Parser",
+     "src": "tests/altium_crap/BCD8.schdoc",
+     "sha256": "8c576de909e731c108675e88b4932719ec92b6383ea59ccbfdc8c5cad02b15aa"
+    },
+    "design/simplefoc_Arduino-SimpleFOCShield/SimpleFOCShieldV3.PcbDoc_2024-06-23.pcbdoc": {
+     "source": "simplefoc_Arduino-SimpleFOCShield",
+     "src": "altium/SimpleFOCShieldV3.PcbDoc_2024-06-23.pcbdoc",
+     "sha256": "507a0feb04cf539edd110ff1fe6da8ca8025009140b1934a6fc4df78308bfec5"
+    },
+    "design/simplefoc_Arduino-SimpleFOCShield/SimpleFOCShieldV3.SchDoc_2024-06-23.schdoc": {
+     "source": "simplefoc_Arduino-SimpleFOCShield",
+     "src": "altium/SimpleFOCShieldV3.SchDoc_2024-06-23.schdoc",
+     "sha256": "84419ed6b8755c6490415cf3e439405d0d10a5855304db7ca8e8052f2add3af8"
+    },
+    "design/sinara-hw_Phaser/Panel/Panel_Phaser_Baseband.OutJob": {
+     "source": "sinara-hw_Phaser",
+     "src": "Panel/Panel_Phaser_Baseband.OutJob",
+     "sha256": "45d30885de6624bac994246cf5c0d813db1b8e92819f4c61b0a44e9fa6a3d4d5"
+    },
+    "design/sinara-hw_Phaser/Panel/Panel_Phaser_Upconverter.OutJob": {
+     "source": "sinara-hw_Phaser",
+     "src": "Panel/Panel_Phaser_Upconverter.OutJob",
+     "sha256": "67538e9b1b7a9a1814ed93619b4cc5ea2b75fdfd810ee37fd1e27061c5daf757"
+    },
+    "design/sinara-hw_Phaser/PCB/ADC_2CH.Harness": {
+     "source": "sinara-hw_Phaser",
+     "src": "PCB/ADC_2CH.Harness",
+     "sha256": "c22eb960b062de6c2cbf060672e446acde30f46433e9d5916fb3c5d7181b9fce"
+    },
+    "design/sinara-hw_Phaser/PCB/CFG_FLASH_Update.Harness": {
+     "source": "sinara-hw_Phaser",
+     "src": "PCB/CFG_FLASH_Update.Harness",
+     "sha256": "193b32dadea6c66297a29f5dac7195de7fe89fab3f16dc778d54ba52ac6b7d96"
+    },
+    "design/sinara-hw_Phaser/PCB/CLK_INPUT.Harness": {
+     "source": "sinara-hw_Phaser",
+     "src": "PCB/CLK_INPUT.Harness",
+     "sha256": "19018860b0ebcd45eadc4e76bc01f11c20413fc3f0d41617d2ea406bc52680de"
+    },
+    "design/sinara-hw_Phaser/PCB/DAC.Harness": {
+     "source": "sinara-hw_Phaser",
+     "src": "PCB/DAC.Harness",
+     "sha256": "883d598e4eb54f16280a68c52ec70f8bff3b95b80de178a1114a5ee09bab141c"
+    },
+    "design/sinara-hw_Phaser/PCB/DDS_channel.Harness": {
+     "source": "sinara-hw_Phaser",
+     "src": "PCB/DDS_channel.Harness",
+     "sha256": "bc8a390df72d66108c939fef7fd02cc08816908297ac458402a905f601c1efd4"
+    },
+    "design/sinara-hw_Phaser/PCB/FPGA_ADC.Harness": {
+     "source": "sinara-hw_Phaser",
+     "src": "PCB/FPGA_ADC.Harness",
+     "sha256": "ecaabad8f1d90e4c1b8b80b1f8380c4e844c33d409de6e2fccd3930a59fcc806"
+    },
+    "design/sinara-hw_Phaser/PCB/FPGA_ADC_DAC.Harness": {
+     "source": "sinara-hw_Phaser",
+     "src": "PCB/FPGA_ADC_DAC.Harness",
+     "sha256": "67393a91049c1b2bc8845ae53d5a3817c5120ed3d8712acccd735769a276bd43"
+    },
+    "design/sinara-hw_Phaser/PCB/FPGA_CFG_EEM.Harness": {
+     "source": "sinara-hw_Phaser",
+     "src": "PCB/FPGA_CFG_EEM.Harness",
+     "sha256": "ecaabad8f1d90e4c1b8b80b1f8380c4e844c33d409de6e2fccd3930a59fcc806"
+    },
+    "design/sinara-hw_Phaser/PCB/FPGA_DAC.Harness": {
+     "source": "sinara-hw_Phaser",
+     "src": "PCB/FPGA_DAC.Harness",
+     "sha256": "703f343249f8a381bd656d08aa299856ae083d911409f432d9dc0e638dda09dd"
+    },
+    "design/sinara-hw_Phaser/PCB/FPGA_GTP.Harness": {
+     "source": "sinara-hw_Phaser",
+     "src": "PCB/FPGA_GTP.Harness",
+     "sha256": "7019acd2ed04fae737ddd334f892316c3d1fdc0297c75c8aab29736cf9afb8d4"
+    },
+    "design/sinara-hw_Phaser/PCB/FPGA_MISC.Harness": {
+     "source": "sinara-hw_Phaser",
+     "src": "PCB/FPGA_MISC.Harness",
+     "sha256": "52bc5f68118aa85c84983ce82a9f60bc8812443f079231059540104bbeca69f9"
+    },
+    "design/sinara-hw_Phaser/PCB/HMC830_PLL.Harness": {
+     "source": "sinara-hw_Phaser",
+     "src": "PCB/HMC830_PLL.Harness",
+     "sha256": "8093bf5e9eb37c1b054de579f3707f851a169aba6a2b38d7af4434998d52c2bb"
+    },
+    "design/sinara-hw_Phaser/PCB/LVDS_IFC.Harness": {
+     "source": "sinara-hw_Phaser",
+     "src": "PCB/LVDS_IFC.Harness",
+     "sha256": "c7fa8677cd073bacd230a884baf51d02ed3a25f277d7afe4ec901d0efce54c35"
+    },
+    "design/sinara-hw_Phaser/PCB/PWR_Supply-5.5V.Harness": {
+     "source": "sinara-hw_Phaser",
+     "src": "PCB/PWR_Supply-5.5V.Harness",
+     "sha256": "bf02eada041731a52f453a7f5fcf9d5117daf5fded20e9952265fad3d1e4dc2e"
+    },
+    "design/sinara-hw_Phaser/PCB/Phaser.OutJob": {
+     "source": "sinara-hw_Phaser",
+     "src": "PCB/Phaser.OutJob",
+     "sha256": "62fe413570669a89446ad7e667886531d0a96a5229594218d2c3b7d8ee1e7bcf"
+    },
+    "design/sinara-hw_Phaser/PCB/Phaser.stackup": {
+     "source": "sinara-hw_Phaser",
+     "src": "PCB/Phaser.stackup",
+     "sha256": "e0a27931209acd06e7f43f76a06cc94ebefd80beae6da2a4c2cd00dcb264cf31"
+    },
+    "design/sinara-hw_Phaser/PCB/Upconversion.Harness": {
+     "source": "sinara-hw_Phaser",
+     "src": "PCB/Upconversion.Harness",
+     "sha256": "ee731f253b1505836ba69d0e0f13a9b1dc465ebba9052ed3718798c808f66d81"
+    },
+    "design/sinara-hw_Phaser/PCB/WUT template A3.SchDot": {
+     "source": "sinara-hw_Phaser",
+     "src": "PCB/WUT template A3.SchDot",
+     "sha256": "ffca92010dbc3ccc47115912aeeb750f1a1492034bd94db371bc4d4f8fdaec9a"
+    }
+   }
+  }
+ ]
+}

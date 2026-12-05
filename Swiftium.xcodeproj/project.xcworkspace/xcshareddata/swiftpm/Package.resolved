@@ -1,0 +1,15 @@
+{
+  "originHash" : "3ed484030b31a3bf237163c950fd0b85f0afe335c621374f92be8d044a079ca7",
+  "pins" : [
+    {
+      "identity" : "paralaxswiftui",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ParalaXEngineering/ParalaXSwiftUI.git",
+      "state" : {
+        "revision" : "f1a6bfbc803a6a0d2c84ac8ace43bd3f3ec52e79",
+        "version" : "1.2.0"
+      }
+    }
+  ],
+  "version" : 3
+}

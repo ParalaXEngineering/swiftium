@@ -1,0 +1,24 @@
+.refs/
+.claude/worktrees/
+.claude/settings.local.json
+.DS_Store
+__pycache__/
+.build/
+.swiftpm/
+SwiftiumDeviceBenchTests/Corpus/*
+!SwiftiumDeviceBenchTests/Corpus/.gitkeep
+xcuserdata/
+
+tools/.venv/
+
+ui-captures/
+
+SwiftiumKit/Vendor/SwiftiumOCCT.xcframework
+
+# Data (boards, private boards, libraries, templates, packs, evidence, bench): never committed.
+/resources/
+graphify-out/
+
+# Mac website captures (tools/capture-mac.sh).
+tools/captures/
+!/tools/samples/

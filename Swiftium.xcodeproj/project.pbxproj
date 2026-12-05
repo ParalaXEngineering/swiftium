@@ -1,0 +1,829 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 90;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000004 /* SwiftiumKit in Frameworks */ = {isa = PBXBuildFile; productRef = A90000000000000000000001 /* SwiftiumKit */; };
+		A10000000000000000000007 /* SwiftiumTestSupport in Frameworks */ = {isa = PBXBuildFile; productRef = A90000000000000000000004 /* SwiftiumTestSupport */; };
+		A10000000000000000000008 /* ParalaXSwiftUI in Frameworks */ = {isa = PBXBuildFile; productRef = A90000000000000000000005 /* ParalaXSwiftUI */; };
+		D10000000000000000000001 /* SwiftiumPreview in Frameworks */ = {isa = PBXBuildFile; productRef = D90000000000000000000001 /* SwiftiumPreview */; };
+		D10000000000000000000002 /* SwiftiumPreview in Frameworks */ = {isa = PBXBuildFile; productRef = D90000000000000000000002 /* SwiftiumPreview */; };
+		D10000000000000000000003 /* SwiftiumQuickLookThumbnail.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = D20000000000000000000001 /* SwiftiumQuickLookThumbnail.appex */; platformFilters = (macos, ); settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D10000000000000000000004 /* SwiftiumQuickLookPreview.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = D20000000000000000000002 /* SwiftiumQuickLookPreview.appex */; platformFilters = (macos, ); settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AB0000000000000000000002 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A60000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A50000000000000000000001;
+			remoteInfo = Swiftium;
+		};
+		DB0000000000000000000002 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A60000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D50000000000000000000001;
+			remoteInfo = SwiftiumQuickLookThumbnail;
+		};
+		DB0000000000000000000004 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A60000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D50000000000000000000002;
+			remoteInfo = SwiftiumQuickLookPreview;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		D40000000000000000000010 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			dstPath = "";
+			dstSubfolder = PlugIns;
+			files = (
+				D10000000000000000000003 /* SwiftiumQuickLookThumbnail.appex in Embed Foundation Extensions */,
+				D10000000000000000000004 /* SwiftiumQuickLookPreview.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		A20000000000000000000004 /* Swiftium.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = Swiftium.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000000000000000000005 /* SwiftiumAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = SwiftiumAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000000000000000000006 /* SwiftiumDeviceBenchTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = SwiftiumDeviceBenchTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B20000000000000000000001 /* SwiftiumUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = SwiftiumUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D20000000000000000000001 /* SwiftiumQuickLookThumbnail.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; path = SwiftiumQuickLookThumbnail.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		D20000000000000000000002 /* SwiftiumQuickLookPreview.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; path = SwiftiumQuickLookPreview.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		A30000000000000000000002 /* Swiftium */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Swiftium;
+			sourceTree = "<group>";
+		};
+		A30000000000000000000003 /* SwiftiumTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SwiftiumTests;
+			sourceTree = "<group>";
+		};
+		A30000000000000000000005 /* SwiftiumDeviceBenchTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			explicitFolders = (
+				Corpus,
+			);
+			path = SwiftiumDeviceBenchTests;
+			sourceTree = "<group>";
+		};
+		B30000000000000000000001 /* SwiftiumUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SwiftiumUITests;
+			sourceTree = "<group>";
+		};
+		D30000000000000000000001 /* SwiftiumQuickLook/Thumbnail */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SwiftiumQuickLook/Thumbnail;
+			sourceTree = "<group>";
+		};
+		D30000000000000000000002 /* SwiftiumQuickLook/Preview */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SwiftiumQuickLook/Preview;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A40000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				A10000000000000000000004 /* SwiftiumKit in Frameworks */,
+				A10000000000000000000008 /* ParalaXSwiftUI in Frameworks */,
+			);
+		};
+		A40000000000000000000005 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				A10000000000000000000007 /* SwiftiumTestSupport in Frameworks */,
+			);
+		};
+		A40000000000000000000008 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		B40000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		D40000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				D10000000000000000000001 /* SwiftiumPreview in Frameworks */,
+			);
+		};
+		D40000000000000000000005 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				D10000000000000000000002 /* SwiftiumPreview in Frameworks */,
+			);
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A30000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A30000000000000000000002 /* Swiftium */,
+				A30000000000000000000003 /* SwiftiumTests */,
+				A30000000000000000000005 /* SwiftiumDeviceBenchTests */,
+				B30000000000000000000001 /* SwiftiumUITests */,
+				D30000000000000000000001 /* SwiftiumQuickLook/Thumbnail */,
+				D30000000000000000000002 /* SwiftiumQuickLook/Preview */,
+				A30000000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A30000000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000004 /* Swiftium.app */,
+				A20000000000000000000005 /* SwiftiumAppTests.xctest */,
+				A20000000000000000000006 /* SwiftiumDeviceBenchTests.xctest */,
+				B20000000000000000000001 /* SwiftiumUITests.xctest */,
+				D20000000000000000000001 /* SwiftiumQuickLookThumbnail.appex */,
+				D20000000000000000000002 /* SwiftiumQuickLookPreview.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A50000000000000000000001 /* Swiftium */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A70000000000000000000002 /* Build configuration list for PBXNativeTarget "Swiftium" */;
+			buildPhases = (
+				A40000000000000000000001 /* Sources */,
+				A40000000000000000000002 /* Frameworks */,
+				A40000000000000000000003 /* Resources */,
+				D40000000000000000000010 /* Embed Foundation Extensions */,
+				E40000000000000000000001 /* Stamp git hash */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DB0000000000000000000001 /* PBXTargetDependency */,
+				DB0000000000000000000003 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A30000000000000000000002 /* Swiftium */,
+			);
+			name = Swiftium;
+			packageProductDependencies = (
+				A90000000000000000000001 /* SwiftiumKit */,
+				A90000000000000000000005 /* ParalaXSwiftUI */,
+			);
+			productName = Swiftium;
+			productReference = A20000000000000000000004 /* Swiftium.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A50000000000000000000002 /* SwiftiumAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A70000000000000000000003 /* Build configuration list for PBXNativeTarget "SwiftiumAppTests" */;
+			buildPhases = (
+				A40000000000000000000004 /* Sources */,
+				A40000000000000000000005 /* Frameworks */,
+				A40000000000000000000006 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AB0000000000000000000001 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A30000000000000000000003 /* SwiftiumTests */,
+			);
+			name = SwiftiumAppTests;
+			packageProductDependencies = (
+				A90000000000000000000004 /* SwiftiumTestSupport */,
+			);
+			productName = SwiftiumAppTests;
+			productReference = A20000000000000000000005 /* SwiftiumAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A50000000000000000000003 /* SwiftiumDeviceBenchTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A70000000000000000000004 /* Build configuration list for PBXNativeTarget "SwiftiumDeviceBenchTests" */;
+			buildPhases = (
+				A40000000000000000000007 /* Sources */,
+				A40000000000000000000008 /* Frameworks */,
+				A40000000000000000000009 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AB0000000000000000000003 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A30000000000000000000005 /* SwiftiumDeviceBenchTests */,
+			);
+			name = SwiftiumDeviceBenchTests;
+			productName = SwiftiumDeviceBenchTests;
+			productReference = A20000000000000000000006 /* SwiftiumDeviceBenchTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		B50000000000000000000001 /* SwiftiumUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B70000000000000000000001 /* Build configuration list for PBXNativeTarget "SwiftiumUITests" */;
+			buildPhases = (
+				B40000000000000000000001 /* Sources */,
+				B40000000000000000000002 /* Frameworks */,
+				B40000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AB0000000000000000000001 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B30000000000000000000001 /* SwiftiumUITests */,
+			);
+			name = SwiftiumUITests;
+			productName = SwiftiumUITests;
+			productReference = B20000000000000000000001 /* SwiftiumUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		D50000000000000000000001 /* SwiftiumQuickLookThumbnail */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D70000000000000000000001 /* Build configuration list for PBXNativeTarget "SwiftiumQuickLookThumbnail" */;
+			buildPhases = (
+				D40000000000000000000001 /* Sources */,
+				D40000000000000000000002 /* Frameworks */,
+				D40000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				D30000000000000000000001 /* SwiftiumQuickLook/Thumbnail */,
+			);
+			name = SwiftiumQuickLookThumbnail;
+			packageProductDependencies = (
+				D90000000000000000000001 /* SwiftiumPreview */,
+			);
+			productName = SwiftiumQuickLookThumbnail;
+			productReference = D20000000000000000000001 /* SwiftiumQuickLookThumbnail.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		D50000000000000000000002 /* SwiftiumQuickLookPreview */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D70000000000000000000002 /* Build configuration list for PBXNativeTarget "SwiftiumQuickLookPreview" */;
+			buildPhases = (
+				D40000000000000000000004 /* Sources */,
+				D40000000000000000000005 /* Frameworks */,
+				D40000000000000000000006 /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				D30000000000000000000002 /* SwiftiumQuickLook/Preview */,
+			);
+			name = SwiftiumQuickLookPreview;
+			packageProductDependencies = (
+				D90000000000000000000002 /* SwiftiumPreview */,
+			);
+			productName = SwiftiumQuickLookPreview;
+			productReference = D20000000000000000000002 /* SwiftiumQuickLookPreview.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A60000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					A50000000000000000000001 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					A50000000000000000000002 = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = A50000000000000000000001;
+					};
+					A50000000000000000000003 = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = A50000000000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = A70000000000000000000001 /* Build configuration list for PBXProject "Swiftium" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A30000000000000000000001;
+			packageReferences = (
+				A80000000000000000000001 /* XCLocalSwiftPackageReference "SwiftiumKit" */,
+				A80000000000000000000002 /* XCRemoteSwiftPackageReference "ParalaXSwiftUI" */,
+			);
+			preferredProjectObjectVersion = 90;
+			productRefGroup = A30000000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A50000000000000000000001 /* Swiftium */,
+				A50000000000000000000002 /* SwiftiumAppTests */,
+				A50000000000000000000003 /* SwiftiumDeviceBenchTests */,
+				B50000000000000000000001 /* SwiftiumUITests */,
+				D50000000000000000000001 /* SwiftiumQuickLookThumbnail */,
+				D50000000000000000000002 /* SwiftiumQuickLookPreview */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A40000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		A40000000000000000000006 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		A40000000000000000000009 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		B40000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		D40000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		D40000000000000000000006 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		E40000000000000000000001 /* Stamp git hash */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			name = "Stamp git hash";
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# The short git hash of the build, shown by About (SwiftiumGitHash); local, no network.\nhash=$(git -C \"$SRCROOT\" rev-parse --short HEAD 2>/dev/null || echo unknown)\nplist=\"$TARGET_BUILD_DIR/$INFOPLIST_PATH\"\n/usr/libexec/PlistBuddy -c \"Delete :SwiftiumGitHash\" \"$plist\" 2>/dev/null\n/usr/libexec/PlistBuddy -c \"Add :SwiftiumGitHash string $hash\" \"$plist\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A40000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		A40000000000000000000004 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		A40000000000000000000007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		B40000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		D40000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		D40000000000000000000004 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AB0000000000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A50000000000000000000001 /* Swiftium */;
+			targetProxy = AB0000000000000000000002 /* PBXContainerItemProxy */;
+		};
+		AB0000000000000000000003 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A50000000000000000000001 /* Swiftium */;
+			targetProxy = AB0000000000000000000002 /* PBXContainerItemProxy */;
+		};
+		DB0000000000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			platformFilters = (
+				macos,
+			);
+			target = D50000000000000000000001 /* SwiftiumQuickLookThumbnail */;
+			targetProxy = DB0000000000000000000002 /* PBXContainerItemProxy */;
+		};
+		DB0000000000000000000003 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			platformFilters = (
+				macos,
+			);
+			target = D50000000000000000000002 /* SwiftiumQuickLookPreview */;
+			targetProxy = DB0000000000000000000004 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		AC0000000000000000000001 /* Debug configuration for PBXProject "Swiftium" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = Y249C778VX;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		AC0000000000000000000002 /* Release configuration for PBXProject "Swiftium" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = Y249C778VX;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		AC0000000000000000000003 /* Debug configuration for PBXNativeTarget "Swiftium" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Swiftium-Info.plist";
+				"INFOPLIST_FILE[sdk=macosx*]" = "Swiftium-macOS-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Swiftium;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				MARKETING_VERSION = 0.1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					AppIntents,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = engineering.paralax.SwiftiumPreview;
+				PRODUCT_MODULE_NAME = SwiftiumApp;
+				PRODUCT_NAME = Swiftium;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AC0000000000000000000004 /* Release configuration for PBXNativeTarget "Swiftium" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Swiftium-Info.plist";
+				"INFOPLIST_FILE[sdk=macosx*]" = "Swiftium-macOS-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Swiftium;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				MARKETING_VERSION = 0.1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					AppIntents,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = engineering.paralax.SwiftiumPreview;
+				PRODUCT_MODULE_NAME = SwiftiumApp;
+				PRODUCT_NAME = Swiftium;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AC0000000000000000000005 /* Debug configuration for PBXNativeTarget "SwiftiumAppTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = engineering.paralax.SwiftiumPreviewTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Swiftium.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Swiftium";
+			};
+			name = Debug;
+		};
+		AC0000000000000000000006 /* Release configuration for PBXNativeTarget "SwiftiumAppTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = engineering.paralax.SwiftiumPreviewTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Swiftium.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Swiftium";
+			};
+			name = Release;
+		};
+		AC0000000000000000000007 /* Debug configuration for PBXNativeTarget "SwiftiumDeviceBenchTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = engineering.paralax.SwiftiumDeviceBenchTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Swiftium.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Swiftium";
+			};
+			name = Debug;
+		};
+		AC0000000000000000000008 /* Release configuration for PBXNativeTarget "SwiftiumDeviceBenchTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = engineering.paralax.SwiftiumDeviceBenchTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Swiftium.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Swiftium";
+			};
+			name = Release;
+		};
+		BC0000000000000000000001 /* Debug configuration for PBXNativeTarget "SwiftiumUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = engineering.paralax.SwiftiumUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Swiftium;
+			};
+			name = Debug;
+		};
+		BC0000000000000000000002 /* Release configuration for PBXNativeTarget "SwiftiumUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = engineering.paralax.SwiftiumUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Swiftium;
+			};
+			name = Release;
+		};
+		DC0000000000000000000011 /* Debug configuration for PBXNativeTarget "SwiftiumQuickLookThumbnail" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "SwiftiumQuickLook/Thumbnail-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Swiftium Quick Look Thumbnail";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = engineering.paralax.SwiftiumPreview.QuickLookThumbnail;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = macosx;
+			};
+			name = Debug;
+		};
+		DC0000000000000000000012 /* Release configuration for PBXNativeTarget "SwiftiumQuickLookThumbnail" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "SwiftiumQuickLook/Thumbnail-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Swiftium Quick Look Thumbnail";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = engineering.paralax.SwiftiumPreview.QuickLookThumbnail;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = macosx;
+			};
+			name = Release;
+		};
+		DC0000000000000000000021 /* Debug configuration for PBXNativeTarget "SwiftiumQuickLookPreview" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "SwiftiumQuickLook/Preview-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Swiftium Quick Look Preview";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = engineering.paralax.SwiftiumPreview.QuickLookPreview;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = macosx;
+			};
+			name = Debug;
+		};
+		DC0000000000000000000022 /* Release configuration for PBXNativeTarget "SwiftiumQuickLookPreview" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "SwiftiumQuickLook/Preview-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Swiftium Quick Look Preview";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = engineering.paralax.SwiftiumPreview.QuickLookPreview;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A70000000000000000000001 /* Build configuration list for PBXProject "Swiftium" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC0000000000000000000001 /* Debug configuration for PBXProject "Swiftium" */,
+				AC0000000000000000000002 /* Release configuration for PBXProject "Swiftium" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		A70000000000000000000002 /* Build configuration list for PBXNativeTarget "Swiftium" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC0000000000000000000003 /* Debug configuration for PBXNativeTarget "Swiftium" */,
+				AC0000000000000000000004 /* Release configuration for PBXNativeTarget "Swiftium" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		A70000000000000000000003 /* Build configuration list for PBXNativeTarget "SwiftiumAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC0000000000000000000005 /* Debug configuration for PBXNativeTarget "SwiftiumAppTests" */,
+				AC0000000000000000000006 /* Release configuration for PBXNativeTarget "SwiftiumAppTests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		A70000000000000000000004 /* Build configuration list for PBXNativeTarget "SwiftiumDeviceBenchTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC0000000000000000000007 /* Debug configuration for PBXNativeTarget "SwiftiumDeviceBenchTests" */,
+				AC0000000000000000000008 /* Release configuration for PBXNativeTarget "SwiftiumDeviceBenchTests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		B70000000000000000000001 /* Build configuration list for PBXNativeTarget "SwiftiumUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC0000000000000000000001 /* Debug configuration for PBXNativeTarget "SwiftiumUITests" */,
+				BC0000000000000000000002 /* Release configuration for PBXNativeTarget "SwiftiumUITests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		D70000000000000000000001 /* Build configuration list for PBXNativeTarget "SwiftiumQuickLookThumbnail" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC0000000000000000000011 /* Debug configuration for PBXNativeTarget "SwiftiumQuickLookThumbnail" */,
+				DC0000000000000000000012 /* Release configuration for PBXNativeTarget "SwiftiumQuickLookThumbnail" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		D70000000000000000000002 /* Build configuration list for PBXNativeTarget "SwiftiumQuickLookPreview" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC0000000000000000000021 /* Debug configuration for PBXNativeTarget "SwiftiumQuickLookPreview" */,
+				DC0000000000000000000022 /* Release configuration for PBXNativeTarget "SwiftiumQuickLookPreview" */,
+			);
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A80000000000000000000001 /* XCLocalSwiftPackageReference "SwiftiumKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = SwiftiumKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A80000000000000000000002 /* XCRemoteSwiftPackageReference "ParalaXSwiftUI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ParalaXEngineering/ParalaXSwiftUI.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.2.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A90000000000000000000001 /* SwiftiumKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SwiftiumKit;
+		};
+		A90000000000000000000004 /* SwiftiumTestSupport */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SwiftiumTestSupport;
+		};
+		A90000000000000000000005 /* ParalaXSwiftUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A80000000000000000000002 /* XCRemoteSwiftPackageReference "ParalaXSwiftUI" */;
+			productName = ParalaXSwiftUI;
+		};
+		D90000000000000000000001 /* SwiftiumPreview */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SwiftiumPreview;
+		};
+		D90000000000000000000002 /* SwiftiumPreview */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SwiftiumPreview;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A60000000000000000000001 /* Project object */;
+}

@@ -1,0 +1,14 @@
+# Kept out of the code graph: copyleft or private material agents must never read, data, build output.
+.refs/
+resources/
+altium-checks*
+swiftium-check*
+SwiftiumDeviceBenchTests/Corpus/
+.claude/
+.build/
+SwiftiumKit/.build/
+SwiftiumKit/Vendor/
+DerivedData/
+build/
+graphify-out/
+tools/.venv/

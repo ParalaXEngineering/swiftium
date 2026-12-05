@@ -1,0 +1,1322 @@
+{
+  "about": "Stage 2 baseline (Debug, 2026-11-02, HEAD 2addbf7b): hosted limits are the measured counts (higher of two hosted runs), ms the measured mean; package scenarios added later (pcb-rule-edit, pcb-component-move, 2026-11-02) are their package test counts. A count above its limit fails the scenario test; lowering is recorded at merge, raising needs the owner. The doc-perf timing scenarios (doc-sheet, doc-project, doc-schlib, doc-pcblib, doc-outjob, 2026-11-04) print timings and work counts; their limits (2026-11-05, higher of two package runs, non-zero kinds only; the doc timing tests print counts, they do not fail on them, except the doc-sheet scenarios, checked since the DF-353 fix, 2026-11-06, and the project Apply's background doc-project-apply.background, checked since DF-354, 2026-11-07; the Apply itself, doc-project-apply, only prints) cover the sheet, library and project sheet parse, scene, encode and verify; since DF-350 (2026-11-06, two package runs, same counts) they also cover the OutJob parse and writer checks, the project compile (doc-project-open; the Apply's background compile and warm-up, doc-project-apply.background: its counts include the open board's work from the Apply's start, read once with no reset in between, so a board scene build fails it) and the library item's scene at open and select-largest.",
+  "scenarios": {
+    "pcb-rule-edit": {
+      "test": "PcbRuleEditWorkCountTests/ruleOkWork",
+      "class": "interactive",
+      "ms": null,
+      "limits": {
+        "commit.encode": 0,
+        "commit.verify": 0,
+        "commit.parse": 0,
+        "commit.scene": 0,
+        "commit.scenePatch": 0,
+        "commit.index": 0,
+        "commit.preflight": 0,
+        "commit.check": 1
+      }
+    },
+    "pcb-component-move": {
+      "test": "PcbEditWorkCountTests/componentMoveWork",
+      "class": "interactive",
+      "ms": null,
+      "limits": {
+        "commit.encode": 0,
+        "commit.verify": 0,
+        "commit.parse": 0,
+        "commit.scene": 0,
+        "commit.scenePatch": 0,
+        "commit.index": 1,
+        "commit.preflight": 0,
+        "commit.check": 1,
+        "background.encode": 1,
+        "background.verify": 0
+      }
+    },
+    "pcb-via-edit": {
+      "test": "PcbEditWorkCountTests/viaEditWork",
+      "class": "interactive",
+      "ms": 4.3,
+      "limits": {
+        "preflight.encode": 0,
+        "preflight.verify": 0,
+        "preflight.parse": 0,
+        "preflight.scene": 0,
+        "preflight.scenePatch": 0,
+        "preflight.index": 0,
+        "preflight.preflight": 1,
+        "capability.encode": 0,
+        "capability.verify": 0,
+        "capability.parse": 0,
+        "capability.scene": 0,
+        "capability.scenePatch": 0,
+        "capability.index": 0,
+        "capability.preflight": 0,
+        "commit.encode": 0,
+        "commit.verify": 0,
+        "commit.parse": 0,
+        "commit.scene": 0,
+        "commit.scenePatch": 0,
+        "commit.index": 0,
+        "commit.preflight": 0,
+        "reload.encode": 0,
+        "reload.verify": 0,
+        "reload.parse": 0,
+        "reload.scene": 0,
+        "reload.scenePatch": 1,
+        "reload.index": 0,
+        "reload.preflight": 0,
+        "recovery.encode": 0,
+        "recovery.verify": 0,
+        "recovery.parse": 1,
+        "recovery.scene": 0,
+        "recovery.scenePatch": 0,
+        "recovery.index": 0,
+        "recovery.preflight": 0,
+        "undo.encode": 0,
+        "undo.verify": 0,
+        "undo.parse": 0,
+        "undo.scene": 0,
+        "undo.scenePatch": 1,
+        "undo.index": 0,
+        "undo.preflight": 0,
+        "redo.encode": 0,
+        "redo.verify": 0,
+        "redo.parse": 0,
+        "redo.scene": 0,
+        "redo.scenePatch": 1,
+        "redo.index": 0,
+        "redo.preflight": 0,
+        "reload.pickerScan": 0,
+        "undo.pickerScan": 0,
+        "redo.pickerScan": 0,
+        "commit.rowCompares": 2,
+        "recovery.rowCompares": 1,
+        "redo.rowCompares": 4,
+        "reload.rowCompares": 3,
+        "undo.rowCompares": 3,
+        "background.encode": 1,
+        "background.verify": 1,
+        "capability.check": 1,
+        "preflight.check": 1
+      }
+    },
+    "pcb-track-edit": {
+      "test": "PcbEditWorkCountTests/trackEditWork",
+      "class": "interactive",
+      "ms": 4.2,
+      "limits": {
+        "preflight.encode": 0,
+        "preflight.verify": 0,
+        "preflight.parse": 0,
+        "preflight.scene": 0,
+        "preflight.scenePatch": 0,
+        "preflight.index": 0,
+        "preflight.preflight": 1,
+        "capability.encode": 0,
+        "capability.verify": 0,
+        "capability.parse": 0,
+        "capability.scene": 0,
+        "capability.scenePatch": 0,
+        "capability.index": 0,
+        "capability.preflight": 0,
+        "commit.encode": 0,
+        "commit.verify": 0,
+        "commit.parse": 0,
+        "commit.scene": 0,
+        "commit.scenePatch": 0,
+        "commit.index": 0,
+        "commit.preflight": 0,
+        "reload.encode": 0,
+        "reload.verify": 0,
+        "reload.parse": 0,
+        "reload.scene": 0,
+        "reload.scenePatch": 1,
+        "reload.index": 0,
+        "reload.preflight": 0,
+        "recovery.encode": 0,
+        "recovery.verify": 0,
+        "recovery.parse": 1,
+        "recovery.scene": 0,
+        "recovery.scenePatch": 0,
+        "recovery.index": 0,
+        "recovery.preflight": 0,
+        "undo.encode": 0,
+        "undo.verify": 0,
+        "undo.parse": 0,
+        "undo.scene": 0,
+        "undo.scenePatch": 1,
+        "undo.index": 0,
+        "undo.preflight": 0,
+        "redo.encode": 0,
+        "redo.verify": 0,
+        "redo.parse": 0,
+        "redo.scene": 0,
+        "redo.scenePatch": 1,
+        "redo.index": 0,
+        "redo.preflight": 0,
+        "reload.pickerScan": 0,
+        "undo.pickerScan": 0,
+        "redo.pickerScan": 0,
+        "commit.rowCompares": 2,
+        "recovery.rowCompares": 1,
+        "redo.rowCompares": 4,
+        "reload.rowCompares": 3,
+        "undo.rowCompares": 3,
+        "background.encode": 1,
+        "background.verify": 1,
+        "capability.check": 1,
+        "preflight.check": 1
+      }
+    },
+    "catalog-component-open": {
+      "test": "ComponentDetailWorkCountTests/openingReadsTwoStatements",
+      "class": "interactive",
+      "ms": null,
+      "limits": {
+        "catalog.statements": 2
+      }
+    },
+    "catalog-open-dblib": {
+      "test": "DatabaseLibraryLiveTests/connectReadsNoRowsAndAPageIsTwoStatements",
+      "class": "loading",
+      "ms": null,
+      "limits": {
+        "catalog.statements": 2
+      }
+    },
+    "catalog-page": {
+      "test": "DatabaseLibraryLiveTests/connectReadsNoRowsAndAPageIsThreeStatements",
+      "class": "interactive",
+      "ms": null,
+      "limits": {
+        "catalog.statements": 3
+      }
+    },
+    "intlib-tab-open": {
+      "test": "intLibTabShowsTheRecordsAndAReadOnlyComponentPage",
+      "class": "loading",
+      "ms": null,
+      "limits": {
+        "intlib.fileReads": 1,
+        "intlib.listingReads": 1
+      }
+    },
+    "catalog-first-open": {
+      "test": "CatalogFirstOpenTests/aFirstOpenReportsEachChunkAndAReopenRunsNoStatement",
+      "class": "loading",
+      "ms": null,
+      "limits": {
+        "catalog.statements.cold": 6,
+        "catalog.statements.reopen": 0
+      }
+    },
+    "catalog-prefetch": {
+      "test": "CatalogFirstOpenTests/prefetchJoinsAnOpenAndNeverBlocksAnotherTable",
+      "class": "background",
+      "ms": null,
+      "limits": {
+        "catalog.statements.per-table": 3,
+        "catalog.statements.repeat": 0
+      }
+    },
+    "catalog-edit": {
+      "test": "SQLServerCatalogBackendTests/anEditIsOneCheckedBatchAndAConflictKeepsTheConnection",
+      "class": "interactive",
+      "ms": null,
+      "limits": {
+        "catalog.transactions": 1,
+        "catalog.statements": 2
+      }
+    },
+    "part-query-refresh": {
+      "test": "PartQueryTests/refreshStatementCounts",
+      "class": "interactive",
+      "ms": null,
+      "limits": {
+        "catalog.statements": 4
+      }
+    },
+    "part-facet": {
+      "test": "PartQueryTests/refreshStatementCounts",
+      "class": "interactive",
+      "ms": null,
+      "limits": {
+        "catalog.statements": 1
+      }
+    },
+    "part-query-refresh-cached": {
+      "test": "CachedCatalogBackendTests/sqlServerProbeAndCachedPartQuery",
+      "class": "interactive",
+      "ms": null,
+      "limits": {
+        "catalog.statements": 0
+      }
+    },
+    "display-table-build": {
+      "test": "recordsDisplayTableIsBuiltOncePerSnapshot",
+      "class": "interactive",
+      "ms": null,
+      "limits": {
+        "catalog.displayBuilds.keystroke": 0,
+        "catalog.displayBuilds.snapshot": 1
+      }
+    },
+    "catalog-grid-reload": {
+      "test": "catalogGridReloadsOncePerRowChangeAndLinkColumnsOnly",
+      "class": "interactive",
+      "ms": null,
+      "limits": {
+        "catalog.grid.linkReload.links": 1,
+        "catalog.grid.linkReload.same": 0,
+        "catalog.grid.reload.keystroke": 2,
+        "catalog.grid.reload.links": 0,
+        "catalog.grid.reload.same": 0
+      }
+    },
+    "catalog-row-selection": {
+      "test": "SwiftiumAppTests/catalogSelectionWorkCounts()",
+      "class": "interactive",
+      "ms": 118.0,
+      "limits": {
+        "catalog.browser": 1,
+        "catalog.inspect": 1,
+        "catalog.resolve": 1,
+        "catalog.table": 1,
+        "commands.all": 0,
+        "commands.cluster": 3,
+        "shell.body": 0,
+        "shell.toolbar": 0
+      }
+    },
+    "footprint-tab": {
+      "test": "SwiftiumAppTests/footprintTabAndEscWork()",
+      "class": "interactive",
+      "ms": 1050.3,
+      "limits": {
+        "canvas.renderer": 1,
+        "canvas.selection": 1,
+        "commands.all": 0,
+        "commands.cluster": 1,
+        "library.body": 2,
+        "library.preview": 3,
+        "library.properties": 1,
+        "shell.body": 0,
+        "shell.toolbar": 0,
+        "work.encode": 0,
+        "work.index": 0,
+        "work.parse": 0,
+        "work.preflight": 0,
+        "work.renderGroups": 6,
+        "work.renderObjects": 8,
+        "work.scene": 1,
+        "work.scenePatch": 0,
+        "work.sceneSlots": 2,
+        "work.verify": 0
+      }
+    },
+    "sheet-click-bodies": {
+      "test": "SwiftiumAppTests/sheetDragAndClickBodyRuns()",
+      "class": "interactive",
+      "ms": null,
+      "limits": {
+        "body.barRegion": 1,
+        "body.canvas": 0,
+        "body.capsule": 0,
+        "body.commandItems": 6,
+        "body.cursor": 0,
+        "body.detail": 0,
+        "body.mainArea": 0,
+        "body.selectionBar": 1,
+        "body.sidebar": 0,
+        "body.statusBar": 0,
+        "body.statusRegion": 0,
+        "body.tabStrip": 0,
+        "canvas.selection": 1,
+        "commands.all": 1,
+        "commands.cluster": 1,
+        "crossSelect": 4,
+        "sheet.pick": 1,
+        "sheet.press": 1,
+        "shell.body": 0,
+        "shell.toolbar": 1
+      }
+    },
+    "sheet-drag-bodies": {
+      "test": "SwiftiumAppTests/sheetDragAndClickBodyRuns()",
+      "class": "interactive",
+      "ms": null,
+      "limits": {
+        "body.barRegion": 0,
+        "body.canvas": 0,
+        "body.capsule": 0,
+        "body.commandItems": 0,
+        "body.cursor": 10,
+        "body.detail": 0,
+        "body.mainArea": 0,
+        "body.selectionBar": 0,
+        "body.sidebar": 0,
+        "body.statusBar": 0,
+        "body.statusRegion": 0,
+        "body.tabStrip": 0,
+        "canvas.selection": 10,
+        "commands.all": 0,
+        "commands.cluster": 0,
+        "shell.body": 0,
+        "shell.toolbar": 0
+      }
+    },
+    "canvas-hide-drag": {
+      "test": "SwiftiumAppTests/canvasHideDragBuildsNoRenderer()",
+      "class": "interactive",
+      "ms": null,
+      "limits": {
+        "canvas.renderer": 0,
+        "canvas.renderer.reused": 0,
+        "canvas.selection": 2,
+        "crossSelect": 4,
+        "library.preview": 1,
+        "library.scene": 0,
+        "sheet.press": 1,
+        "sheet.pick": 0,
+        "project.publish": 1,
+        "work.board6": 0,
+        "work.commentScan": 0,
+        "work.compile": 0,
+        "work.encode": 0,
+        "work.index": 0,
+        "work.parse": 0,
+        "work.patchScan": 0,
+        "work.pickerScan": 0,
+        "work.preflight": 0,
+        "work.renderGroups": 0,
+        "work.renderObjects": 0,
+        "work.rowCompares": 0,
+        "work.scene": 1,
+        "work.scenePatch": 0,
+        "work.sceneSlots": 2,
+        "work.vectorPaths": 0,
+        "work.vectorTriangles": 0,
+        "work.verify": 0
+      }
+    },
+    "footprint-esc": {
+      "test": "SwiftiumAppTests/footprintTabAndEscWork()",
+      "class": "interactive",
+      "ms": 278.4,
+      "limits": {
+        "canvas.renderer.reused": 1,
+        "canvas.selection": 1,
+        "commands.all": 0,
+        "commands.cluster": 1,
+        "library.body": 2,
+        "library.preview": 2,
+        "shell.body": 0,
+        "shell.toolbar": 0,
+        "work.encode": 0,
+        "work.index": 0,
+        "work.parse": 0,
+        "work.preflight": 0,
+        "work.renderGroups": 6,
+        "work.renderObjects": 8,
+        "work.scene": 0,
+        "work.scenePatch": 0,
+        "work.verify": 0
+      }
+    },
+    "pcb-click": {
+      "test": "SwiftiumAppTests/pcbClickWork()",
+      "class": "interactive",
+      "ms": 41.0,
+      "limits": {
+        "canvas.selection": 1,
+        "commands.all": 1,
+        "commands.cluster": 1,
+        "crossSelect": 1,
+        "pcb.pick": 1,
+        "pcb.select": 1,
+        "shell.body": 0,
+        "shell.toolbar": 1,
+        "work.encode": 0,
+        "work.index": 0,
+        "work.parse": 0,
+        "work.preflight": 0,
+        "work.scene": 0,
+        "work.scenePatch": 0,
+        "work.verify": 0
+      }
+    },
+    "tab-switch": {
+      "test": "SwiftiumAppTests/tabSwitchWork()",
+      "class": "interactive",
+      "ms": 97.1,
+      "limits": {
+        "canvas.renderer.reused": 1,
+        "canvas.selection": 1,
+        "commands.all": 1,
+        "commands.cluster": 1,
+        "library.body": 2,
+        "shell.body": 0,
+        "shell.toolbar": 1,
+        "tab.select": 1
+      }
+    },
+    "pcb-large-open": {
+      "test": "PcbLargeBoardWorkTests/largeBoardWork",
+      "class": "loading",
+      "ms": 3880.4,
+      "limits": {
+        "info.encode": 0,
+        "info.verify": 0,
+        "info.parse": 0,
+        "info.scene": 0,
+        "info.scenePatch": 0,
+        "info.index": 0,
+        "info.preflight": 0,
+        "picker.encode": 0,
+        "picker.verify": 0,
+        "picker.parse": 0,
+        "picker.scene": 1,
+        "picker.scenePatch": 0,
+        "picker.index": 0,
+        "picker.preflight": 0,
+        "constraints.encode": 0,
+        "constraints.verify": 0,
+        "constraints.parse": 0,
+        "constraints.scene": 1,
+        "constraints.sceneSlots": 379024,
+        "constraints.drcLands": 40784,
+        "constraints.drcHoles": 3430,
+        "constraints.drcBarrels": 8609,
+        "constraints.drcDeadCopper": 0,
+        "constraints.drcBoardOutline": 0,
+        "constraints.drcCreepage": 0,
+        "constraints.drcAntennae": 0,
+        "constraints.drcPlacement": 0,
+        "constraints.drcHolePairs": 11,
+        "constraints.drcMaskSlivers": 6356,
+        "constraints.drcSilkMask": 20387,
+        "constraints.drcSilkPairs": 20387,
+        "constraints.drcSilkBoard": 20387,
+        "warmup.scene": 1,
+        "warmup.sceneSlots": 379024,
+        "warmup.drcBarrels": 8609,
+        "warmup.drcLands": 40784,
+        "warmup.drcHoles": 3430,
+        "warmup.drcDeadCopper": 0,
+        "warmup.drcBoardOutline": 0,
+        "warmup.drcCreepage": 0,
+        "warmup.drcAntennae": 0,
+        "warmup.drcPlacement": 0,
+        "warmup.drcHolePairs": 11,
+        "warmup.drcMaskSlivers": 6356,
+        "warmup.drcSilkMask": 20387,
+        "warmup.drcSilkPairs": 20387,
+        "warmup.drcSilkBoard": 20387,
+        "constraints.scenePatch": 0,
+        "constraints.index": 0,
+        "constraints.preflight": 0,
+        "info.commentScan": 0,
+        "info.board6": 0,
+        "picker.commentScan": 0,
+        "picker.board6": 0,
+        "constraints.commentScan": 0,
+        "constraints.board6": 1,
+        "picker.sceneSlots": 379024
+      }
+    },
+    "pcb-large-text-edit": {
+      "test": "PcbLargeBoardWorkTests/largeBoardWork",
+      "class": "interactive",
+      "ms": 35.5,
+      "limits": {
+        "preflight.encode": 0,
+        "preflight.verify": 0,
+        "preflight.parse": 0,
+        "preflight.scene": 0,
+        "preflight.scenePatch": 0,
+        "preflight.index": 0,
+        "preflight.preflight": 1,
+        "commit.encode": 0,
+        "commit.verify": 0,
+        "commit.parse": 0,
+        "commit.scene": 0,
+        "commit.scenePatch": 0,
+        "commit.index": 0,
+        "commit.preflight": 0,
+        "reload.encode": 0,
+        "reload.verify": 0,
+        "reload.parse": 0,
+        "reload.scene": 0,
+        "reload.scenePatch": 1,
+        "reload.index": 0,
+        "reload.preflight": 0,
+        "preflight.commentScan": 0,
+        "preflight.board6": 0,
+        "commit.commentScan": 0,
+        "commit.board6": 0,
+        "reload.commentScan": 0,
+        "reload.board6": 0,
+        "reload.pickerScan": 0,
+        "commit.rowCompares": 2,
+        "reload.rowCompares": 3,
+        "reload.patchScan": 0,
+        "preflight.check": 1,
+        "background.encode": 1,
+        "background.verify": 1
+      }
+    },
+    "pcb-large-save": {
+      "test": "PcbLargeBoardWorkTests/largeBoardWork",
+      "class": "loading",
+      "ms": 4418.1,
+      "limits": {
+        "save.encode": 0,
+        "save.verify": 0,
+        "save.parse": 1,
+        "save.scene": 0,
+        "save.scenePatch": 0,
+        "save.index": 0,
+        "save.preflight": 0,
+        "save.commentScan": 0,
+        "save.board6": 0,
+        "save.rowCompares": 1
+      }
+    },
+    "pcb-large-component-move-save": {
+      "test": "PcbLargeBoardWorkTests/largeBoardWork",
+      "class": "loading",
+      "ms": 1043.5,
+      "limits": {
+        "save.encode": 0,
+        "save.verify": 0,
+        "save.parse": 1,
+        "save.scene": 0,
+        "save.scenePatch": 0,
+        "save.index": 0,
+        "save.preflight": 0,
+        "save.commentScan": 0,
+        "save.board6": 0,
+        "save.rowCompares": 6
+      }
+    },
+    "pcb-large-target-open": {
+      "test": "PcbLargeBoardRenderTimingTests/largeBoardTargets",
+      "class": "loading",
+      "ms": 4198.7,
+      "limits": {}
+    },
+    "pcb-large-target-update": {
+      "test": "PcbLargeBoardRenderTimingTests/largeBoardTargets",
+      "class": "interactive",
+      "ms": 334.1,
+      "limits": {
+        "renderer.renderGroups": 1,
+        "renderer.renderObjects": 284
+      }
+    },
+    "pcb-large-target-pad-edit": {
+      "test": "PcbLargeBoardRenderTimingTests/largeBoardTargets",
+      "class": "interactive",
+      "ms": null,
+      "limits": {
+        "renderer.renderGroups": 7,
+        "renderer.renderObjects": 7
+      }
+    },
+    "pcb-large-target-save": {
+      "test": "PcbLargeBoardRenderTimingTests/largeBoardTargets",
+      "class": "loading",
+      "ms": 969.9,
+      "limits": {}
+    },
+    "pcb-large-multi-pad-edit": {
+      "test": "PcbLargeBoardWorkTests/largeBoardWork",
+      "class": "interactive",
+      "ms": null,
+      "limits": {
+        "commit.board6": 0,
+        "commit.commentScan": 0,
+        "commit.encode": 0,
+        "commit.index": 0,
+        "commit.parse": 0,
+        "commit.patchScan": 0,
+        "commit.pickerScan": 0,
+        "commit.preflight": 0,
+        "commit.rowCompares": 100,
+        "commit.scene": 0,
+        "commit.scenePatch": 0,
+        "commit.sceneSlots": 0,
+        "commit.verify": 0,
+        "preflight.board6": 0,
+        "preflight.commentScan": 0,
+        "preflight.encode": 0,
+        "preflight.index": 0,
+        "preflight.parse": 0,
+        "preflight.patchScan": 0,
+        "preflight.pickerScan": 0,
+        "preflight.preflight": 1,
+        "preflight.rowCompares": 0,
+        "preflight.scene": 0,
+        "preflight.scenePatch": 0,
+        "preflight.sceneSlots": 0,
+        "preflight.verify": 0,
+        "reload.board6": 0,
+        "reload.commentScan": 0,
+        "reload.encode": 0,
+        "reload.index": 0,
+        "reload.parse": 0,
+        "reload.patchScan": 0,
+        "reload.pickerScan": 0,
+        "reload.preflight": 0,
+        "reload.rowCompares": 150,
+        "reload.scene": 0,
+        "reload.scenePatch": 1,
+        "reload.sceneSlots": 0,
+        "reload.verify": 0,
+        "preflight.check": 1,
+        "background.encode": 1,
+        "background.verify": 1
+      }
+    },
+    "pcb-large-track-undo": {
+      "test": "PcbLargeBoardWorkTests/largeBoardWork",
+      "class": "interactive",
+      "ms": null,
+      "limits": {
+        "reload.board6": 0,
+        "reload.commentScan": 0,
+        "reload.encode": 0,
+        "reload.index": 0,
+        "reload.parse": 0,
+        "reload.patchScan": 0,
+        "reload.pickerScan": 0,
+        "reload.preflight": 0,
+        "reload.rowCompares": 3,
+        "reload.scene": 0,
+        "reload.scenePatch": 1,
+        "reload.sceneSlots": 0,
+        "reload.verify": 0,
+        "undo.board6": 0,
+        "undo.commentScan": 0,
+        "undo.encode": 0,
+        "undo.index": 0,
+        "undo.parse": 0,
+        "undo.patchScan": 0,
+        "undo.pickerScan": 0,
+        "undo.preflight": 0,
+        "undo.rowCompares": 50,
+        "undo.scene": 0,
+        "undo.scenePatch": 0,
+        "undo.sceneSlots": 0,
+        "undo.verify": 0
+      }
+    },
+    "pcb-large-track-redo": {
+      "test": "PcbLargeBoardWorkTests/largeBoardWork",
+      "class": "interactive",
+      "ms": null,
+      "limits": {
+        "redo.board6": 0,
+        "redo.commentScan": 0,
+        "redo.encode": 0,
+        "redo.index": 0,
+        "redo.parse": 0,
+        "redo.patchScan": 0,
+        "redo.pickerScan": 0,
+        "redo.preflight": 0,
+        "redo.rowCompares": 51,
+        "redo.scene": 0,
+        "redo.scenePatch": 0,
+        "redo.sceneSlots": 0,
+        "redo.verify": 0,
+        "reload.board6": 0,
+        "reload.commentScan": 0,
+        "reload.encode": 0,
+        "reload.index": 0,
+        "reload.parse": 0,
+        "reload.patchScan": 0,
+        "reload.pickerScan": 0,
+        "reload.preflight": 0,
+        "reload.rowCompares": 3,
+        "reload.scene": 0,
+        "reload.scenePatch": 1,
+        "reload.sceneSlots": 0,
+        "reload.verify": 0
+      }
+    },
+    "pcb-large-gerber": {
+      "test": "PcbLargeBoardWorkTests/largeBoardWork",
+      "class": "loading",
+      "ms": null,
+      "limits": {}
+    },
+    "pcb-drc-run": {
+      "test": "PcbDrcRunWorkTests/drcRun",
+      "class": "loading",
+      "ms": 13013.6,
+      "limits": {
+        "check.board6": 0,
+        "check.commentScan": 0,
+        "check.drcBarrels": 11461,
+        "check.drcBoardOutline": 230,
+        "check.drcCreepage": 0,
+        "check.drcAntennae": 22068,
+        "check.drcDeadCopper": 13367,
+        "check.drcDiffPairs": 578,
+        "check.drcHolePairs": 79,
+        "check.drcHoles": 2147,
+        "check.drcLands": 29207,
+        "check.drcNetLengths": 13133,
+        "check.drcPlacement": 858,
+        "check.drcPlaneHoles": 0,
+        "check.drcPolygonConnect": 11060,
+        "check.drcPolygons": 39,
+        "check.drcVias": 2099,
+        "check.drcMaskSlivers": 4553,
+        "check.drcSilkMask": 8368,
+        "check.drcSilkPairs": 8368,
+        "check.drcSilkBoard": 8368,
+        "check.drcSmd": 0,
+        "check.drcAngles": 0,
+        "check.drcLayers": 13135,
+        "check.drcRooms": 0,
+        "check.encode": 0,
+        "check.floodLands": 0,
+        "check.index": 0,
+        "check.parse": 0,
+        "check.patchScan": 0,
+        "check.pickerScan": 0,
+        "check.preflight": 0,
+        "check.rowCompares": 0,
+        "check.scene": 1,
+        "check.scenePatch": 0,
+        "check.sceneSlots": 35766,
+        "check.verify": 0
+      }
+    },
+    "pcb-drc-run-gpu": {
+      "test": "PcbDrcRunGpuWorkTests/drcRunGpu",
+      "class": "loading",
+      "ms": null,
+      "limits": {
+        "check.board6": 0,
+        "check.commentScan": 0,
+        "check.drcBarrels": 11461,
+        "check.drcBoardOutline": 230,
+        "check.drcCreepage": 0,
+        "check.drcAntennae": 22068,
+        "check.drcDeadCopper": 13367,
+        "check.drcDiffPairs": 578,
+        "check.drcHolePairs": 79,
+        "check.drcHoles": 2147,
+        "check.drcLands": 29207,
+        "check.drcNetLengths": 13133,
+        "check.drcPlacement": 858,
+        "check.drcPlaneHoles": 0,
+        "check.drcPolygonConnect": 11060,
+        "check.drcPolygons": 39,
+        "check.drcVias": 2099,
+        "check.drcMaskSlivers": 4553,
+        "check.drcSilkMask": 8368,
+        "check.drcSilkPairs": 8368,
+        "check.drcSilkBoard": 8368,
+        "check.drcSmd": 0,
+        "check.drcAngles": 0,
+        "check.drcLayers": 13135,
+        "check.drcRooms": 0,
+        "check.encode": 0,
+        "check.floodLands": 0,
+        "check.gpuFallback": 1012,
+        "check.gpuPairs": 86346,
+        "check.index": 0,
+        "check.parse": 0,
+        "check.patchScan": 0,
+        "check.pickerScan": 0,
+        "check.preflight": 0,
+        "check.rowCompares": 0,
+        "check.scene": 1,
+        "check.scenePatch": 0,
+        "check.sceneSlots": 35766,
+        "check.verify": 0
+      }
+    },
+    "pcb-large-drc-advance": {
+      "test": "PcbLargeDrcAdvanceWorkTests/largeDrcAdvance",
+      "class": "interactive",
+      "ms": null,
+      "limits": {
+        "advance.board6": 0,
+        "advance.commentScan": 0,
+        "advance.drcLands": 5,
+        "advance.encode": 0,
+        "advance.floodLands": 6,
+        "advance.index": 0,
+        "advance.parse": 0,
+        "advance.patchScan": 0,
+        "advance.pickerScan": 0,
+        "advance.preflight": 0,
+        "advance.rowCompares": 10,
+        "advance.scene": 0,
+        "advance.scenePatch": 0,
+        "advance.sceneSlots": 0,
+        "advance.verify": 0
+      }
+    },
+    "pcb-large-move-drag": {
+      "test": "PcbLargeBoardWorkTests/largeBoardWork",
+      "class": "interactive",
+      "ms": null,
+      "limits": {
+        "commit.board6": 0,
+        "commit.commentScan": 0,
+        "commit.encode": 0,
+        "commit.index": 0,
+        "commit.parse": 0,
+        "commit.patchScan": 0,
+        "commit.pickerScan": 0,
+        "commit.preflight": 0,
+        "commit.rowCompares": 60,
+        "commit.scene": 0,
+        "commit.scenePatch": 0,
+        "commit.sceneSlots": 0,
+        "commit.verify": 0,
+        "drag.board6": 0,
+        "drag.commentScan": 0,
+        "drag.encode": 0,
+        "drag.index": 0,
+        "drag.parse": 0,
+        "drag.patchScan": 0,
+        "drag.pickerScan": 0,
+        "drag.preflight": 0,
+        "drag.rowCompares": 0,
+        "drag.scene": 0,
+        "drag.scenePatch": 0,
+        "drag.sceneSlots": 0,
+        "drag.verify": 0,
+        "reload.board6": 0,
+        "reload.commentScan": 0,
+        "reload.encode": 0,
+        "reload.index": 0,
+        "reload.parse": 0,
+        "reload.patchScan": 0,
+        "reload.pickerScan": 0,
+        "reload.preflight": 0,
+        "livecheck.rowCompares": 5,
+        "reload.rowCompares": 15,
+        "reload.scene": 0,
+        "reload.scenePatch": 1,
+        "reload.sceneSlots": 0,
+        "reload.verify": 0,
+        "repour.rowCompares": 56,
+        "background.encode": 1,
+        "background.verify": 1,
+        "commit.check": 1
+      }
+    },
+    "pcb-large-track-drag": {"test": "PcbLargeBoardWorkTests/largeBoardWork", "class": "interactive", "ms": null, "limits": {"drag.board6": 0, "drag.commentScan": 0, "drag.encode": 0, "drag.index": 0, "drag.parse": 0, "drag.patchScan": 0, "drag.pickerScan": 0, "drag.preflight": 0, "drag.rowCompares": 0, "drag.scene": 0, "drag.scenePatch": 0, "drag.sceneSlots": 0, "drag.verify": 0, "press.board6": 0, "press.commentScan": 0, "press.encode": 0, "press.index": 0, "press.parse": 0, "press.patchScan": 0, "press.pickerScan": 0, "press.preflight": 0, "press.rowCompares": 0, "press.scene": 0, "press.scenePatch": 0, "press.sceneSlots": 0, "press.verify": 0, "release.board6": 0, "release.commentScan": 0, "release.encode": 0, "release.index": 0, "release.parse": 0, "release.patchScan": 0, "release.pickerScan": 0, "release.preflight": 0, "release.rowCompares": 60, "release.scene": 0, "release.scenePatch": 0, "release.sceneSlots": 0, "release.verify": 0, "livecheck.rowCompares": 2, "reload.rowCompares": 6, "reload.scenePatch": 1, "repour.rowCompares": 58, "release.check": 1}},
+    "pcb-drag-preview-fork": {"test": "PcbDrcTests/previewForkOnCorpus", "class": "interactive", "ms": null, "limits": {"nodes": 43837, "move.forked": 11, "remove.forked": 11, "largest-net-move.forked": 10004}},
+    "pcb-large-selection-drag": {"test": "PcbLargeBoardWorkTests/largeBoardWork", "class": "interactive", "ms": null, "limits": {"drag.board6": 0, "drag.commentScan": 0, "drag.encode": 0, "drag.index": 0, "drag.parse": 0, "drag.patchScan": 0, "drag.pickerScan": 0, "drag.preflight": 0, "drag.rowCompares": 0, "drag.scene": 0, "drag.scenePatch": 0, "drag.sceneSlots": 0, "drag.verify": 0, "press.board6": 0, "press.commentScan": 0, "press.encode": 0, "press.index": 0, "press.parse": 0, "press.patchScan": 0, "press.pickerScan": 0, "press.preflight": 0, "press.rowCompares": 0, "press.scene": 0, "press.scenePatch": 0, "press.sceneSlots": 0, "press.verify": 0, "release.board6": 0, "release.commentScan": 0, "release.encode": 0, "release.index": 0, "release.parse": 0, "release.patchScan": 0, "release.pickerScan": 0, "release.preflight": 0, "release.rowCompares": 66, "release.scene": 0, "release.scenePatch": 0, "release.sceneSlots": 0, "release.verify": 0, "livecheck.rowCompares": 7, "reload.rowCompares": 21, "reload.scenePatch": 1, "repour.rowCompares": 61, "release.check": 1}},
+    "pcb-live-markers": {"test": "PcbLiveMarkerWorkTests/liveMarkersWork", "class": "interactive", "ms": null, "limits": {"markers.objects": 6297}},
+    "pcb-violation-bubbles": {"test": "PcbLiveMarkerWorkTests/violationBubblesWork", "class": "interactive", "ms": null, "limits": {"bubbles.max": 22, "bubbles.objects": 260, "bubbles.passes": 15}},
+    "pcb-component-delete": {"test": "PcbComponentRemovalWorkTests/componentDeleteWork", "class": "interactive", "ms": null, "limits": {"delete.rows": 787, "delete.components": 1}},
+    "pcb-large-polygon-vertex-drag": {"test": "PcbLargePolygonDragWorkTests/polygonDragWork", "class": "interactive", "ms": null, "limits": {"drag.board6": 0, "drag.check": 0, "drag.commentScan": 0, "drag.compile": 0, "drag.drcConnectPours": 0, "drag.drcLands": 0, "drag.encode": 0, "drag.floodLands": 560, "drag.gpuFallback": 0, "drag.gpuPairs": 0, "drag.index": 0, "drag.parse": 0, "drag.patchScan": 0, "drag.pickerScan": 0, "drag.preflight": 0, "drag.renderGroups": 0, "drag.renderObjects": 0, "drag.rowCompares": 0, "drag.scene": 0, "drag.scenePatch": 0, "drag.sceneSlots": 0, "drag.vectorPaths": 0, "drag.vectorTriangles": 0, "drag.verify": 0, "press.board6": 0, "press.check": 0, "press.commentScan": 0, "press.compile": 0, "press.drcLands": 0, "press.encode": 0, "press.floodLands": 0, "press.gpuFallback": 0, "press.gpuPairs": 0, "press.index": 0, "press.parse": 0, "press.patchScan": 0, "press.pickerScan": 0, "press.preflight": 0, "press.renderGroups": 0, "press.renderObjects": 0, "press.rowCompares": 0, "press.scene": 0, "press.scenePatch": 0, "press.sceneSlots": 0, "press.vectorPaths": 0, "press.vectorTriangles": 0, "press.verify": 0, "release.board6": 0, "release.check": 1, "release.commentScan": 0, "release.compile": 0, "release.drcLands": 0, "release.encode": 0, "release.floodLands": 0, "release.gpuFallback": 0, "release.gpuPairs": 0, "release.index": 0, "release.parse": 0, "release.patchScan": 0, "release.pickerScan": 0, "release.preflight": 0, "release.renderGroups": 0, "release.renderObjects": 0, "release.rowCompares": 0, "release.scene": 0, "release.scenePatch": 0, "release.sceneSlots": 0, "release.vectorPaths": 0, "release.vectorTriangles": 0, "release.verify": 0, "reload.board6": 0, "reload.check": 0, "reload.commentScan": 0, "reload.compile": 0, "reload.drcLands": 0, "reload.encode": 0, "reload.floodLands": 0, "reload.gpuFallback": 0, "reload.gpuPairs": 0, "reload.index": 0, "reload.parse": 0, "reload.patchScan": 0, "reload.pickerScan": 0, "reload.preflight": 0, "reload.renderGroups": 0, "reload.renderObjects": 0, "reload.rowCompares": 6, "reload.scene": 0, "reload.scenePatch": 1, "reload.sceneSlots": 0, "reload.vectorPaths": 0, "reload.vectorTriangles": 0, "reload.verify": 0, "repour.board6": 0, "repour.check": 0, "repour.commentScan": 0, "repour.compile": 0, "repour.drcLands": 0, "repour.encode": 0, "repour.floodLands": 0, "repour.gpuFallback": 0, "repour.gpuPairs": 0, "repour.index": 0, "repour.parse": 0, "repour.patchScan": 0, "repour.pickerScan": 0, "repour.preflight": 0, "repour.renderGroups": 0, "repour.renderObjects": 0, "repour.rowCompares": 2, "repour.scene": 0, "repour.scenePatch": 0, "repour.sceneSlots": 0, "repour.vectorPaths": 0, "repour.vectorTriangles": 0, "repour.verify": 0}},
+    "pcb-large-polygon-edge-drag": {"test": "PcbLargePolygonDragWorkTests/polygonDragWork", "class": "interactive", "ms": null, "limits": {"drag.board6": 0, "drag.check": 0, "drag.commentScan": 0, "drag.compile": 0, "drag.drcConnectPours": 0, "drag.drcLands": 0, "drag.encode": 0, "drag.floodLands": 0, "drag.gpuFallback": 0, "drag.gpuPairs": 0, "drag.index": 0, "drag.parse": 0, "drag.patchScan": 0, "drag.pickerScan": 0, "drag.preflight": 0, "drag.renderGroups": 0, "drag.renderObjects": 0, "drag.rowCompares": 0, "drag.scene": 0, "drag.scenePatch": 0, "drag.sceneSlots": 0, "drag.vectorPaths": 0, "drag.vectorTriangles": 0, "drag.verify": 0, "press.board6": 0, "press.check": 0, "press.commentScan": 0, "press.compile": 0, "press.drcLands": 0, "press.encode": 0, "press.floodLands": 0, "press.gpuFallback": 0, "press.gpuPairs": 0, "press.index": 0, "press.parse": 0, "press.patchScan": 0, "press.pickerScan": 0, "press.preflight": 0, "press.renderGroups": 0, "press.renderObjects": 0, "press.rowCompares": 0, "press.scene": 0, "press.scenePatch": 0, "press.sceneSlots": 0, "press.vectorPaths": 0, "press.vectorTriangles": 0, "press.verify": 0, "release.board6": 0, "release.check": 1, "release.commentScan": 0, "release.compile": 0, "release.drcLands": 0, "release.encode": 0, "release.floodLands": 0, "release.gpuFallback": 0, "release.gpuPairs": 0, "release.index": 0, "release.parse": 0, "release.patchScan": 0, "release.pickerScan": 0, "release.preflight": 0, "release.renderGroups": 0, "release.renderObjects": 0, "release.rowCompares": 0, "release.scene": 0, "release.scenePatch": 0, "release.sceneSlots": 0, "release.vectorPaths": 0, "release.vectorTriangles": 0, "release.verify": 0, "reload.board6": 0, "reload.check": 0, "reload.commentScan": 0, "reload.compile": 0, "reload.drcLands": 0, "reload.encode": 0, "reload.floodLands": 0, "reload.gpuFallback": 0, "reload.gpuPairs": 0, "reload.index": 0, "reload.parse": 0, "reload.patchScan": 0, "reload.pickerScan": 0, "reload.preflight": 0, "reload.renderGroups": 0, "reload.renderObjects": 0, "reload.rowCompares": 0, "reload.scene": 0, "reload.scenePatch": 1, "reload.sceneSlots": 0, "reload.vectorPaths": 0, "reload.vectorTriangles": 0, "reload.verify": 0, "repour.board6": 0, "repour.check": 0, "repour.commentScan": 0, "repour.compile": 0, "repour.drcLands": 0, "repour.encode": 0, "repour.floodLands": 0, "repour.gpuFallback": 0, "repour.gpuPairs": 0, "repour.index": 0, "repour.parse": 0, "repour.patchScan": 0, "repour.pickerScan": 0, "repour.preflight": 0, "repour.renderGroups": 0, "repour.renderObjects": 0, "repour.rowCompares": 2, "repour.scene": 0, "repour.scenePatch": 0, "repour.sceneSlots": 0, "repour.vectorPaths": 0, "repour.vectorTriangles": 0, "repour.verify": 0}},
+    "pcb-large-polygon-rotate": {"test": "PcbLargePolygonDragWorkTests/polygonDragWork", "class": "interactive", "ms": null, "limits": {"reload.board6": 0, "reload.check": 0, "reload.commentScan": 0, "reload.compile": 0, "reload.drcLands": 0, "reload.encode": 0, "reload.floodLands": 0, "reload.gpuFallback": 0, "reload.gpuPairs": 0, "reload.index": 0, "reload.parse": 0, "reload.patchScan": 0, "reload.pickerScan": 0, "reload.preflight": 0, "reload.renderGroups": 0, "reload.renderObjects": 0, "reload.repourRowCompares": 0, "reload.rowCompares": 0, "reload.scene": 0, "reload.scenePatch": 1, "reload.sceneSlots": 0, "reload.vectorPaths": 0, "reload.vectorTriangles": 0, "reload.verify": 0, "rotate.board6": 0, "rotate.check": 1, "rotate.commentScan": 0, "rotate.compile": 0, "rotate.drcLands": 0, "rotate.encode": 0, "rotate.floodLands": 0, "rotate.gpuFallback": 0, "rotate.gpuPairs": 0, "rotate.index": 0, "rotate.parse": 0, "rotate.patchScan": 0, "rotate.pickerScan": 0, "rotate.preflight": 0, "rotate.renderGroups": 0, "rotate.renderObjects": 0, "rotate.repourRowCompares": 0, "rotate.rowCompares": 0, "rotate.scene": 0, "rotate.scenePatch": 0, "rotate.sceneSlots": 0, "rotate.vectorPaths": 0, "rotate.vectorTriangles": 0, "rotate.verify": 0}},
+    "pcb-large-rotate-component": {"test": "PcbLargeComponentRotateWorkTests/componentRotateWork", "class": "interactive", "ms": null, "limits": {"reload.board6": 0, "reload.check": 0, "reload.commentScan": 0, "reload.compile": 0, "reload.drcLands": 0, "reload.encode": 0, "reload.floodLands": 0, "reload.gpuFallback": 0, "reload.gpuPairs": 0, "reload.index": 0, "reload.parse": 0, "reload.patchScan": 0, "reload.pickerScan": 1, "reload.preflight": 0, "reload.renderGroups": 0, "reload.renderObjects": 0, "reload.repourRowCompares": 0, "reload.rowCompares": 32, "reload.scene": 1, "reload.scenePatch": 0, "reload.sceneSlots": 34811, "reload.vectorPaths": 0, "reload.vectorTriangles": 0, "reload.verify": 0, "rotate.board6": 0, "rotate.check": 1, "rotate.commentScan": 0, "rotate.compile": 0, "rotate.drcLands": 0, "rotate.encode": 0, "rotate.floodLands": 0, "rotate.gpuFallback": 0, "rotate.gpuPairs": 0, "rotate.index": 0, "rotate.parse": 0, "rotate.patchScan": 0, "rotate.pickerScan": 0, "rotate.preflight": 0, "rotate.renderGroups": 0, "rotate.renderObjects": 0, "rotate.repourRowCompares": 0, "rotate.rowCompares": 0, "rotate.scene": 0, "rotate.scenePatch": 0, "rotate.sceneSlots": 0, "rotate.vectorPaths": 0, "rotate.vectorTriangles": 0, "rotate.verify": 0}},
+    "pcb-rotate-component": {"test": "BoardEditControllerTests/rotateTurnsOneComponentAboutItsOrigin", "class": "interactive", "ms": null, "limits": {"rotate.board6": 0, "rotate.check": 1, "rotate.commentScan": 0, "rotate.compile": 0, "rotate.drcLands": 0, "rotate.drcPlacement": 0, "rotate.encode": 0, "rotate.floodLands": 0, "rotate.gpuFallback": 0, "rotate.gpuPairs": 0, "rotate.index": 0, "rotate.parse": 0, "rotate.patchScan": 0, "rotate.pickerScan": 0, "rotate.preflight": 0, "rotate.renderGroups": 0, "rotate.renderObjects": 0, "rotate.repourRowCompares": 0, "rotate.rowCompares": 5, "rotate.scene": 0, "rotate.scenePatch": 0, "rotate.sceneSlots": 0, "rotate.vectorPaths": 0, "rotate.vectorTriangles": 0, "rotate.verify": 0}},
+    "pcb-large-polygon-delete": {"test": "PcbLargePolygonDragWorkTests/polygonDragWork", "class": "interactive", "ms": null, "limits": {"release.board6": 0, "release.check": 1, "release.commentScan": 0, "release.compile": 0, "release.drcLands": 0, "release.encode": 0, "release.floodLands": 0, "release.gpuFallback": 0, "release.gpuPairs": 0, "release.index": 0, "release.parse": 0, "release.patchScan": 0, "release.pickerScan": 0, "release.pourRebuilds": 0, "release.preflight": 0, "release.renderGroups": 0, "release.renderObjects": 0, "release.repourRowCompares": 0, "release.rowCompares": 0, "release.scene": 0, "release.scenePatch": 0, "release.sceneSlots": 0, "release.vectorPaths": 0, "release.vectorTriangles": 0, "release.verify": 0, "reload.board6": 0, "reload.check": 0, "reload.commentScan": 0, "reload.compile": 0, "reload.drcLands": 0, "reload.encode": 0, "reload.floodLands": 0, "reload.gpuFallback": 0, "reload.gpuPairs": 0, "reload.index": 0, "reload.parse": 0, "reload.patchScan": 0, "reload.pickerScan": 0, "reload.pourRebuilds": 0, "reload.preflight": 0, "reload.renderGroups": 0, "reload.renderObjects": 0, "reload.repourRowCompares": 0, "reload.rowCompares": 0, "reload.scene": 0, "reload.scenePatch": 1, "reload.sceneSlots": 0, "reload.vectorPaths": 0, "reload.vectorTriangles": 0, "reload.verify": 0}},
+    "pcb-large-polygon-delete-poured": {"test": "PcbLargePolygonDragWorkTests/polygonDragWork", "class": "interactive", "ms": null, "limits": {"release.board6": 0, "release.check": 1, "release.commentScan": 0, "release.compile": 0, "release.drcLands": 0, "release.encode": 0, "release.floodLands": 0, "release.gpuFallback": 0, "release.gpuPairs": 0, "release.index": 0, "release.parse": 0, "release.patchScan": 0, "release.pickerScan": 0, "release.pourRebuilds": 0, "release.preflight": 0, "release.renderGroups": 0, "release.renderObjects": 0, "release.repourRowCompares": 0, "release.rowCompares": 0, "release.scene": 0, "release.scenePatch": 0, "release.sceneSlots": 0, "release.vectorPaths": 0, "release.vectorTriangles": 0, "release.verify": 0, "reload.board6": 0, "reload.check": 0, "reload.commentScan": 0, "reload.compile": 0, "reload.drcLands": 0, "reload.encode": 0, "reload.floodLands": 0, "reload.gpuFallback": 0, "reload.gpuPairs": 0, "reload.index": 0, "reload.parse": 0, "reload.patchScan": 0, "reload.pickerScan": 0, "reload.pourRebuilds": 0, "reload.preflight": 0, "reload.renderGroups": 0, "reload.renderObjects": 0, "reload.repourRowCompares": 0, "reload.rowCompares": 846, "reload.scene": 0, "reload.scenePatch": 1, "reload.sceneSlots": 0, "reload.vectorPaths": 0, "reload.vectorTriangles": 0, "reload.verify": 0}},
+    "pcb-large-component-move": {"test": "PcbLargeComponentMoveWorkTests/componentMoveWork", "class": "interactive", "ms": null, "limits": {"move.board6": 0, "move.check": 1, "move.commentScan": 0, "move.compile": 0, "move.drcLands": 0, "move.drcPlacement": 0, "move.encode": 0, "move.floodLands": 0, "move.gpuFallback": 0, "move.gpuPairs": 0, "move.index": 0, "move.parse": 0, "move.patchScan": 0, "move.pickerScan": 0, "move.pourRebuilds": 0, "move.preflight": 0, "move.renderGroups": 0, "move.renderObjects": 0, "move.repourRowCompares": 0, "move.rowCompares": 0, "move.scene": 0, "move.scenePatch": 0, "move.sceneSlots": 0, "move.vectorPaths": 0, "move.vectorTriangles": 0, "move.verify": 0, "reload.board6": 0, "reload.check": 0, "reload.commentScan": 0, "reload.compile": 0, "reload.drcLands": 0, "reload.encode": 0, "reload.floodLands": 0, "reload.gpuFallback": 0, "reload.gpuPairs": 0, "reload.index": 0, "reload.parse": 0, "reload.patchScan": 0, "reload.pickerScan": 1, "reload.pourRebuilds": 0, "reload.preflight": 0, "reload.renderGroups": 0, "reload.renderObjects": 0, "reload.repourRowCompares": 0, "reload.rowCompares": 32, "reload.scene": 1, "reload.scenePatch": 0, "reload.sceneSlots": 34811, "reload.vectorPaths": 0, "reload.vectorTriangles": 0, "reload.verify": 0}},
+    "pcb-large-move-structural-check": {"test": "PcbMoveStructuralTests/largeBoardStructuralCheckBesideAMove", "class": "interactive", "ms": null, "limits": {"check.board6": 0, "check.check": 1, "check.checkEncodes": 17, "check.commentScan": 0, "check.compile": 0, "check.encode": 0, "check.index": 0, "check.parse": 0, "check.patchScan": 0, "check.pickerScan": 0, "check.pourRebuilds": 0, "check.preflight": 0, "check.rowCompares": 0, "check.scene": 0, "check.scenePatch": 0, "check.sceneSlots": 0, "check.verify": 0}},
+    "pcb-paste-polygon": {"test": "BoardEditControllerTests/pastePolygonWork", "class": "interactive", "ms": null, "limits": {"paste.board6": 0, "paste.check": 1, "paste.commentScan": 0, "paste.compile": 0, "paste.drcLands": 0, "paste.encode": 0, "paste.floodLands": 0, "paste.gpuFallback": 0, "paste.gpuPairs": 0, "paste.index": 0, "paste.parse": 0, "paste.patchScan": 0, "paste.pickerScan": 0, "paste.preflight": 0, "paste.renderGroups": 0, "paste.renderObjects": 0, "paste.repourRowCompares": 0, "paste.rowCompares": 0, "paste.scene": 0, "paste.scenePatch": 0, "paste.sceneSlots": 0, "paste.vectorPaths": 0, "paste.vectorTriangles": 0, "paste.verify": 0, "reload.board6": 0, "reload.check": 0, "reload.commentScan": 0, "reload.compile": 0, "reload.drcLands": 0, "reload.encode": 0, "reload.floodLands": 0, "reload.gpuFallback": 0, "reload.gpuPairs": 0, "reload.index": 0, "reload.parse": 0, "reload.patchScan": 0, "reload.pickerScan": 0, "reload.preflight": 0, "reload.renderGroups": 0, "reload.renderObjects": 0, "reload.repourRowCompares": 0, "reload.rowCompares": 0, "reload.scene": 0, "reload.scenePatch": 1, "reload.sceneSlots": 0, "reload.vectorPaths": 0, "reload.vectorTriangles": 0, "reload.verify": 0}},
+    "pcb-paste-component": {"test": "BoardEditControllerTests/pasteComponentWork", "class": "interactive", "ms": null, "limits": {"paste.board6": 0, "paste.check": 1, "paste.commentScan": 0, "paste.compile": 0, "paste.drcLands": 11, "paste.encode": 0, "paste.floodLands": 0, "paste.gpuFallback": 0, "paste.gpuPairs": 0, "paste.index": 0, "paste.parse": 0, "paste.patchScan": 0, "paste.pickerScan": 0, "paste.pourRebuilds": 0, "paste.preflight": 0, "paste.renderGroups": 0, "paste.renderObjects": 0, "paste.repourRowCompares": 0, "paste.rowCompares": 13, "paste.scene": 0, "paste.scenePatch": 0, "paste.sceneSlots": 0, "paste.vectorPaths": 0, "paste.vectorTriangles": 0, "paste.verify": 0, "reload.board6": 0, "reload.check": 0, "reload.commentScan": 0, "reload.compile": 0, "reload.drcLands": 0, "reload.encode": 0, "reload.floodLands": 0, "reload.gpuFallback": 0, "reload.gpuPairs": 0, "reload.index": 0, "reload.parse": 0, "reload.patchScan": 0, "reload.pickerScan": 1, "reload.pourRebuilds": 0, "reload.preflight": 0, "reload.renderGroups": 0, "reload.renderObjects": 0, "reload.repourRowCompares": 0, "reload.rowCompares": 18, "reload.scene": 1, "reload.scenePatch": 0, "reload.sceneSlots": 23, "reload.vectorPaths": 0, "reload.vectorTriangles": 0, "reload.verify": 0}},
+    "pcb-snap-hover": {"test": "PcbSnapHoverWorkTests/snapHoverWork", "class": "interactive", "ms": null, "limits": {"hover.index": 0, "hover.parse": 0, "hover.patchScan": 0, "hover.pickerScan": 0, "hover.rowCompares": 0, "hover.scene": 0, "hover.scenePatch": 0, "hover.sceneSlots": 0, "hover.snapQueries": 80, "hover.markerSets": 80}},
+    "pcb-large-rect-enclose": {"test": "PcbLargeBoardWorkTests/largeBoardWork", "class": "interactive", "ms": null, "limits": {"select.board6": 0, "select.commentScan": 0, "select.encode": 0, "select.index": 0, "select.parse": 0, "select.patchScan": 0, "select.pickerScan": 0, "select.preflight": 0, "select.rowCompares": 0, "select.scene": 0, "select.scenePatch": 0, "select.sceneSlots": 0, "select.verify": 0}},
+    "pcb-repour-after-via-move": {"test": "PcbRepourWorkTests/repourAfterAViaMove", "class": "background", "ms": 9719.8, "limits": {"work.pourRebuilds": 7, "work.check": 2, "work.checkEncodes": 196, "work.drcLands": 149, "work.repourRowCompares": 1548, "work.rowCompares": 3993, "work.scene": 0, "work.sceneSlots": 0, "background.encode": 3, "background.verify": 4}},
+    "pcb-repour-viewer-patch": {"test": "PcbRepourViewerPatchWorkTests/repourViewerPatch", "class": "background", "ms": 4883.2, "limits": {"work.pourRebuilds": 1, "work.check": 1, "work.drcLands": 0, "work.repourRowCompares": 528, "work.rowCompares": 528, "work.scene": 0, "work.scenePatch": 0, "work.sceneSlots": 0, "reload.board6": 0, "reload.commentScan": 0, "reload.compile": 0, "reload.drcLands": 0, "reload.encode": 0, "reload.floodLands": 0, "reload.gpuFallback": 0, "reload.gpuPairs": 0, "reload.index": 0, "reload.parse": 0, "reload.patchScan": 0, "reload.pickerScan": 0, "reload.pourRebuilds": 0, "reload.preflight": 0, "reload.renderGroups": 0, "reload.renderObjects": 0, "reload.repourRowCompares": 0, "reload.rowCompares": 1584, "reload.scene": 0, "reload.scenePatch": 1, "reload.sceneSlots": 0, "reload.vectorPaths": 0, "reload.vectorTriangles": 0, "reload.verify": 0}},
+    "pcb-check-after-repour": {"test": "PcbRepourWorkTests/repourAfterAViaMove", "class": "interactive", "ms": 85.6, "limits": {"work.check": 1, "work.checkEncodes": 1}},
+    "pcb-repour-large": {"test": "PcbRepourWorkTests/repourSelectedLarge", "class": "background", "ms": 4306.3, "limits": {"work.pourRebuilds": 1,"work.check": 1, "work.checkEncodes": 258, "work.drcLands": 0, "work.repourRowCompares": 528, "work.rowCompares": 528, "work.scene": 0, "work.sceneSlots": 0, "background.encode": 1, "background.verify": 1}},
+    "pcb-large-click-select": {
+      "test": "PcbLargeBoardRenderTimingTests/largeBoardTargets",
+      "class": "interactive",
+      "ms": null,
+      "limits": {}
+    },
+    "pcb-large-net-highlight": {
+      "test": "PcbLargeBoardRenderTimingTests/largeBoardTargets",
+      "class": "interactive",
+      "ms": null,
+      "limits": {}
+    },
+    "pcb-large-layer-toggle": {
+      "test": "PcbLargeBoardRenderTimingTests/largeBoardTargets",
+      "class": "interactive",
+      "ms": null,
+      "limits": {}
+    },
+    "pcb-large-frame-far": {
+      "test": "PcbLargeBoardRenderTimingTests/largeBoardTargets",
+      "class": "interactive",
+      "ms": 1.6,
+      "limits": {}
+    },
+    "pcb-large-frame-mid": {
+      "test": "PcbLargeBoardRenderTimingTests/largeBoardTargets",
+      "class": "interactive",
+      "ms": 5.0,
+      "limits": {}
+    },
+    "pcb-large-frame-near": {
+      "test": "PcbLargeBoardRenderTimingTests/largeBoardTargets",
+      "class": "interactive",
+      "ms": 1.6,
+      "limits": {}
+    },
+    "pcb-large-overlay-1000": {
+      "test": "PcbLargeBoardRenderTimingTests/largeBoardTargets",
+      "class": "interactive",
+      "ms": 6.2,
+      "limits": {}
+    },
+    "pcb-large-properties-open": { "test": "PcbPropertiesPreviewTimingTests/largeBoardPreview", "class": "interactive", "ms": null, "limits": {} },
+    "pcb-large-preview-track-width": { "test": "PcbPropertiesPreviewTimingTests/largeBoardPreview", "class": "interactive", "ms": null, "limits": {} },
+    "pcb-large-preview-via-size": { "test": "PcbPropertiesPreviewTimingTests/largeBoardPreview", "class": "interactive", "ms": null, "limits": {} },
+    "pcb-large-preview-pad-size": { "test": "PcbPropertiesPreviewTimingTests/largeBoardPreview", "class": "interactive", "ms": null, "limits": {} },
+    "pcb-large-preview-text-height": { "test": "PcbPropertiesPreviewTimingTests/largeBoardPreview", "class": "interactive", "ms": null, "limits": {} },
+    "pcb-small-preview-track-width": { "test": "PcbPropertiesPreviewTimingTests/smallBoardPreview", "class": "interactive", "ms": null, "limits": {} },
+    "pcb-small-preview-via-size": { "test": "PcbPropertiesPreviewTimingTests/smallBoardPreview", "class": "interactive", "ms": null, "limits": {} },
+    "pcb-small-preview-pad-size": { "test": "PcbPropertiesPreviewTimingTests/smallBoardPreview", "class": "interactive", "ms": null, "limits": {} },
+    "pcb-small-preview-text-height": { "test": "PcbPropertiesPreviewTimingTests/smallBoardPreview", "class": "interactive", "ms": null, "limits": {} },
+    "pcb-large-dimension-edit": { "test": "PcbPropertiesPreviewTimingTests/largeBoardDimensionEdit", "class": "interactive", "ms": null, "limits": {"preview.board6": 0, "preview.commentScan": 0, "preview.compile": 0, "preview.encode": 0, "preview.index": 0, "preview.parse": 0, "preview.patchScan": 0, "preview.pickerScan": 0, "preview.preflight": 1, "preview.renderGroups": 0, "preview.renderObjects": 0, "preview.rowCompares": 0, "preview.scene": 0, "preview.scenePatch": 0, "preview.sceneSlots": 0, "preview.vectorPaths": 0, "preview.vectorTriangles": 0, "preview.verify": 0, "preview.check": 1} },
+    "pcb-large-polygon-preview": { "test": "PcbPropertiesPreviewTimingTests/largeBoardPolygonEdit", "class": "background", "ms": null, "limits": {"preview.check": 1, "preview.drcLands": 0, "preview.pourRebuilds": 1, "preview.preflight": 1, "preview.scene": 0, "preview.sceneSlots": 0} },
+    "pcb-large-polygon-hatch-done": { "test": "PcbPropertiesPreviewTimingTests/largeBoardPolygonHatchDone", "class": "background", "ms": null, "limits": {"work.check": 1, "work.checkEncodes": 15772, "work.pourRebuilds": 0, "work.repourRowCompares": 16079, "work.rowCompares": 63700, "work.scene": 0} },
+    "pcb-medium-open": {
+      "test": "PcbLargeBoardRenderTimingTests/mediumBoardOpen",
+      "class": "loading",
+      "ms": null,
+      "limits": {}
+    },
+    "doc-sheet-open": {
+      "test": "LargeSheetTimingTests/largeSheetTimings",
+      "class": "loading",
+      "ms": null,
+      "limits": {
+        "work.parse": 1,
+        "work.scene": 1
+      }
+    },
+    "doc-sheet-edit": {
+      "test": "LargeSheetTimingTests/largeSheetTimings",
+      "class": "interactive",
+      "ms": null,
+      "limits": {
+        "work.renderGroups": 4,
+        "work.renderObjects": 520,
+        "work.scene": 0,
+        "work.scenePatch": 1
+      }
+    },
+    "doc-sheet-edit-text": {
+      "test": "LargeSheetTimingTests/largeSheetTimings",
+      "class": "interactive",
+      "ms": null,
+      "limits": {
+        "work.renderGroups": 575,
+        "work.renderObjects": 3755,
+        "work.scene": 1,
+        "work.scenePatch": 1
+      }
+    },
+    "doc-sheet-save": {
+      "test": "LargeSheetTimingTests/largeSheetTimings",
+      "class": "loading",
+      "ms": null,
+      "limits": {
+        "work.encode": 1,
+        "work.verify": 1
+      }
+    },
+    "doc-sheet-close": {
+      "test": "LargeSheetTimingTests/largeSheetTimings",
+      "class": "loading",
+      "ms": null,
+      "limits": {}
+    },
+    "doc-project-open": {
+      "test": "LargeProjectTimingTests/largeProjectTimings",
+      "class": "loading",
+      "ms": null,
+      "limits": {
+        "work.compile": 1,
+        "work.parse": 15,
+        "work.scene": 15
+      }
+    },
+    "doc-project-apply": {
+      "test": "LargeProjectTimingTests/largeProjectTimings",
+      "class": "interactive",
+      "ms": null,
+      "limits": {}
+    },
+    "doc-project-apply.background": {
+      "test": "LargeProjectTimingTests/largeProjectTimings",
+      "class": "loading",
+      "ms": null,
+      "limits": {
+        "work.compile": 1
+      }
+    },
+    "eco-diff.background": {
+      "test": "EcoQueriesTests/tiExplainedLinesAndTiming",
+      "class": "background",
+      "ms": null,
+      "limits": {
+        "work.compile": 0,
+        "board.parse": 0,
+        "board.scene": 0
+      }
+    },
+    "eco-evaluate": {
+      "test": "EcoApplyTests/tiMutatedCopyAppliesInOneUndoStep",
+      "class": "background",
+      "ms": null,
+      "limits": {
+        "work.compile": 0,
+        "board.parse": 0,
+        "board.scene": 0,
+        "board.encode": 0,
+        "board.check": 0,
+        "board.rowCompares": 0
+      }
+    },
+    "eco-apply": {
+      "test": "EcoApplyTests/tiMutatedCopyAppliesInOneUndoStep",
+      "class": "background",
+      "ms": null,
+      "limits": {
+        "work.compile": 0,
+        "board.parse": 0,
+        "board.scene": 0,
+        "board.encode": 0,
+        "board.check": 1,
+        "board.rowCompares": 48
+      }
+    },
+    "eco-place-50": {
+      "test": "PcbFootprintPlaceTests/placesFiftyInOneCommit",
+      "class": "background",
+      "ms": null,
+      "limits": {
+        "commit.check": 1,
+        "commit.encode": 0
+      }
+    },
+    "eco-apply-place": {
+      "test": "EcoApplyPlaceTests/bunnyAddedAndChangedFootprintsApply",
+      "class": "background",
+      "ms": null,
+      "limits": {
+        "work.compile": 0,
+        "work.parse": 0,
+        "board.parse": 0,
+        "board.scene": 0,
+        "board.encode": 0,
+        "board.check": 1,
+        "board.rowCompares": 0
+      }
+    },
+    "doc-project-close": {
+      "test": "LargeProjectTimingTests/largeProjectTimings",
+      "class": "loading",
+      "ms": null,
+      "limits": {}
+    },
+    "doc-schlib-open": {
+      "test": "LargeLibraryTimingTests/largeSchLibTimings",
+      "class": "loading",
+      "ms": null,
+      "limits": {
+        "work.parse": 1,
+        "work.scene": 1
+      }
+    },
+    "doc-schlib-select-largest": {
+      "test": "LargeLibraryTimingTests/largeSchLibTimings",
+      "class": "interactive",
+      "ms": null,
+      "limits": {
+        "work.renderGroups": 7,
+        "work.renderObjects": 307,
+        "work.scene": 1
+      }
+    },
+    "doc-schlib-edit": {
+      "test": "LargeLibraryTimingTests/largeSchLibTimings",
+      "class": "interactive",
+      "ms": null,
+      "limits": {
+        "work.encode": 1,
+        "work.scene": 1,
+        "work.verify": 1
+      }
+    },
+    "doc-schlib-save": {
+      "test": "LargeLibraryTimingTests/largeSchLibTimings",
+      "class": "loading",
+      "ms": null,
+      "limits": {
+        "work.encode": 1,
+        "work.verify": 1
+      }
+    },
+    "doc-schlib-close": {
+      "test": "LargeLibraryTimingTests/largeSchLibTimings",
+      "class": "loading",
+      "ms": null,
+      "limits": {}
+    },
+    "doc-pcblib-open": {
+      "test": "LargeLibraryTimingTests/largePcbLibTimings",
+      "class": "loading",
+      "ms": null,
+      "limits": {
+        "work.parse": 1,
+        "work.scene": 1,
+        "work.sceneSlots": 19
+      }
+    },
+    "doc-pcblib-select-largest": {
+      "test": "LargeLibraryTimingTests/largePcbLibTimings",
+      "class": "interactive",
+      "ms": null,
+      "limits": {
+        "work.renderGroups": 6,
+        "work.renderObjects": 2781,
+        "work.scene": 1,
+        "work.sceneSlots": 18
+      }
+    },
+    "doc-pcblib-edit": {
+      "test": "LargeLibraryTimingTests/largePcbLibTimings",
+      "class": "interactive",
+      "ms": null,
+      "limits": {
+        "work.encode": 1,
+        "work.scene": 1,
+        "work.sceneSlots": 18,
+        "work.verify": 1
+      }
+    },
+    "doc-pcblib-save": {
+      "test": "LargeLibraryTimingTests/largePcbLibTimings",
+      "class": "loading",
+      "ms": null,
+      "limits": {
+        "work.encode": 1,
+        "work.verify": 1
+      }
+    },
+    "doc-pcblib-close": {
+      "test": "LargeLibraryTimingTests/largePcbLibTimings",
+      "class": "loading",
+      "ms": null,
+      "limits": {}
+    },
+    "doc-outjob-project-open": {
+      "test": "LargeOutJobTimingTests/largeOutJobTimings",
+      "class": "loading",
+      "ms": null,
+      "limits": {}
+    },
+    "doc-outjob-open": {
+      "test": "LargeOutJobTimingTests/largeOutJobTimings",
+      "class": "loading",
+      "ms": null,
+      "limits": {
+        "work.parse": 1
+      }
+    },
+    "doc-outjob-edit": {
+      "test": "LargeOutJobTimingTests/largeOutJobTimings",
+      "class": "interactive",
+      "ms": null,
+      "limits": {
+        "work.verify": 1
+      }
+    },
+    "doc-outjob-edit-rename": {
+      "test": "LargeOutJobTimingTests/largeOutJobTimings",
+      "class": "interactive",
+      "ms": null,
+      "limits": {
+        "work.verify": 1
+      }
+    },
+    "doc-outjob-save": {
+      "test": "LargeOutJobTimingTests/largeOutJobTimings",
+      "class": "loading",
+      "ms": null,
+      "limits": {
+        "work.verify": 1
+      }
+    },
+    "doc-outjob-close": {
+      "test": "LargeOutJobTimingTests/largeOutJobTimings",
+      "class": "loading",
+      "ms": null,
+      "limits": {}
+    },
+    "bom-open": {
+      "test": "SwiftiumAppTests/bomOpenAndSelectWork()",
+      "class": "loading",
+      "ms": null,
+      "limits": {
+        "bom.editor.body": 7,
+        "bom.selection.body": 8,
+        "bom.selection.content": 8,
+        "bom.selection.detailed": 1,
+        "bom.selection.prepared": 3,
+        "bom.selection.presented": 1,
+        "commands.all": 4,
+        "commands.cluster": 8,
+        "shell.toolbar": 4,
+        "tab.select": 1
+      }
+    },
+    "bom-select": {
+      "test": "SwiftiumAppTests/bomOpenAndSelectWork()",
+      "class": "interactive",
+      "ms": null,
+      "limits": {
+        "bom.editor.body": 1,
+        "bom.selection.content": 2,
+        "bom.selection.detailed": 1,
+        "bom.selection.presented": 1,
+        "commands.cluster": 2
+      }
+    },
+    "pcb-export3d-vector-pdf": {
+      "test": "Pcb3DVectorExportTimingTests/einsyTopVectorExport",
+      "class": "loading",
+      "ms": 1793.4,
+      "limits": {
+        "work.scene": 1,
+        "work.sceneSlots": 10197,
+        "work.vectorPaths": 37203,
+        "work.vectorTriangles": 49421
+      }
+    },
+    "pcb-export3d-vector-svg": {
+      "test": "Pcb3DVectorExportTimingTests/einsyTopVectorExport",
+      "class": "loading",
+      "ms": 2346.8,
+      "limits": {
+        "work.scene": 1,
+        "work.sceneSlots": 10197,
+        "work.vectorPaths": 37203,
+        "work.vectorTriangles": 49421
+      }
+    }
+  }
+}
