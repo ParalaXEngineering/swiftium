@@ -3,7 +3,7 @@
 All notable changes to Swiftium are listed here, newest first. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions are `0.1.N`, one number per release.
 
-## [0.1.0] - Unreleased
+## [0.1.0] - 2026-12-05
 
 First public release, for macOS 15 or later on Apple silicon. Swiftium reads and writes Altium Designer files directly, so a
 project can move between Swiftium and Altium without conversion.
